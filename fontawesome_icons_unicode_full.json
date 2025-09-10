@@ -1,0 +1,8242 @@
+[
+    {
+        "class": "fa-solid fa-0",
+        "unicode": "30"
+    },
+    {
+        "class": "fa-solid fa-1",
+        "unicode": "31"
+    },
+    {
+        "class": "fa-solid fa-2",
+        "unicode": "32"
+    },
+    {
+        "class": "fa-solid fa-3",
+        "unicode": "33"
+    },
+    {
+        "class": "fa-solid fa-4",
+        "unicode": "34"
+    },
+    {
+        "class": "fa-solid fa-5",
+        "unicode": "35"
+    },
+    {
+        "class": "fa-solid fa-6",
+        "unicode": "36"
+    },
+    {
+        "class": "fa-solid fa-7",
+        "unicode": "37"
+    },
+    {
+        "class": "fa-solid fa-8",
+        "unicode": "38"
+    },
+    {
+        "class": "fa-solid fa-9",
+        "unicode": "39"
+    },
+    {
+        "class": "fa-brands fa-42-group",
+        "unicode": "e080"
+    },
+    {
+        "class": "fa-brands fa-500px",
+        "unicode": "f26e"
+    },
+    {
+        "class": "fa-solid fa-a",
+        "unicode": "41"
+    },
+    {
+        "class": "fa-brands fa-accessible-icon",
+        "unicode": "f368"
+    },
+    {
+        "class": "fa-brands fa-accusoft",
+        "unicode": "f369"
+    },
+    {
+        "class": "fa-solid fa-address-book",
+        "unicode": "f2b9"
+    },
+    {
+        "class": "fa-regular fa-address-book",
+        "unicode": "f2b9"
+    },
+    {
+        "class": "fa-solid fa-address-card",
+        "unicode": "f2bb"
+    },
+    {
+        "class": "fa-regular fa-address-card",
+        "unicode": "f2bb"
+    },
+    {
+        "class": "fa-brands fa-adn",
+        "unicode": "f170"
+    },
+    {
+        "class": "fa-brands fa-adversal",
+        "unicode": "f36a"
+    },
+    {
+        "class": "fa-brands fa-affiliatetheme",
+        "unicode": "f36b"
+    },
+    {
+        "class": "fa-brands fa-airbnb",
+        "unicode": "f834"
+    },
+    {
+        "class": "fa-brands fa-algolia",
+        "unicode": "f36c"
+    },
+    {
+        "class": "fa-solid fa-align-center",
+        "unicode": "f037"
+    },
+    {
+        "class": "fa-solid fa-align-justify",
+        "unicode": "f039"
+    },
+    {
+        "class": "fa-solid fa-align-left",
+        "unicode": "f036"
+    },
+    {
+        "class": "fa-solid fa-align-right",
+        "unicode": "f038"
+    },
+    {
+        "class": "fa-brands fa-alipay",
+        "unicode": "f642"
+    },
+    {
+        "class": "fa-brands fa-amazon",
+        "unicode": "f270"
+    },
+    {
+        "class": "fa-brands fa-amazon-pay",
+        "unicode": "f42c"
+    },
+    {
+        "class": "fa-brands fa-amilia",
+        "unicode": "f36d"
+    },
+    {
+        "class": "fa-solid fa-anchor",
+        "unicode": "f13d"
+    },
+    {
+        "class": "fa-solid fa-anchor-circle-check",
+        "unicode": "e4aa"
+    },
+    {
+        "class": "fa-solid fa-anchor-circle-exclamation",
+        "unicode": "e4ab"
+    },
+    {
+        "class": "fa-solid fa-anchor-circle-xmark",
+        "unicode": "e4ac"
+    },
+    {
+        "class": "fa-solid fa-anchor-lock",
+        "unicode": "e4ad"
+    },
+    {
+        "class": "fa-brands fa-android",
+        "unicode": "f17b"
+    },
+    {
+        "class": "fa-brands fa-angellist",
+        "unicode": "f209"
+    },
+    {
+        "class": "fa-solid fa-angle-down",
+        "unicode": "f107"
+    },
+    {
+        "class": "fa-solid fa-angle-left",
+        "unicode": "f104"
+    },
+    {
+        "class": "fa-solid fa-angle-right",
+        "unicode": "f105"
+    },
+    {
+        "class": "fa-solid fa-angle-up",
+        "unicode": "f106"
+    },
+    {
+        "class": "fa-solid fa-angles-down",
+        "unicode": "f103"
+    },
+    {
+        "class": "fa-solid fa-angles-left",
+        "unicode": "f100"
+    },
+    {
+        "class": "fa-solid fa-angles-right",
+        "unicode": "f101"
+    },
+    {
+        "class": "fa-solid fa-angles-up",
+        "unicode": "f102"
+    },
+    {
+        "class": "fa-brands fa-angrycreative",
+        "unicode": "f36e"
+    },
+    {
+        "class": "fa-brands fa-angular",
+        "unicode": "f420"
+    },
+    {
+        "class": "fa-solid fa-ankh",
+        "unicode": "f644"
+    },
+    {
+        "class": "fa-brands fa-app-store",
+        "unicode": "f36f"
+    },
+    {
+        "class": "fa-brands fa-app-store-ios",
+        "unicode": "f370"
+    },
+    {
+        "class": "fa-brands fa-apper",
+        "unicode": "f371"
+    },
+    {
+        "class": "fa-brands fa-apple",
+        "unicode": "f179"
+    },
+    {
+        "class": "fa-brands fa-apple-pay",
+        "unicode": "f415"
+    },
+    {
+        "class": "fa-solid fa-apple-whole",
+        "unicode": "f5d1"
+    },
+    {
+        "class": "fa-solid fa-archway",
+        "unicode": "f557"
+    },
+    {
+        "class": "fa-solid fa-arrow-down",
+        "unicode": "f063"
+    },
+    {
+        "class": "fa-solid fa-arrow-down-1-9",
+        "unicode": "f162"
+    },
+    {
+        "class": "fa-solid fa-arrow-down-9-1",
+        "unicode": "f886"
+    },
+    {
+        "class": "fa-solid fa-arrow-down-a-z",
+        "unicode": "f15d"
+    },
+    {
+        "class": "fa-solid fa-arrow-down-long",
+        "unicode": "f175"
+    },
+    {
+        "class": "fa-solid fa-arrow-down-short-wide",
+        "unicode": "f884"
+    },
+    {
+        "class": "fa-solid fa-arrow-down-up-across-line",
+        "unicode": "e4af"
+    },
+    {
+        "class": "fa-solid fa-arrow-down-up-lock",
+        "unicode": "e4b0"
+    },
+    {
+        "class": "fa-solid fa-arrow-down-wide-short",
+        "unicode": "f160"
+    },
+    {
+        "class": "fa-solid fa-arrow-down-z-a",
+        "unicode": "f881"
+    },
+    {
+        "class": "fa-solid fa-arrow-left",
+        "unicode": "f060"
+    },
+    {
+        "class": "fa-solid fa-arrow-left-long",
+        "unicode": "f177"
+    },
+    {
+        "class": "fa-solid fa-arrow-pointer",
+        "unicode": "f245"
+    },
+    {
+        "class": "fa-solid fa-arrow-right",
+        "unicode": "f061"
+    },
+    {
+        "class": "fa-solid fa-arrow-right-arrow-left",
+        "unicode": "f0ec"
+    },
+    {
+        "class": "fa-solid fa-arrow-right-from-bracket",
+        "unicode": "f08b"
+    },
+    {
+        "class": "fa-solid fa-arrow-right-long",
+        "unicode": "f178"
+    },
+    {
+        "class": "fa-solid fa-arrow-right-to-bracket",
+        "unicode": "f090"
+    },
+    {
+        "class": "fa-solid fa-arrow-right-to-city",
+        "unicode": "e4b3"
+    },
+    {
+        "class": "fa-solid fa-arrow-rotate-left",
+        "unicode": "f0e2"
+    },
+    {
+        "class": "fa-solid fa-arrow-rotate-right",
+        "unicode": "f01e"
+    },
+    {
+        "class": "fa-solid fa-arrow-trend-down",
+        "unicode": "e097"
+    },
+    {
+        "class": "fa-solid fa-arrow-trend-up",
+        "unicode": "e098"
+    },
+    {
+        "class": "fa-solid fa-arrow-turn-down",
+        "unicode": "f149"
+    },
+    {
+        "class": "fa-solid fa-arrow-turn-up",
+        "unicode": "f148"
+    },
+    {
+        "class": "fa-solid fa-arrow-up",
+        "unicode": "f062"
+    },
+    {
+        "class": "fa-solid fa-arrow-up-1-9",
+        "unicode": "f163"
+    },
+    {
+        "class": "fa-solid fa-arrow-up-9-1",
+        "unicode": "f887"
+    },
+    {
+        "class": "fa-solid fa-arrow-up-a-z",
+        "unicode": "f15e"
+    },
+    {
+        "class": "fa-solid fa-arrow-up-from-bracket",
+        "unicode": "e09a"
+    },
+    {
+        "class": "fa-solid fa-arrow-up-from-ground-water",
+        "unicode": "e4b5"
+    },
+    {
+        "class": "fa-solid fa-arrow-up-from-water-pump",
+        "unicode": "e4b6"
+    },
+    {
+        "class": "fa-solid fa-arrow-up-long",
+        "unicode": "f176"
+    },
+    {
+        "class": "fa-solid fa-arrow-up-right-dots",
+        "unicode": "e4b7"
+    },
+    {
+        "class": "fa-solid fa-arrow-up-right-from-square",
+        "unicode": "f08e"
+    },
+    {
+        "class": "fa-solid fa-arrow-up-short-wide",
+        "unicode": "f885"
+    },
+    {
+        "class": "fa-solid fa-arrow-up-wide-short",
+        "unicode": "f161"
+    },
+    {
+        "class": "fa-solid fa-arrow-up-z-a",
+        "unicode": "f882"
+    },
+    {
+        "class": "fa-solid fa-arrows-down-to-line",
+        "unicode": "e4b8"
+    },
+    {
+        "class": "fa-solid fa-arrows-down-to-people",
+        "unicode": "e4b9"
+    },
+    {
+        "class": "fa-solid fa-arrows-left-right",
+        "unicode": "f07e"
+    },
+    {
+        "class": "fa-solid fa-arrows-left-right-to-line",
+        "unicode": "e4ba"
+    },
+    {
+        "class": "fa-solid fa-arrows-rotate",
+        "unicode": "f021"
+    },
+    {
+        "class": "fa-solid fa-arrows-spin",
+        "unicode": "e4bb"
+    },
+    {
+        "class": "fa-solid fa-arrows-split-up-and-left",
+        "unicode": "e4bc"
+    },
+    {
+        "class": "fa-solid fa-arrows-to-circle",
+        "unicode": "e4bd"
+    },
+    {
+        "class": "fa-solid fa-arrows-to-dot",
+        "unicode": "e4be"
+    },
+    {
+        "class": "fa-solid fa-arrows-to-eye",
+        "unicode": "e4bf"
+    },
+    {
+        "class": "fa-solid fa-arrows-turn-right",
+        "unicode": "e4c0"
+    },
+    {
+        "class": "fa-solid fa-arrows-turn-to-dots",
+        "unicode": "e4c1"
+    },
+    {
+        "class": "fa-solid fa-arrows-up-down",
+        "unicode": "f07d"
+    },
+    {
+        "class": "fa-solid fa-arrows-up-down-left-right",
+        "unicode": "f047"
+    },
+    {
+        "class": "fa-solid fa-arrows-up-to-line",
+        "unicode": "e4c2"
+    },
+    {
+        "class": "fa-brands fa-artstation",
+        "unicode": "f77a"
+    },
+    {
+        "class": "fa-solid fa-asterisk",
+        "unicode": "2a"
+    },
+    {
+        "class": "fa-brands fa-asymmetrik",
+        "unicode": "f372"
+    },
+    {
+        "class": "fa-solid fa-at",
+        "unicode": "40"
+    },
+    {
+        "class": "fa-brands fa-atlassian",
+        "unicode": "f77b"
+    },
+    {
+        "class": "fa-solid fa-atom",
+        "unicode": "f5d2"
+    },
+    {
+        "class": "fa-brands fa-audible",
+        "unicode": "f373"
+    },
+    {
+        "class": "fa-solid fa-audio-description",
+        "unicode": "f29e"
+    },
+    {
+        "class": "fa-solid fa-austral-sign",
+        "unicode": "e0a9"
+    },
+    {
+        "class": "fa-brands fa-autoprefixer",
+        "unicode": "f41c"
+    },
+    {
+        "class": "fa-brands fa-avianex",
+        "unicode": "f374"
+    },
+    {
+        "class": "fa-brands fa-aviato",
+        "unicode": "f421"
+    },
+    {
+        "class": "fa-solid fa-award",
+        "unicode": "f559"
+    },
+    {
+        "class": "fa-brands fa-aws",
+        "unicode": "f375"
+    },
+    {
+        "class": "fa-solid fa-b",
+        "unicode": "42"
+    },
+    {
+        "class": "fa-solid fa-baby",
+        "unicode": "f77c"
+    },
+    {
+        "class": "fa-solid fa-baby-carriage",
+        "unicode": "f77d"
+    },
+    {
+        "class": "fa-solid fa-backward",
+        "unicode": "f04a"
+    },
+    {
+        "class": "fa-solid fa-backward-fast",
+        "unicode": "f049"
+    },
+    {
+        "class": "fa-solid fa-backward-step",
+        "unicode": "f048"
+    },
+    {
+        "class": "fa-solid fa-bacon",
+        "unicode": "f7e5"
+    },
+    {
+        "class": "fa-solid fa-bacteria",
+        "unicode": "e059"
+    },
+    {
+        "class": "fa-solid fa-bacterium",
+        "unicode": "e05a"
+    },
+    {
+        "class": "fa-solid fa-bag-shopping",
+        "unicode": "f290"
+    },
+    {
+        "class": "fa-solid fa-bahai",
+        "unicode": "f666"
+    },
+    {
+        "class": "fa-solid fa-baht-sign",
+        "unicode": "e0ac"
+    },
+    {
+        "class": "fa-solid fa-ban",
+        "unicode": "f05e"
+    },
+    {
+        "class": "fa-solid fa-ban-smoking",
+        "unicode": "f54d"
+    },
+    {
+        "class": "fa-solid fa-bandage",
+        "unicode": "f462"
+    },
+    {
+        "class": "fa-brands fa-bandcamp",
+        "unicode": "f2d5"
+    },
+    {
+        "class": "fa-solid fa-bangladeshi-taka-sign",
+        "unicode": "e2e6"
+    },
+    {
+        "class": "fa-solid fa-barcode",
+        "unicode": "f02a"
+    },
+    {
+        "class": "fa-solid fa-bars",
+        "unicode": "f0c9"
+    },
+    {
+        "class": "fa-solid fa-bars-progress",
+        "unicode": "f828"
+    },
+    {
+        "class": "fa-solid fa-bars-staggered",
+        "unicode": "f550"
+    },
+    {
+        "class": "fa-solid fa-baseball",
+        "unicode": "f433"
+    },
+    {
+        "class": "fa-solid fa-baseball-bat-ball",
+        "unicode": "f432"
+    },
+    {
+        "class": "fa-solid fa-basket-shopping",
+        "unicode": "f291"
+    },
+    {
+        "class": "fa-solid fa-basketball",
+        "unicode": "f434"
+    },
+    {
+        "class": "fa-solid fa-bath",
+        "unicode": "f2cd"
+    },
+    {
+        "class": "fa-solid fa-battery-empty",
+        "unicode": "f244"
+    },
+    {
+        "class": "fa-solid fa-battery-full",
+        "unicode": "f240"
+    },
+    {
+        "class": "fa-solid fa-battery-half",
+        "unicode": "f242"
+    },
+    {
+        "class": "fa-solid fa-battery-quarter",
+        "unicode": "f243"
+    },
+    {
+        "class": "fa-solid fa-battery-three-quarters",
+        "unicode": "f241"
+    },
+    {
+        "class": "fa-brands fa-battle-net",
+        "unicode": "f835"
+    },
+    {
+        "class": "fa-solid fa-bed",
+        "unicode": "f236"
+    },
+    {
+        "class": "fa-solid fa-bed-pulse",
+        "unicode": "f487"
+    },
+    {
+        "class": "fa-solid fa-beer-mug-empty",
+        "unicode": "f0fc"
+    },
+    {
+        "class": "fa-brands fa-behance",
+        "unicode": "f1b4"
+    },
+    {
+        "class": "fa-solid fa-bell",
+        "unicode": "f0f3"
+    },
+    {
+        "class": "fa-regular fa-bell",
+        "unicode": "f0f3"
+    },
+    {
+        "class": "fa-solid fa-bell-concierge",
+        "unicode": "f562"
+    },
+    {
+        "class": "fa-solid fa-bell-slash",
+        "unicode": "f1f6"
+    },
+    {
+        "class": "fa-regular fa-bell-slash",
+        "unicode": "f1f6"
+    },
+    {
+        "class": "fa-solid fa-bezier-curve",
+        "unicode": "f55b"
+    },
+    {
+        "class": "fa-solid fa-bicycle",
+        "unicode": "f206"
+    },
+    {
+        "class": "fa-brands fa-bilibili",
+        "unicode": "e3d9"
+    },
+    {
+        "class": "fa-brands fa-bimobject",
+        "unicode": "f378"
+    },
+    {
+        "class": "fa-solid fa-binoculars",
+        "unicode": "f1e5"
+    },
+    {
+        "class": "fa-solid fa-biohazard",
+        "unicode": "f780"
+    },
+    {
+        "class": "fa-brands fa-bitbucket",
+        "unicode": "f171"
+    },
+    {
+        "class": "fa-brands fa-bitcoin",
+        "unicode": "f379"
+    },
+    {
+        "class": "fa-solid fa-bitcoin-sign",
+        "unicode": "e0b4"
+    },
+    {
+        "class": "fa-brands fa-bity",
+        "unicode": "f37a"
+    },
+    {
+        "class": "fa-brands fa-black-tie",
+        "unicode": "f27e"
+    },
+    {
+        "class": "fa-brands fa-blackberry",
+        "unicode": "f37b"
+    },
+    {
+        "class": "fa-solid fa-blender",
+        "unicode": "f517"
+    },
+    {
+        "class": "fa-solid fa-blender-phone",
+        "unicode": "f6b6"
+    },
+    {
+        "class": "fa-solid fa-blog",
+        "unicode": "f781"
+    },
+    {
+        "class": "fa-brands fa-blogger",
+        "unicode": "f37c"
+    },
+    {
+        "class": "fa-brands fa-blogger-b",
+        "unicode": "f37d"
+    },
+    {
+        "class": "fa-brands fa-bluesky",
+        "unicode": "e671"
+    },
+    {
+        "class": "fa-brands fa-bluetooth",
+        "unicode": "f293"
+    },
+    {
+        "class": "fa-brands fa-bluetooth-b",
+        "unicode": "f294"
+    },
+    {
+        "class": "fa-solid fa-bold",
+        "unicode": "f032"
+    },
+    {
+        "class": "fa-solid fa-bolt",
+        "unicode": "f0e7"
+    },
+    {
+        "class": "fa-solid fa-bolt-lightning",
+        "unicode": "e0b7"
+    },
+    {
+        "class": "fa-solid fa-bomb",
+        "unicode": "f1e2"
+    },
+    {
+        "class": "fa-solid fa-bone",
+        "unicode": "f5d7"
+    },
+    {
+        "class": "fa-solid fa-bong",
+        "unicode": "f55c"
+    },
+    {
+        "class": "fa-solid fa-book",
+        "unicode": "f02d"
+    },
+    {
+        "class": "fa-solid fa-book-atlas",
+        "unicode": "f558"
+    },
+    {
+        "class": "fa-solid fa-book-bible",
+        "unicode": "f647"
+    },
+    {
+        "class": "fa-solid fa-book-bookmark",
+        "unicode": "e0bb"
+    },
+    {
+        "class": "fa-solid fa-book-journal-whills",
+        "unicode": "f66a"
+    },
+    {
+        "class": "fa-solid fa-book-medical",
+        "unicode": "f7e6"
+    },
+    {
+        "class": "fa-solid fa-book-open",
+        "unicode": "f518"
+    },
+    {
+        "class": "fa-solid fa-book-open-reader",
+        "unicode": "f5da"
+    },
+    {
+        "class": "fa-solid fa-book-quran",
+        "unicode": "f687"
+    },
+    {
+        "class": "fa-solid fa-book-skull",
+        "unicode": "f6b7"
+    },
+    {
+        "class": "fa-solid fa-book-tanakh",
+        "unicode": "f827"
+    },
+    {
+        "class": "fa-solid fa-bookmark",
+        "unicode": "f02e"
+    },
+    {
+        "class": "fa-regular fa-bookmark",
+        "unicode": "f02e"
+    },
+    {
+        "class": "fa-brands fa-bootstrap",
+        "unicode": "f836"
+    },
+    {
+        "class": "fa-solid fa-border-all",
+        "unicode": "f84c"
+    },
+    {
+        "class": "fa-solid fa-border-none",
+        "unicode": "f850"
+    },
+    {
+        "class": "fa-solid fa-border-top-left",
+        "unicode": "f853"
+    },
+    {
+        "class": "fa-solid fa-bore-hole",
+        "unicode": "e4c3"
+    },
+    {
+        "class": "fa-brands fa-bots",
+        "unicode": "e340"
+    },
+    {
+        "class": "fa-solid fa-bottle-droplet",
+        "unicode": "e4c4"
+    },
+    {
+        "class": "fa-solid fa-bottle-water",
+        "unicode": "e4c5"
+    },
+    {
+        "class": "fa-solid fa-bowl-food",
+        "unicode": "e4c6"
+    },
+    {
+        "class": "fa-solid fa-bowl-rice",
+        "unicode": "e2eb"
+    },
+    {
+        "class": "fa-solid fa-bowling-ball",
+        "unicode": "f436"
+    },
+    {
+        "class": "fa-solid fa-box",
+        "unicode": "f466"
+    },
+    {
+        "class": "fa-solid fa-box-archive",
+        "unicode": "f187"
+    },
+    {
+        "class": "fa-solid fa-box-open",
+        "unicode": "f49e"
+    },
+    {
+        "class": "fa-solid fa-box-tissue",
+        "unicode": "e05b"
+    },
+    {
+        "class": "fa-solid fa-boxes-packing",
+        "unicode": "e4c7"
+    },
+    {
+        "class": "fa-solid fa-boxes-stacked",
+        "unicode": "f468"
+    },
+    {
+        "class": "fa-solid fa-braille",
+        "unicode": "f2a1"
+    },
+    {
+        "class": "fa-solid fa-brain",
+        "unicode": "f5dc"
+    },
+    {
+        "class": "fa-brands fa-brave",
+        "unicode": "e63c"
+    },
+    {
+        "class": "fa-brands fa-brave-reverse",
+        "unicode": "e63d"
+    },
+    {
+        "class": "fa-solid fa-brazilian-real-sign",
+        "unicode": "e46c"
+    },
+    {
+        "class": "fa-solid fa-bread-slice",
+        "unicode": "f7ec"
+    },
+    {
+        "class": "fa-solid fa-bridge",
+        "unicode": "e4c8"
+    },
+    {
+        "class": "fa-solid fa-bridge-circle-check",
+        "unicode": "e4c9"
+    },
+    {
+        "class": "fa-solid fa-bridge-circle-exclamation",
+        "unicode": "e4ca"
+    },
+    {
+        "class": "fa-solid fa-bridge-circle-xmark",
+        "unicode": "e4cb"
+    },
+    {
+        "class": "fa-solid fa-bridge-lock",
+        "unicode": "e4cc"
+    },
+    {
+        "class": "fa-solid fa-bridge-water",
+        "unicode": "e4ce"
+    },
+    {
+        "class": "fa-solid fa-briefcase",
+        "unicode": "f0b1"
+    },
+    {
+        "class": "fa-solid fa-briefcase-medical",
+        "unicode": "f469"
+    },
+    {
+        "class": "fa-solid fa-broom",
+        "unicode": "f51a"
+    },
+    {
+        "class": "fa-solid fa-broom-ball",
+        "unicode": "f458"
+    },
+    {
+        "class": "fa-solid fa-brush",
+        "unicode": "f55d"
+    },
+    {
+        "class": "fa-brands fa-btc",
+        "unicode": "f15a"
+    },
+    {
+        "class": "fa-solid fa-bucket",
+        "unicode": "e4cf"
+    },
+    {
+        "class": "fa-brands fa-buffer",
+        "unicode": "f837"
+    },
+    {
+        "class": "fa-solid fa-bug",
+        "unicode": "f188"
+    },
+    {
+        "class": "fa-solid fa-bug-slash",
+        "unicode": "e490"
+    },
+    {
+        "class": "fa-solid fa-bugs",
+        "unicode": "e4d0"
+    },
+    {
+        "class": "fa-solid fa-building",
+        "unicode": "f1ad"
+    },
+    {
+        "class": "fa-regular fa-building",
+        "unicode": "f1ad"
+    },
+    {
+        "class": "fa-solid fa-building-circle-arrow-right",
+        "unicode": "e4d1"
+    },
+    {
+        "class": "fa-solid fa-building-circle-check",
+        "unicode": "e4d2"
+    },
+    {
+        "class": "fa-solid fa-building-circle-exclamation",
+        "unicode": "e4d3"
+    },
+    {
+        "class": "fa-solid fa-building-circle-xmark",
+        "unicode": "e4d4"
+    },
+    {
+        "class": "fa-solid fa-building-columns",
+        "unicode": "f19c"
+    },
+    {
+        "class": "fa-solid fa-building-flag",
+        "unicode": "e4d5"
+    },
+    {
+        "class": "fa-solid fa-building-lock",
+        "unicode": "e4d6"
+    },
+    {
+        "class": "fa-solid fa-building-ngo",
+        "unicode": "e4d7"
+    },
+    {
+        "class": "fa-solid fa-building-shield",
+        "unicode": "e4d8"
+    },
+    {
+        "class": "fa-solid fa-building-un",
+        "unicode": "e4d9"
+    },
+    {
+        "class": "fa-solid fa-building-user",
+        "unicode": "e4da"
+    },
+    {
+        "class": "fa-solid fa-building-wheat",
+        "unicode": "e4db"
+    },
+    {
+        "class": "fa-solid fa-bullhorn",
+        "unicode": "f0a1"
+    },
+    {
+        "class": "fa-solid fa-bullseye",
+        "unicode": "f140"
+    },
+    {
+        "class": "fa-solid fa-burger",
+        "unicode": "f805"
+    },
+    {
+        "class": "fa-brands fa-buromobelexperte",
+        "unicode": "f37f"
+    },
+    {
+        "class": "fa-solid fa-burst",
+        "unicode": "e4dc"
+    },
+    {
+        "class": "fa-solid fa-bus",
+        "unicode": "f207"
+    },
+    {
+        "class": "fa-solid fa-bus-simple",
+        "unicode": "f55e"
+    },
+    {
+        "class": "fa-solid fa-business-time",
+        "unicode": "f64a"
+    },
+    {
+        "class": "fa-brands fa-buy-n-large",
+        "unicode": "f8a6"
+    },
+    {
+        "class": "fa-brands fa-buysellads",
+        "unicode": "f20d"
+    },
+    {
+        "class": "fa-solid fa-c",
+        "unicode": "43"
+    },
+    {
+        "class": "fa-solid fa-cable-car",
+        "unicode": "f7da"
+    },
+    {
+        "class": "fa-solid fa-cake-candles",
+        "unicode": "f1fd"
+    },
+    {
+        "class": "fa-solid fa-calculator",
+        "unicode": "f1ec"
+    },
+    {
+        "class": "fa-solid fa-calendar",
+        "unicode": "f133"
+    },
+    {
+        "class": "fa-regular fa-calendar",
+        "unicode": "f133"
+    },
+    {
+        "class": "fa-solid fa-calendar-check",
+        "unicode": "f274"
+    },
+    {
+        "class": "fa-regular fa-calendar-check",
+        "unicode": "f274"
+    },
+    {
+        "class": "fa-solid fa-calendar-day",
+        "unicode": "f783"
+    },
+    {
+        "class": "fa-solid fa-calendar-days",
+        "unicode": "f073"
+    },
+    {
+        "class": "fa-regular fa-calendar-days",
+        "unicode": "f073"
+    },
+    {
+        "class": "fa-solid fa-calendar-minus",
+        "unicode": "f272"
+    },
+    {
+        "class": "fa-regular fa-calendar-minus",
+        "unicode": "f272"
+    },
+    {
+        "class": "fa-solid fa-calendar-plus",
+        "unicode": "f271"
+    },
+    {
+        "class": "fa-regular fa-calendar-plus",
+        "unicode": "f271"
+    },
+    {
+        "class": "fa-solid fa-calendar-week",
+        "unicode": "f784"
+    },
+    {
+        "class": "fa-solid fa-calendar-xmark",
+        "unicode": "f273"
+    },
+    {
+        "class": "fa-regular fa-calendar-xmark",
+        "unicode": "f273"
+    },
+    {
+        "class": "fa-solid fa-camera",
+        "unicode": "f030"
+    },
+    {
+        "class": "fa-solid fa-camera-retro",
+        "unicode": "f083"
+    },
+    {
+        "class": "fa-solid fa-camera-rotate",
+        "unicode": "e0d8"
+    },
+    {
+        "class": "fa-solid fa-campground",
+        "unicode": "f6bb"
+    },
+    {
+        "class": "fa-brands fa-canadian-maple-leaf",
+        "unicode": "f785"
+    },
+    {
+        "class": "fa-solid fa-candy-cane",
+        "unicode": "f786"
+    },
+    {
+        "class": "fa-solid fa-cannabis",
+        "unicode": "f55f"
+    },
+    {
+        "class": "fa-solid fa-capsules",
+        "unicode": "f46b"
+    },
+    {
+        "class": "fa-solid fa-car",
+        "unicode": "f1b9"
+    },
+    {
+        "class": "fa-solid fa-car-battery",
+        "unicode": "f5df"
+    },
+    {
+        "class": "fa-solid fa-car-burst",
+        "unicode": "f5e1"
+    },
+    {
+        "class": "fa-solid fa-car-on",
+        "unicode": "e4dd"
+    },
+    {
+        "class": "fa-solid fa-car-rear",
+        "unicode": "f5de"
+    },
+    {
+        "class": "fa-solid fa-car-side",
+        "unicode": "f5e4"
+    },
+    {
+        "class": "fa-solid fa-car-tunnel",
+        "unicode": "e4de"
+    },
+    {
+        "class": "fa-solid fa-caravan",
+        "unicode": "f8ff"
+    },
+    {
+        "class": "fa-solid fa-caret-down",
+        "unicode": "f0d7"
+    },
+    {
+        "class": "fa-solid fa-caret-left",
+        "unicode": "f0d9"
+    },
+    {
+        "class": "fa-solid fa-caret-right",
+        "unicode": "f0da"
+    },
+    {
+        "class": "fa-solid fa-caret-up",
+        "unicode": "f0d8"
+    },
+    {
+        "class": "fa-solid fa-carrot",
+        "unicode": "f787"
+    },
+    {
+        "class": "fa-solid fa-cart-arrow-down",
+        "unicode": "f218"
+    },
+    {
+        "class": "fa-solid fa-cart-flatbed",
+        "unicode": "f474"
+    },
+    {
+        "class": "fa-solid fa-cart-flatbed-suitcase",
+        "unicode": "f59d"
+    },
+    {
+        "class": "fa-solid fa-cart-plus",
+        "unicode": "f217"
+    },
+    {
+        "class": "fa-solid fa-cart-shopping",
+        "unicode": "f07a"
+    },
+    {
+        "class": "fa-solid fa-cash-register",
+        "unicode": "f788"
+    },
+    {
+        "class": "fa-solid fa-cat",
+        "unicode": "f6be"
+    },
+    {
+        "class": "fa-brands fa-cc-amazon-pay",
+        "unicode": "f42d"
+    },
+    {
+        "class": "fa-brands fa-cc-amex",
+        "unicode": "f1f3"
+    },
+    {
+        "class": "fa-brands fa-cc-apple-pay",
+        "unicode": "f416"
+    },
+    {
+        "class": "fa-brands fa-cc-diners-club",
+        "unicode": "f24c"
+    },
+    {
+        "class": "fa-brands fa-cc-discover",
+        "unicode": "f1f2"
+    },
+    {
+        "class": "fa-brands fa-cc-jcb",
+        "unicode": "f24b"
+    },
+    {
+        "class": "fa-brands fa-cc-mastercard",
+        "unicode": "f1f1"
+    },
+    {
+        "class": "fa-brands fa-cc-paypal",
+        "unicode": "f1f4"
+    },
+    {
+        "class": "fa-brands fa-cc-stripe",
+        "unicode": "f1f5"
+    },
+    {
+        "class": "fa-brands fa-cc-visa",
+        "unicode": "f1f0"
+    },
+    {
+        "class": "fa-solid fa-cedi-sign",
+        "unicode": "e0df"
+    },
+    {
+        "class": "fa-solid fa-cent-sign",
+        "unicode": "e3f5"
+    },
+    {
+        "class": "fa-brands fa-centercode",
+        "unicode": "f380"
+    },
+    {
+        "class": "fa-brands fa-centos",
+        "unicode": "f789"
+    },
+    {
+        "class": "fa-solid fa-certificate",
+        "unicode": "f0a3"
+    },
+    {
+        "class": "fa-solid fa-chair",
+        "unicode": "f6c0"
+    },
+    {
+        "class": "fa-solid fa-chalkboard",
+        "unicode": "f51b"
+    },
+    {
+        "class": "fa-solid fa-chalkboard-user",
+        "unicode": "f51c"
+    },
+    {
+        "class": "fa-solid fa-champagne-glasses",
+        "unicode": "f79f"
+    },
+    {
+        "class": "fa-solid fa-charging-station",
+        "unicode": "f5e7"
+    },
+    {
+        "class": "fa-solid fa-chart-area",
+        "unicode": "f1fe"
+    },
+    {
+        "class": "fa-solid fa-chart-bar",
+        "unicode": "f080"
+    },
+    {
+        "class": "fa-regular fa-chart-bar",
+        "unicode": "f080"
+    },
+    {
+        "class": "fa-solid fa-chart-column",
+        "unicode": "e0e3"
+    },
+    {
+        "class": "fa-solid fa-chart-diagram",
+        "unicode": "e695"
+    },
+    {
+        "class": "fa-solid fa-chart-gantt",
+        "unicode": "e0e4"
+    },
+    {
+        "class": "fa-solid fa-chart-line",
+        "unicode": "f201"
+    },
+    {
+        "class": "fa-solid fa-chart-pie",
+        "unicode": "f200"
+    },
+    {
+        "class": "fa-solid fa-chart-simple",
+        "unicode": "e473"
+    },
+    {
+        "class": "fa-solid fa-check",
+        "unicode": "f00c"
+    },
+    {
+        "class": "fa-solid fa-check-double",
+        "unicode": "f560"
+    },
+    {
+        "class": "fa-solid fa-check-to-slot",
+        "unicode": "f772"
+    },
+    {
+        "class": "fa-solid fa-cheese",
+        "unicode": "f7ef"
+    },
+    {
+        "class": "fa-solid fa-chess",
+        "unicode": "f439"
+    },
+    {
+        "class": "fa-solid fa-chess-bishop",
+        "unicode": "f43a"
+    },
+    {
+        "class": "fa-regular fa-chess-bishop",
+        "unicode": "f43a"
+    },
+    {
+        "class": "fa-solid fa-chess-board",
+        "unicode": "f43c"
+    },
+    {
+        "class": "fa-solid fa-chess-king",
+        "unicode": "f43f"
+    },
+    {
+        "class": "fa-regular fa-chess-king",
+        "unicode": "f43f"
+    },
+    {
+        "class": "fa-solid fa-chess-knight",
+        "unicode": "f441"
+    },
+    {
+        "class": "fa-regular fa-chess-knight",
+        "unicode": "f441"
+    },
+    {
+        "class": "fa-solid fa-chess-pawn",
+        "unicode": "f443"
+    },
+    {
+        "class": "fa-regular fa-chess-pawn",
+        "unicode": "f443"
+    },
+    {
+        "class": "fa-solid fa-chess-queen",
+        "unicode": "f445"
+    },
+    {
+        "class": "fa-regular fa-chess-queen",
+        "unicode": "f445"
+    },
+    {
+        "class": "fa-solid fa-chess-rook",
+        "unicode": "f447"
+    },
+    {
+        "class": "fa-regular fa-chess-rook",
+        "unicode": "f447"
+    },
+    {
+        "class": "fa-solid fa-chevron-down",
+        "unicode": "f078"
+    },
+    {
+        "class": "fa-solid fa-chevron-left",
+        "unicode": "f053"
+    },
+    {
+        "class": "fa-solid fa-chevron-right",
+        "unicode": "f054"
+    },
+    {
+        "class": "fa-solid fa-chevron-up",
+        "unicode": "f077"
+    },
+    {
+        "class": "fa-solid fa-child",
+        "unicode": "f1ae"
+    },
+    {
+        "class": "fa-solid fa-child-combatant",
+        "unicode": "e4e0"
+    },
+    {
+        "class": "fa-solid fa-child-dress",
+        "unicode": "e59c"
+    },
+    {
+        "class": "fa-solid fa-child-reaching",
+        "unicode": "e59d"
+    },
+    {
+        "class": "fa-solid fa-children",
+        "unicode": "e4e1"
+    },
+    {
+        "class": "fa-brands fa-chrome",
+        "unicode": "f268"
+    },
+    {
+        "class": "fa-brands fa-chromecast",
+        "unicode": "f838"
+    },
+    {
+        "class": "fa-solid fa-church",
+        "unicode": "f51d"
+    },
+    {
+        "class": "fa-solid fa-circle",
+        "unicode": "f111"
+    },
+    {
+        "class": "fa-regular fa-circle",
+        "unicode": "f111"
+    },
+    {
+        "class": "fa-solid fa-circle-arrow-down",
+        "unicode": "f0ab"
+    },
+    {
+        "class": "fa-solid fa-circle-arrow-left",
+        "unicode": "f0a8"
+    },
+    {
+        "class": "fa-solid fa-circle-arrow-right",
+        "unicode": "f0a9"
+    },
+    {
+        "class": "fa-solid fa-circle-arrow-up",
+        "unicode": "f0aa"
+    },
+    {
+        "class": "fa-solid fa-circle-check",
+        "unicode": "f058"
+    },
+    {
+        "class": "fa-regular fa-circle-check",
+        "unicode": "f058"
+    },
+    {
+        "class": "fa-solid fa-circle-chevron-down",
+        "unicode": "f13a"
+    },
+    {
+        "class": "fa-solid fa-circle-chevron-left",
+        "unicode": "f137"
+    },
+    {
+        "class": "fa-solid fa-circle-chevron-right",
+        "unicode": "f138"
+    },
+    {
+        "class": "fa-solid fa-circle-chevron-up",
+        "unicode": "f139"
+    },
+    {
+        "class": "fa-solid fa-circle-dollar-to-slot",
+        "unicode": "f4b9"
+    },
+    {
+        "class": "fa-solid fa-circle-dot",
+        "unicode": "f192"
+    },
+    {
+        "class": "fa-regular fa-circle-dot",
+        "unicode": "f192"
+    },
+    {
+        "class": "fa-solid fa-circle-down",
+        "unicode": "f358"
+    },
+    {
+        "class": "fa-regular fa-circle-down",
+        "unicode": "f358"
+    },
+    {
+        "class": "fa-solid fa-circle-exclamation",
+        "unicode": "f06a"
+    },
+    {
+        "class": "fa-solid fa-circle-h",
+        "unicode": "f47e"
+    },
+    {
+        "class": "fa-solid fa-circle-half-stroke",
+        "unicode": "f042"
+    },
+    {
+        "class": "fa-solid fa-circle-info",
+        "unicode": "f05a"
+    },
+    {
+        "class": "fa-solid fa-circle-left",
+        "unicode": "f359"
+    },
+    {
+        "class": "fa-regular fa-circle-left",
+        "unicode": "f359"
+    },
+    {
+        "class": "fa-solid fa-circle-minus",
+        "unicode": "f056"
+    },
+    {
+        "class": "fa-solid fa-circle-nodes",
+        "unicode": "e4e2"
+    },
+    {
+        "class": "fa-solid fa-circle-notch",
+        "unicode": "f1ce"
+    },
+    {
+        "class": "fa-solid fa-circle-pause",
+        "unicode": "f28b"
+    },
+    {
+        "class": "fa-regular fa-circle-pause",
+        "unicode": "f28b"
+    },
+    {
+        "class": "fa-solid fa-circle-play",
+        "unicode": "f144"
+    },
+    {
+        "class": "fa-regular fa-circle-play",
+        "unicode": "f144"
+    },
+    {
+        "class": "fa-solid fa-circle-plus",
+        "unicode": "f055"
+    },
+    {
+        "class": "fa-solid fa-circle-question",
+        "unicode": "f059"
+    },
+    {
+        "class": "fa-regular fa-circle-question",
+        "unicode": "f059"
+    },
+    {
+        "class": "fa-solid fa-circle-radiation",
+        "unicode": "f7ba"
+    },
+    {
+        "class": "fa-solid fa-circle-right",
+        "unicode": "f35a"
+    },
+    {
+        "class": "fa-regular fa-circle-right",
+        "unicode": "f35a"
+    },
+    {
+        "class": "fa-solid fa-circle-stop",
+        "unicode": "f28d"
+    },
+    {
+        "class": "fa-regular fa-circle-stop",
+        "unicode": "f28d"
+    },
+    {
+        "class": "fa-solid fa-circle-up",
+        "unicode": "f35b"
+    },
+    {
+        "class": "fa-regular fa-circle-up",
+        "unicode": "f35b"
+    },
+    {
+        "class": "fa-solid fa-circle-user",
+        "unicode": "f2bd"
+    },
+    {
+        "class": "fa-regular fa-circle-user",
+        "unicode": "f2bd"
+    },
+    {
+        "class": "fa-solid fa-circle-xmark",
+        "unicode": "f057"
+    },
+    {
+        "class": "fa-regular fa-circle-xmark",
+        "unicode": "f057"
+    },
+    {
+        "class": "fa-solid fa-city",
+        "unicode": "f64f"
+    },
+    {
+        "class": "fa-solid fa-clapperboard",
+        "unicode": "e131"
+    },
+    {
+        "class": "fa-solid fa-clipboard",
+        "unicode": "f328"
+    },
+    {
+        "class": "fa-regular fa-clipboard",
+        "unicode": "f328"
+    },
+    {
+        "class": "fa-solid fa-clipboard-check",
+        "unicode": "f46c"
+    },
+    {
+        "class": "fa-solid fa-clipboard-list",
+        "unicode": "f46d"
+    },
+    {
+        "class": "fa-solid fa-clipboard-question",
+        "unicode": "e4e3"
+    },
+    {
+        "class": "fa-solid fa-clipboard-user",
+        "unicode": "f7f3"
+    },
+    {
+        "class": "fa-solid fa-clock",
+        "unicode": "f017"
+    },
+    {
+        "class": "fa-regular fa-clock",
+        "unicode": "f017"
+    },
+    {
+        "class": "fa-solid fa-clock-rotate-left",
+        "unicode": "f1da"
+    },
+    {
+        "class": "fa-solid fa-clone",
+        "unicode": "f24d"
+    },
+    {
+        "class": "fa-regular fa-clone",
+        "unicode": "f24d"
+    },
+    {
+        "class": "fa-solid fa-closed-captioning",
+        "unicode": "f20a"
+    },
+    {
+        "class": "fa-regular fa-closed-captioning",
+        "unicode": "f20a"
+    },
+    {
+        "class": "fa-solid fa-cloud",
+        "unicode": "f0c2"
+    },
+    {
+        "class": "fa-solid fa-cloud-arrow-down",
+        "unicode": "f0ed"
+    },
+    {
+        "class": "fa-solid fa-cloud-arrow-up",
+        "unicode": "f0ee"
+    },
+    {
+        "class": "fa-solid fa-cloud-bolt",
+        "unicode": "f76c"
+    },
+    {
+        "class": "fa-solid fa-cloud-meatball",
+        "unicode": "f73b"
+    },
+    {
+        "class": "fa-solid fa-cloud-moon",
+        "unicode": "f6c3"
+    },
+    {
+        "class": "fa-solid fa-cloud-moon-rain",
+        "unicode": "f73c"
+    },
+    {
+        "class": "fa-solid fa-cloud-rain",
+        "unicode": "f73d"
+    },
+    {
+        "class": "fa-solid fa-cloud-showers-heavy",
+        "unicode": "f740"
+    },
+    {
+        "class": "fa-solid fa-cloud-showers-water",
+        "unicode": "e4e4"
+    },
+    {
+        "class": "fa-solid fa-cloud-sun",
+        "unicode": "f6c4"
+    },
+    {
+        "class": "fa-solid fa-cloud-sun-rain",
+        "unicode": "f743"
+    },
+    {
+        "class": "fa-brands fa-cloudflare",
+        "unicode": "e07d"
+    },
+    {
+        "class": "fa-brands fa-cloudscale",
+        "unicode": "f383"
+    },
+    {
+        "class": "fa-brands fa-cloudsmith",
+        "unicode": "f384"
+    },
+    {
+        "class": "fa-brands fa-cloudversify",
+        "unicode": "f385"
+    },
+    {
+        "class": "fa-solid fa-clover",
+        "unicode": "e139"
+    },
+    {
+        "class": "fa-brands fa-cmplid",
+        "unicode": "e360"
+    },
+    {
+        "class": "fa-solid fa-code",
+        "unicode": "f121"
+    },
+    {
+        "class": "fa-solid fa-code-branch",
+        "unicode": "f126"
+    },
+    {
+        "class": "fa-solid fa-code-commit",
+        "unicode": "f386"
+    },
+    {
+        "class": "fa-solid fa-code-compare",
+        "unicode": "e13a"
+    },
+    {
+        "class": "fa-solid fa-code-fork",
+        "unicode": "e13b"
+    },
+    {
+        "class": "fa-solid fa-code-merge",
+        "unicode": "f387"
+    },
+    {
+        "class": "fa-solid fa-code-pull-request",
+        "unicode": "e13c"
+    },
+    {
+        "class": "fa-brands fa-codepen",
+        "unicode": "f1cb"
+    },
+    {
+        "class": "fa-brands fa-codiepie",
+        "unicode": "f284"
+    },
+    {
+        "class": "fa-solid fa-coins",
+        "unicode": "f51e"
+    },
+    {
+        "class": "fa-solid fa-colon-sign",
+        "unicode": "e140"
+    },
+    {
+        "class": "fa-solid fa-comment",
+        "unicode": "f075"
+    },
+    {
+        "class": "fa-regular fa-comment",
+        "unicode": "f075"
+    },
+    {
+        "class": "fa-solid fa-comment-dollar",
+        "unicode": "f651"
+    },
+    {
+        "class": "fa-solid fa-comment-dots",
+        "unicode": "f4ad"
+    },
+    {
+        "class": "fa-regular fa-comment-dots",
+        "unicode": "f4ad"
+    },
+    {
+        "class": "fa-solid fa-comment-medical",
+        "unicode": "f7f5"
+    },
+    {
+        "class": "fa-solid fa-comment-nodes",
+        "unicode": "e696"
+    },
+    {
+        "class": "fa-solid fa-comment-slash",
+        "unicode": "f4b3"
+    },
+    {
+        "class": "fa-solid fa-comment-sms",
+        "unicode": "f7cd"
+    },
+    {
+        "class": "fa-solid fa-comments",
+        "unicode": "f086"
+    },
+    {
+        "class": "fa-regular fa-comments",
+        "unicode": "f086"
+    },
+    {
+        "class": "fa-solid fa-comments-dollar",
+        "unicode": "f653"
+    },
+    {
+        "class": "fa-solid fa-compact-disc",
+        "unicode": "f51f"
+    },
+    {
+        "class": "fa-solid fa-compass",
+        "unicode": "f14e"
+    },
+    {
+        "class": "fa-regular fa-compass",
+        "unicode": "f14e"
+    },
+    {
+        "class": "fa-solid fa-compass-drafting",
+        "unicode": "f568"
+    },
+    {
+        "class": "fa-solid fa-compress",
+        "unicode": "f066"
+    },
+    {
+        "class": "fa-solid fa-computer",
+        "unicode": "e4e5"
+    },
+    {
+        "class": "fa-solid fa-computer-mouse",
+        "unicode": "f8cc"
+    },
+    {
+        "class": "fa-brands fa-confluence",
+        "unicode": "f78d"
+    },
+    {
+        "class": "fa-brands fa-connectdevelop",
+        "unicode": "f20e"
+    },
+    {
+        "class": "fa-brands fa-contao",
+        "unicode": "f26d"
+    },
+    {
+        "class": "fa-solid fa-cookie",
+        "unicode": "f563"
+    },
+    {
+        "class": "fa-solid fa-cookie-bite",
+        "unicode": "f564"
+    },
+    {
+        "class": "fa-solid fa-copy",
+        "unicode": "f0c5"
+    },
+    {
+        "class": "fa-regular fa-copy",
+        "unicode": "f0c5"
+    },
+    {
+        "class": "fa-solid fa-copyright",
+        "unicode": "f1f9"
+    },
+    {
+        "class": "fa-regular fa-copyright",
+        "unicode": "f1f9"
+    },
+    {
+        "class": "fa-brands fa-cotton-bureau",
+        "unicode": "f89e"
+    },
+    {
+        "class": "fa-solid fa-couch",
+        "unicode": "f4b8"
+    },
+    {
+        "class": "fa-solid fa-cow",
+        "unicode": "f6c8"
+    },
+    {
+        "class": "fa-brands fa-cpanel",
+        "unicode": "f388"
+    },
+    {
+        "class": "fa-brands fa-creative-commons",
+        "unicode": "f25e"
+    },
+    {
+        "class": "fa-brands fa-creative-commons-by",
+        "unicode": "f4e7"
+    },
+    {
+        "class": "fa-brands fa-creative-commons-nc",
+        "unicode": "f4e8"
+    },
+    {
+        "class": "fa-brands fa-creative-commons-nc-eu",
+        "unicode": "f4e9"
+    },
+    {
+        "class": "fa-brands fa-creative-commons-nc-jp",
+        "unicode": "f4ea"
+    },
+    {
+        "class": "fa-brands fa-creative-commons-nd",
+        "unicode": "f4eb"
+    },
+    {
+        "class": "fa-brands fa-creative-commons-pd",
+        "unicode": "f4ec"
+    },
+    {
+        "class": "fa-brands fa-creative-commons-pd-alt",
+        "unicode": "f4ed"
+    },
+    {
+        "class": "fa-brands fa-creative-commons-remix",
+        "unicode": "f4ee"
+    },
+    {
+        "class": "fa-brands fa-creative-commons-sa",
+        "unicode": "f4ef"
+    },
+    {
+        "class": "fa-brands fa-creative-commons-sampling",
+        "unicode": "f4f0"
+    },
+    {
+        "class": "fa-brands fa-creative-commons-sampling-plus",
+        "unicode": "f4f1"
+    },
+    {
+        "class": "fa-brands fa-creative-commons-share",
+        "unicode": "f4f2"
+    },
+    {
+        "class": "fa-brands fa-creative-commons-zero",
+        "unicode": "f4f3"
+    },
+    {
+        "class": "fa-solid fa-credit-card",
+        "unicode": "f09d"
+    },
+    {
+        "class": "fa-regular fa-credit-card",
+        "unicode": "f09d"
+    },
+    {
+        "class": "fa-brands fa-critical-role",
+        "unicode": "f6c9"
+    },
+    {
+        "class": "fa-solid fa-crop",
+        "unicode": "f125"
+    },
+    {
+        "class": "fa-solid fa-crop-simple",
+        "unicode": "f565"
+    },
+    {
+        "class": "fa-solid fa-cross",
+        "unicode": "f654"
+    },
+    {
+        "class": "fa-solid fa-crosshairs",
+        "unicode": "f05b"
+    },
+    {
+        "class": "fa-solid fa-crow",
+        "unicode": "f520"
+    },
+    {
+        "class": "fa-solid fa-crown",
+        "unicode": "f521"
+    },
+    {
+        "class": "fa-solid fa-crutch",
+        "unicode": "f7f7"
+    },
+    {
+        "class": "fa-solid fa-cruzeiro-sign",
+        "unicode": "e152"
+    },
+    {
+        "class": "fa-brands fa-css",
+        "unicode": "e6a2"
+    },
+    {
+        "class": "fa-brands fa-css3",
+        "unicode": "f13c"
+    },
+    {
+        "class": "fa-brands fa-css3-alt",
+        "unicode": "f38b"
+    },
+    {
+        "class": "fa-solid fa-cube",
+        "unicode": "f1b2"
+    },
+    {
+        "class": "fa-solid fa-cubes",
+        "unicode": "f1b3"
+    },
+    {
+        "class": "fa-solid fa-cubes-stacked",
+        "unicode": "e4e6"
+    },
+    {
+        "class": "fa-brands fa-cuttlefish",
+        "unicode": "f38c"
+    },
+    {
+        "class": "fa-solid fa-d",
+        "unicode": "44"
+    },
+    {
+        "class": "fa-brands fa-d-and-d",
+        "unicode": "f38d"
+    },
+    {
+        "class": "fa-brands fa-d-and-d-beyond",
+        "unicode": "f6ca"
+    },
+    {
+        "class": "fa-brands fa-dailymotion",
+        "unicode": "e052"
+    },
+    {
+        "class": "fa-brands fa-dart-lang",
+        "unicode": "e693"
+    },
+    {
+        "class": "fa-brands fa-dashcube",
+        "unicode": "f210"
+    },
+    {
+        "class": "fa-solid fa-database",
+        "unicode": "f1c0"
+    },
+    {
+        "class": "fa-brands fa-debian",
+        "unicode": "e60b"
+    },
+    {
+        "class": "fa-brands fa-deezer",
+        "unicode": "e077"
+    },
+    {
+        "class": "fa-solid fa-delete-left",
+        "unicode": "f55a"
+    },
+    {
+        "class": "fa-brands fa-delicious",
+        "unicode": "f1a5"
+    },
+    {
+        "class": "fa-solid fa-democrat",
+        "unicode": "f747"
+    },
+    {
+        "class": "fa-brands fa-deploydog",
+        "unicode": "f38e"
+    },
+    {
+        "class": "fa-brands fa-deskpro",
+        "unicode": "f38f"
+    },
+    {
+        "class": "fa-solid fa-desktop",
+        "unicode": "f390"
+    },
+    {
+        "class": "fa-brands fa-dev",
+        "unicode": "f6cc"
+    },
+    {
+        "class": "fa-brands fa-deviantart",
+        "unicode": "f1bd"
+    },
+    {
+        "class": "fa-solid fa-dharmachakra",
+        "unicode": "f655"
+    },
+    {
+        "class": "fa-brands fa-dhl",
+        "unicode": "f790"
+    },
+    {
+        "class": "fa-solid fa-diagram-next",
+        "unicode": "e476"
+    },
+    {
+        "class": "fa-solid fa-diagram-predecessor",
+        "unicode": "e477"
+    },
+    {
+        "class": "fa-solid fa-diagram-project",
+        "unicode": "f542"
+    },
+    {
+        "class": "fa-solid fa-diagram-successor",
+        "unicode": "e47a"
+    },
+    {
+        "class": "fa-solid fa-diamond",
+        "unicode": "f219"
+    },
+    {
+        "class": "fa-solid fa-diamond-turn-right",
+        "unicode": "f5eb"
+    },
+    {
+        "class": "fa-brands fa-diaspora",
+        "unicode": "f791"
+    },
+    {
+        "class": "fa-solid fa-dice",
+        "unicode": "f522"
+    },
+    {
+        "class": "fa-solid fa-dice-d20",
+        "unicode": "f6cf"
+    },
+    {
+        "class": "fa-solid fa-dice-d6",
+        "unicode": "f6d1"
+    },
+    {
+        "class": "fa-solid fa-dice-five",
+        "unicode": "f523"
+    },
+    {
+        "class": "fa-solid fa-dice-four",
+        "unicode": "f524"
+    },
+    {
+        "class": "fa-solid fa-dice-one",
+        "unicode": "f525"
+    },
+    {
+        "class": "fa-solid fa-dice-six",
+        "unicode": "f526"
+    },
+    {
+        "class": "fa-solid fa-dice-three",
+        "unicode": "f527"
+    },
+    {
+        "class": "fa-solid fa-dice-two",
+        "unicode": "f528"
+    },
+    {
+        "class": "fa-brands fa-digg",
+        "unicode": "f1a6"
+    },
+    {
+        "class": "fa-brands fa-digital-ocean",
+        "unicode": "f391"
+    },
+    {
+        "class": "fa-brands fa-discord",
+        "unicode": "f392"
+    },
+    {
+        "class": "fa-brands fa-discourse",
+        "unicode": "f393"
+    },
+    {
+        "class": "fa-solid fa-disease",
+        "unicode": "f7fa"
+    },
+    {
+        "class": "fa-solid fa-display",
+        "unicode": "e163"
+    },
+    {
+        "class": "fa-solid fa-divide",
+        "unicode": "f529"
+    },
+    {
+        "class": "fa-solid fa-dna",
+        "unicode": "f471"
+    },
+    {
+        "class": "fa-brands fa-dochub",
+        "unicode": "f394"
+    },
+    {
+        "class": "fa-brands fa-docker",
+        "unicode": "f395"
+    },
+    {
+        "class": "fa-solid fa-dog",
+        "unicode": "f6d3"
+    },
+    {
+        "class": "fa-solid fa-dollar-sign",
+        "unicode": "24"
+    },
+    {
+        "class": "fa-solid fa-dolly",
+        "unicode": "f472"
+    },
+    {
+        "class": "fa-solid fa-dong-sign",
+        "unicode": "e169"
+    },
+    {
+        "class": "fa-solid fa-door-closed",
+        "unicode": "f52a"
+    },
+    {
+        "class": "fa-solid fa-door-open",
+        "unicode": "f52b"
+    },
+    {
+        "class": "fa-solid fa-dove",
+        "unicode": "f4ba"
+    },
+    {
+        "class": "fa-solid fa-down-left-and-up-right-to-center",
+        "unicode": "f422"
+    },
+    {
+        "class": "fa-solid fa-down-long",
+        "unicode": "f309"
+    },
+    {
+        "class": "fa-solid fa-download",
+        "unicode": "f019"
+    },
+    {
+        "class": "fa-brands fa-draft2digital",
+        "unicode": "f396"
+    },
+    {
+        "class": "fa-solid fa-dragon",
+        "unicode": "f6d5"
+    },
+    {
+        "class": "fa-solid fa-draw-polygon",
+        "unicode": "f5ee"
+    },
+    {
+        "class": "fa-brands fa-dribbble",
+        "unicode": "f17d"
+    },
+    {
+        "class": "fa-brands fa-dropbox",
+        "unicode": "f16b"
+    },
+    {
+        "class": "fa-solid fa-droplet",
+        "unicode": "f043"
+    },
+    {
+        "class": "fa-solid fa-droplet-slash",
+        "unicode": "f5c7"
+    },
+    {
+        "class": "fa-solid fa-drum",
+        "unicode": "f569"
+    },
+    {
+        "class": "fa-solid fa-drum-steelpan",
+        "unicode": "f56a"
+    },
+    {
+        "class": "fa-solid fa-drumstick-bite",
+        "unicode": "f6d7"
+    },
+    {
+        "class": "fa-brands fa-drupal",
+        "unicode": "f1a9"
+    },
+    {
+        "class": "fa-solid fa-dumbbell",
+        "unicode": "f44b"
+    },
+    {
+        "class": "fa-solid fa-dumpster",
+        "unicode": "f793"
+    },
+    {
+        "class": "fa-solid fa-dumpster-fire",
+        "unicode": "f794"
+    },
+    {
+        "class": "fa-solid fa-dungeon",
+        "unicode": "f6d9"
+    },
+    {
+        "class": "fa-brands fa-dyalog",
+        "unicode": "f399"
+    },
+    {
+        "class": "fa-solid fa-e",
+        "unicode": "45"
+    },
+    {
+        "class": "fa-solid fa-ear-deaf",
+        "unicode": "f2a4"
+    },
+    {
+        "class": "fa-solid fa-ear-listen",
+        "unicode": "f2a2"
+    },
+    {
+        "class": "fa-brands fa-earlybirds",
+        "unicode": "f39a"
+    },
+    {
+        "class": "fa-solid fa-earth-africa",
+        "unicode": "f57c"
+    },
+    {
+        "class": "fa-solid fa-earth-americas",
+        "unicode": "f57d"
+    },
+    {
+        "class": "fa-solid fa-earth-asia",
+        "unicode": "f57e"
+    },
+    {
+        "class": "fa-solid fa-earth-europe",
+        "unicode": "f7a2"
+    },
+    {
+        "class": "fa-solid fa-earth-oceania",
+        "unicode": "e47b"
+    },
+    {
+        "class": "fa-brands fa-ebay",
+        "unicode": "f4f4"
+    },
+    {
+        "class": "fa-brands fa-edge",
+        "unicode": "f282"
+    },
+    {
+        "class": "fa-brands fa-edge-legacy",
+        "unicode": "e078"
+    },
+    {
+        "class": "fa-solid fa-egg",
+        "unicode": "f7fb"
+    },
+    {
+        "class": "fa-solid fa-eject",
+        "unicode": "f052"
+    },
+    {
+        "class": "fa-brands fa-elementor",
+        "unicode": "f430"
+    },
+    {
+        "class": "fa-solid fa-elevator",
+        "unicode": "e16d"
+    },
+    {
+        "class": "fa-solid fa-ellipsis",
+        "unicode": "f141"
+    },
+    {
+        "class": "fa-solid fa-ellipsis-vertical",
+        "unicode": "f142"
+    },
+    {
+        "class": "fa-brands fa-ello",
+        "unicode": "f5f1"
+    },
+    {
+        "class": "fa-brands fa-ember",
+        "unicode": "f423"
+    },
+    {
+        "class": "fa-brands fa-empire",
+        "unicode": "f1d1"
+    },
+    {
+        "class": "fa-solid fa-envelope",
+        "unicode": "f0e0"
+    },
+    {
+        "class": "fa-regular fa-envelope",
+        "unicode": "f0e0"
+    },
+    {
+        "class": "fa-solid fa-envelope-circle-check",
+        "unicode": "e4e8"
+    },
+    {
+        "class": "fa-solid fa-envelope-open",
+        "unicode": "f2b6"
+    },
+    {
+        "class": "fa-regular fa-envelope-open",
+        "unicode": "f2b6"
+    },
+    {
+        "class": "fa-solid fa-envelope-open-text",
+        "unicode": "f658"
+    },
+    {
+        "class": "fa-solid fa-envelopes-bulk",
+        "unicode": "f674"
+    },
+    {
+        "class": "fa-brands fa-envira",
+        "unicode": "f299"
+    },
+    {
+        "class": "fa-solid fa-equals",
+        "unicode": "3d"
+    },
+    {
+        "class": "fa-solid fa-eraser",
+        "unicode": "f12d"
+    },
+    {
+        "class": "fa-brands fa-erlang",
+        "unicode": "f39d"
+    },
+    {
+        "class": "fa-brands fa-ethereum",
+        "unicode": "f42e"
+    },
+    {
+        "class": "fa-solid fa-ethernet",
+        "unicode": "f796"
+    },
+    {
+        "class": "fa-brands fa-etsy",
+        "unicode": "f2d7"
+    },
+    {
+        "class": "fa-solid fa-euro-sign",
+        "unicode": "f153"
+    },
+    {
+        "class": "fa-brands fa-evernote",
+        "unicode": "f839"
+    },
+    {
+        "class": "fa-solid fa-exclamation",
+        "unicode": "21"
+    },
+    {
+        "class": "fa-solid fa-expand",
+        "unicode": "f065"
+    },
+    {
+        "class": "fa-brands fa-expeditedssl",
+        "unicode": "f23e"
+    },
+    {
+        "class": "fa-solid fa-explosion",
+        "unicode": "e4e9"
+    },
+    {
+        "class": "fa-solid fa-eye",
+        "unicode": "f06e"
+    },
+    {
+        "class": "fa-regular fa-eye",
+        "unicode": "f06e"
+    },
+    {
+        "class": "fa-solid fa-eye-dropper",
+        "unicode": "f1fb"
+    },
+    {
+        "class": "fa-solid fa-eye-low-vision",
+        "unicode": "f2a8"
+    },
+    {
+        "class": "fa-solid fa-eye-slash",
+        "unicode": "f070"
+    },
+    {
+        "class": "fa-regular fa-eye-slash",
+        "unicode": "f070"
+    },
+    {
+        "class": "fa-solid fa-f",
+        "unicode": "46"
+    },
+    {
+        "class": "fa-solid fa-face-angry",
+        "unicode": "f556"
+    },
+    {
+        "class": "fa-regular fa-face-angry",
+        "unicode": "f556"
+    },
+    {
+        "class": "fa-solid fa-face-dizzy",
+        "unicode": "f567"
+    },
+    {
+        "class": "fa-regular fa-face-dizzy",
+        "unicode": "f567"
+    },
+    {
+        "class": "fa-solid fa-face-flushed",
+        "unicode": "f579"
+    },
+    {
+        "class": "fa-regular fa-face-flushed",
+        "unicode": "f579"
+    },
+    {
+        "class": "fa-solid fa-face-frown",
+        "unicode": "f119"
+    },
+    {
+        "class": "fa-regular fa-face-frown",
+        "unicode": "f119"
+    },
+    {
+        "class": "fa-solid fa-face-frown-open",
+        "unicode": "f57a"
+    },
+    {
+        "class": "fa-regular fa-face-frown-open",
+        "unicode": "f57a"
+    },
+    {
+        "class": "fa-solid fa-face-grimace",
+        "unicode": "f57f"
+    },
+    {
+        "class": "fa-regular fa-face-grimace",
+        "unicode": "f57f"
+    },
+    {
+        "class": "fa-solid fa-face-grin",
+        "unicode": "f580"
+    },
+    {
+        "class": "fa-regular fa-face-grin",
+        "unicode": "f580"
+    },
+    {
+        "class": "fa-solid fa-face-grin-beam",
+        "unicode": "f582"
+    },
+    {
+        "class": "fa-regular fa-face-grin-beam",
+        "unicode": "f582"
+    },
+    {
+        "class": "fa-solid fa-face-grin-beam-sweat",
+        "unicode": "f583"
+    },
+    {
+        "class": "fa-regular fa-face-grin-beam-sweat",
+        "unicode": "f583"
+    },
+    {
+        "class": "fa-solid fa-face-grin-hearts",
+        "unicode": "f584"
+    },
+    {
+        "class": "fa-regular fa-face-grin-hearts",
+        "unicode": "f584"
+    },
+    {
+        "class": "fa-solid fa-face-grin-squint",
+        "unicode": "f585"
+    },
+    {
+        "class": "fa-regular fa-face-grin-squint",
+        "unicode": "f585"
+    },
+    {
+        "class": "fa-solid fa-face-grin-squint-tears",
+        "unicode": "f586"
+    },
+    {
+        "class": "fa-regular fa-face-grin-squint-tears",
+        "unicode": "f586"
+    },
+    {
+        "class": "fa-solid fa-face-grin-stars",
+        "unicode": "f587"
+    },
+    {
+        "class": "fa-regular fa-face-grin-stars",
+        "unicode": "f587"
+    },
+    {
+        "class": "fa-solid fa-face-grin-tears",
+        "unicode": "f588"
+    },
+    {
+        "class": "fa-regular fa-face-grin-tears",
+        "unicode": "f588"
+    },
+    {
+        "class": "fa-solid fa-face-grin-tongue",
+        "unicode": "f589"
+    },
+    {
+        "class": "fa-regular fa-face-grin-tongue",
+        "unicode": "f589"
+    },
+    {
+        "class": "fa-solid fa-face-grin-tongue-squint",
+        "unicode": "f58a"
+    },
+    {
+        "class": "fa-regular fa-face-grin-tongue-squint",
+        "unicode": "f58a"
+    },
+    {
+        "class": "fa-solid fa-face-grin-tongue-wink",
+        "unicode": "f58b"
+    },
+    {
+        "class": "fa-regular fa-face-grin-tongue-wink",
+        "unicode": "f58b"
+    },
+    {
+        "class": "fa-solid fa-face-grin-wide",
+        "unicode": "f581"
+    },
+    {
+        "class": "fa-regular fa-face-grin-wide",
+        "unicode": "f581"
+    },
+    {
+        "class": "fa-solid fa-face-grin-wink",
+        "unicode": "f58c"
+    },
+    {
+        "class": "fa-regular fa-face-grin-wink",
+        "unicode": "f58c"
+    },
+    {
+        "class": "fa-solid fa-face-kiss",
+        "unicode": "f596"
+    },
+    {
+        "class": "fa-regular fa-face-kiss",
+        "unicode": "f596"
+    },
+    {
+        "class": "fa-solid fa-face-kiss-beam",
+        "unicode": "f597"
+    },
+    {
+        "class": "fa-regular fa-face-kiss-beam",
+        "unicode": "f597"
+    },
+    {
+        "class": "fa-solid fa-face-kiss-wink-heart",
+        "unicode": "f598"
+    },
+    {
+        "class": "fa-regular fa-face-kiss-wink-heart",
+        "unicode": "f598"
+    },
+    {
+        "class": "fa-solid fa-face-laugh",
+        "unicode": "f599"
+    },
+    {
+        "class": "fa-regular fa-face-laugh",
+        "unicode": "f599"
+    },
+    {
+        "class": "fa-solid fa-face-laugh-beam",
+        "unicode": "f59a"
+    },
+    {
+        "class": "fa-regular fa-face-laugh-beam",
+        "unicode": "f59a"
+    },
+    {
+        "class": "fa-solid fa-face-laugh-squint",
+        "unicode": "f59b"
+    },
+    {
+        "class": "fa-regular fa-face-laugh-squint",
+        "unicode": "f59b"
+    },
+    {
+        "class": "fa-solid fa-face-laugh-wink",
+        "unicode": "f59c"
+    },
+    {
+        "class": "fa-regular fa-face-laugh-wink",
+        "unicode": "f59c"
+    },
+    {
+        "class": "fa-solid fa-face-meh",
+        "unicode": "f11a"
+    },
+    {
+        "class": "fa-regular fa-face-meh",
+        "unicode": "f11a"
+    },
+    {
+        "class": "fa-solid fa-face-meh-blank",
+        "unicode": "f5a4"
+    },
+    {
+        "class": "fa-regular fa-face-meh-blank",
+        "unicode": "f5a4"
+    },
+    {
+        "class": "fa-solid fa-face-rolling-eyes",
+        "unicode": "f5a5"
+    },
+    {
+        "class": "fa-regular fa-face-rolling-eyes",
+        "unicode": "f5a5"
+    },
+    {
+        "class": "fa-solid fa-face-sad-cry",
+        "unicode": "f5b3"
+    },
+    {
+        "class": "fa-regular fa-face-sad-cry",
+        "unicode": "f5b3"
+    },
+    {
+        "class": "fa-solid fa-face-sad-tear",
+        "unicode": "f5b4"
+    },
+    {
+        "class": "fa-regular fa-face-sad-tear",
+        "unicode": "f5b4"
+    },
+    {
+        "class": "fa-solid fa-face-smile",
+        "unicode": "f118"
+    },
+    {
+        "class": "fa-regular fa-face-smile",
+        "unicode": "f118"
+    },
+    {
+        "class": "fa-solid fa-face-smile-beam",
+        "unicode": "f5b8"
+    },
+    {
+        "class": "fa-regular fa-face-smile-beam",
+        "unicode": "f5b8"
+    },
+    {
+        "class": "fa-solid fa-face-smile-wink",
+        "unicode": "f4da"
+    },
+    {
+        "class": "fa-regular fa-face-smile-wink",
+        "unicode": "f4da"
+    },
+    {
+        "class": "fa-solid fa-face-surprise",
+        "unicode": "f5c2"
+    },
+    {
+        "class": "fa-regular fa-face-surprise",
+        "unicode": "f5c2"
+    },
+    {
+        "class": "fa-solid fa-face-tired",
+        "unicode": "f5c8"
+    },
+    {
+        "class": "fa-regular fa-face-tired",
+        "unicode": "f5c8"
+    },
+    {
+        "class": "fa-brands fa-facebook",
+        "unicode": "f09a"
+    },
+    {
+        "class": "fa-brands fa-facebook-f",
+        "unicode": "f39e"
+    },
+    {
+        "class": "fa-brands fa-facebook-messenger",
+        "unicode": "f39f"
+    },
+    {
+        "class": "fa-solid fa-fan",
+        "unicode": "f863"
+    },
+    {
+        "class": "fa-brands fa-fantasy-flight-games",
+        "unicode": "f6dc"
+    },
+    {
+        "class": "fa-solid fa-faucet",
+        "unicode": "e005"
+    },
+    {
+        "class": "fa-solid fa-faucet-drip",
+        "unicode": "e006"
+    },
+    {
+        "class": "fa-solid fa-fax",
+        "unicode": "f1ac"
+    },
+    {
+        "class": "fa-solid fa-feather",
+        "unicode": "f52d"
+    },
+    {
+        "class": "fa-solid fa-feather-pointed",
+        "unicode": "f56b"
+    },
+    {
+        "class": "fa-brands fa-fedex",
+        "unicode": "f797"
+    },
+    {
+        "class": "fa-brands fa-fedora",
+        "unicode": "f798"
+    },
+    {
+        "class": "fa-solid fa-ferry",
+        "unicode": "e4ea"
+    },
+    {
+        "class": "fa-brands fa-figma",
+        "unicode": "f799"
+    },
+    {
+        "class": "fa-solid fa-file",
+        "unicode": "f15b"
+    },
+    {
+        "class": "fa-regular fa-file",
+        "unicode": "f15b"
+    },
+    {
+        "class": "fa-solid fa-file-arrow-down",
+        "unicode": "f56d"
+    },
+    {
+        "class": "fa-solid fa-file-arrow-up",
+        "unicode": "f574"
+    },
+    {
+        "class": "fa-solid fa-file-audio",
+        "unicode": "f1c7"
+    },
+    {
+        "class": "fa-regular fa-file-audio",
+        "unicode": "f1c7"
+    },
+    {
+        "class": "fa-solid fa-file-circle-check",
+        "unicode": "e5a0"
+    },
+    {
+        "class": "fa-solid fa-file-circle-exclamation",
+        "unicode": "e4eb"
+    },
+    {
+        "class": "fa-solid fa-file-circle-minus",
+        "unicode": "e4ed"
+    },
+    {
+        "class": "fa-solid fa-file-circle-plus",
+        "unicode": "e494"
+    },
+    {
+        "class": "fa-solid fa-file-circle-question",
+        "unicode": "e4ef"
+    },
+    {
+        "class": "fa-solid fa-file-circle-xmark",
+        "unicode": "e5a1"
+    },
+    {
+        "class": "fa-solid fa-file-code",
+        "unicode": "f1c9"
+    },
+    {
+        "class": "fa-regular fa-file-code",
+        "unicode": "f1c9"
+    },
+    {
+        "class": "fa-solid fa-file-contract",
+        "unicode": "f56c"
+    },
+    {
+        "class": "fa-solid fa-file-csv",
+        "unicode": "f6dd"
+    },
+    {
+        "class": "fa-solid fa-file-excel",
+        "unicode": "f1c3"
+    },
+    {
+        "class": "fa-regular fa-file-excel",
+        "unicode": "f1c3"
+    },
+    {
+        "class": "fa-solid fa-file-export",
+        "unicode": "f56e"
+    },
+    {
+        "class": "fa-solid fa-file-fragment",
+        "unicode": "e697"
+    },
+    {
+        "class": "fa-solid fa-file-half-dashed",
+        "unicode": "e698"
+    },
+    {
+        "class": "fa-solid fa-file-image",
+        "unicode": "f1c5"
+    },
+    {
+        "class": "fa-regular fa-file-image",
+        "unicode": "f1c5"
+    },
+    {
+        "class": "fa-solid fa-file-import",
+        "unicode": "f56f"
+    },
+    {
+        "class": "fa-solid fa-file-invoice",
+        "unicode": "f570"
+    },
+    {
+        "class": "fa-solid fa-file-invoice-dollar",
+        "unicode": "f571"
+    },
+    {
+        "class": "fa-solid fa-file-lines",
+        "unicode": "f15c"
+    },
+    {
+        "class": "fa-regular fa-file-lines",
+        "unicode": "f15c"
+    },
+    {
+        "class": "fa-solid fa-file-medical",
+        "unicode": "f477"
+    },
+    {
+        "class": "fa-solid fa-file-pdf",
+        "unicode": "f1c1"
+    },
+    {
+        "class": "fa-regular fa-file-pdf",
+        "unicode": "f1c1"
+    },
+    {
+        "class": "fa-solid fa-file-pen",
+        "unicode": "f31c"
+    },
+    {
+        "class": "fa-solid fa-file-powerpoint",
+        "unicode": "f1c4"
+    },
+    {
+        "class": "fa-regular fa-file-powerpoint",
+        "unicode": "f1c4"
+    },
+    {
+        "class": "fa-solid fa-file-prescription",
+        "unicode": "f572"
+    },
+    {
+        "class": "fa-solid fa-file-shield",
+        "unicode": "e4f0"
+    },
+    {
+        "class": "fa-solid fa-file-signature",
+        "unicode": "f573"
+    },
+    {
+        "class": "fa-solid fa-file-video",
+        "unicode": "f1c8"
+    },
+    {
+        "class": "fa-regular fa-file-video",
+        "unicode": "f1c8"
+    },
+    {
+        "class": "fa-solid fa-file-waveform",
+        "unicode": "f478"
+    },
+    {
+        "class": "fa-solid fa-file-word",
+        "unicode": "f1c2"
+    },
+    {
+        "class": "fa-regular fa-file-word",
+        "unicode": "f1c2"
+    },
+    {
+        "class": "fa-solid fa-file-zipper",
+        "unicode": "f1c6"
+    },
+    {
+        "class": "fa-regular fa-file-zipper",
+        "unicode": "f1c6"
+    },
+    {
+        "class": "fa-brands fa-files-pinwheel",
+        "unicode": "e69f"
+    },
+    {
+        "class": "fa-solid fa-fill",
+        "unicode": "f575"
+    },
+    {
+        "class": "fa-solid fa-fill-drip",
+        "unicode": "f576"
+    },
+    {
+        "class": "fa-solid fa-film",
+        "unicode": "f008"
+    },
+    {
+        "class": "fa-solid fa-filter",
+        "unicode": "f0b0"
+    },
+    {
+        "class": "fa-solid fa-filter-circle-dollar",
+        "unicode": "f662"
+    },
+    {
+        "class": "fa-solid fa-filter-circle-xmark",
+        "unicode": "e17b"
+    },
+    {
+        "class": "fa-solid fa-fingerprint",
+        "unicode": "f577"
+    },
+    {
+        "class": "fa-solid fa-fire",
+        "unicode": "f06d"
+    },
+    {
+        "class": "fa-solid fa-fire-burner",
+        "unicode": "e4f1"
+    },
+    {
+        "class": "fa-solid fa-fire-extinguisher",
+        "unicode": "f134"
+    },
+    {
+        "class": "fa-solid fa-fire-flame-curved",
+        "unicode": "f7e4"
+    },
+    {
+        "class": "fa-solid fa-fire-flame-simple",
+        "unicode": "f46a"
+    },
+    {
+        "class": "fa-brands fa-firefox",
+        "unicode": "f269"
+    },
+    {
+        "class": "fa-brands fa-firefox-browser",
+        "unicode": "e007"
+    },
+    {
+        "class": "fa-brands fa-first-order",
+        "unicode": "f2b0"
+    },
+    {
+        "class": "fa-brands fa-first-order-alt",
+        "unicode": "f50a"
+    },
+    {
+        "class": "fa-brands fa-firstdraft",
+        "unicode": "f3a1"
+    },
+    {
+        "class": "fa-solid fa-fish",
+        "unicode": "f578"
+    },
+    {
+        "class": "fa-solid fa-fish-fins",
+        "unicode": "e4f2"
+    },
+    {
+        "class": "fa-solid fa-flag",
+        "unicode": "f024"
+    },
+    {
+        "class": "fa-regular fa-flag",
+        "unicode": "f024"
+    },
+    {
+        "class": "fa-solid fa-flag-checkered",
+        "unicode": "f11e"
+    },
+    {
+        "class": "fa-solid fa-flag-usa",
+        "unicode": "f74d"
+    },
+    {
+        "class": "fa-solid fa-flask",
+        "unicode": "f0c3"
+    },
+    {
+        "class": "fa-solid fa-flask-vial",
+        "unicode": "e4f3"
+    },
+    {
+        "class": "fa-brands fa-flickr",
+        "unicode": "f16e"
+    },
+    {
+        "class": "fa-brands fa-flipboard",
+        "unicode": "f44d"
+    },
+    {
+        "class": "fa-solid fa-floppy-disk",
+        "unicode": "f0c7"
+    },
+    {
+        "class": "fa-regular fa-floppy-disk",
+        "unicode": "f0c7"
+    },
+    {
+        "class": "fa-solid fa-florin-sign",
+        "unicode": "e184"
+    },
+    {
+        "class": "fa-brands fa-flutter",
+        "unicode": "e694"
+    },
+    {
+        "class": "fa-brands fa-fly",
+        "unicode": "f417"
+    },
+    {
+        "class": "fa-solid fa-folder",
+        "unicode": "f07b"
+    },
+    {
+        "class": "fa-regular fa-folder",
+        "unicode": "f07b"
+    },
+    {
+        "class": "fa-solid fa-folder-closed",
+        "unicode": "e185"
+    },
+    {
+        "class": "fa-regular fa-folder-closed",
+        "unicode": "e185"
+    },
+    {
+        "class": "fa-solid fa-folder-minus",
+        "unicode": "f65d"
+    },
+    {
+        "class": "fa-solid fa-folder-open",
+        "unicode": "f07c"
+    },
+    {
+        "class": "fa-regular fa-folder-open",
+        "unicode": "f07c"
+    },
+    {
+        "class": "fa-solid fa-folder-plus",
+        "unicode": "f65e"
+    },
+    {
+        "class": "fa-solid fa-folder-tree",
+        "unicode": "f802"
+    },
+    {
+        "class": "fa-solid fa-font",
+        "unicode": "f031"
+    },
+    {
+        "class": "fa-solid fa-font-awesome",
+        "unicode": "f2b4"
+    },
+    {
+        "class": "fa-regular fa-font-awesome",
+        "unicode": "f2b4"
+    },
+    {
+        "class": "fa-brands fa-font-awesome",
+        "unicode": "f2b4"
+    },
+    {
+        "class": "fa-brands fa-fonticons",
+        "unicode": "f280"
+    },
+    {
+        "class": "fa-brands fa-fonticons-fi",
+        "unicode": "f3a2"
+    },
+    {
+        "class": "fa-solid fa-football",
+        "unicode": "f44e"
+    },
+    {
+        "class": "fa-brands fa-fort-awesome",
+        "unicode": "f286"
+    },
+    {
+        "class": "fa-brands fa-fort-awesome-alt",
+        "unicode": "f3a3"
+    },
+    {
+        "class": "fa-brands fa-forumbee",
+        "unicode": "f211"
+    },
+    {
+        "class": "fa-solid fa-forward",
+        "unicode": "f04e"
+    },
+    {
+        "class": "fa-solid fa-forward-fast",
+        "unicode": "f050"
+    },
+    {
+        "class": "fa-solid fa-forward-step",
+        "unicode": "f051"
+    },
+    {
+        "class": "fa-brands fa-foursquare",
+        "unicode": "f180"
+    },
+    {
+        "class": "fa-solid fa-franc-sign",
+        "unicode": "e18f"
+    },
+    {
+        "class": "fa-brands fa-free-code-camp",
+        "unicode": "f2c5"
+    },
+    {
+        "class": "fa-brands fa-freebsd",
+        "unicode": "f3a4"
+    },
+    {
+        "class": "fa-solid fa-frog",
+        "unicode": "f52e"
+    },
+    {
+        "class": "fa-brands fa-fulcrum",
+        "unicode": "f50b"
+    },
+    {
+        "class": "fa-solid fa-futbol",
+        "unicode": "f1e3"
+    },
+    {
+        "class": "fa-regular fa-futbol",
+        "unicode": "f1e3"
+    },
+    {
+        "class": "fa-solid fa-g",
+        "unicode": "47"
+    },
+    {
+        "class": "fa-brands fa-galactic-republic",
+        "unicode": "f50c"
+    },
+    {
+        "class": "fa-brands fa-galactic-senate",
+        "unicode": "f50d"
+    },
+    {
+        "class": "fa-solid fa-gamepad",
+        "unicode": "f11b"
+    },
+    {
+        "class": "fa-solid fa-gas-pump",
+        "unicode": "f52f"
+    },
+    {
+        "class": "fa-solid fa-gauge",
+        "unicode": "f624"
+    },
+    {
+        "class": "fa-solid fa-gauge-high",
+        "unicode": "f625"
+    },
+    {
+        "class": "fa-solid fa-gauge-simple",
+        "unicode": "f629"
+    },
+    {
+        "class": "fa-solid fa-gauge-simple-high",
+        "unicode": "f62a"
+    },
+    {
+        "class": "fa-solid fa-gavel",
+        "unicode": "f0e3"
+    },
+    {
+        "class": "fa-solid fa-gear",
+        "unicode": "f013"
+    },
+    {
+        "class": "fa-solid fa-gears",
+        "unicode": "f085"
+    },
+    {
+        "class": "fa-solid fa-gem",
+        "unicode": "f3a5"
+    },
+    {
+        "class": "fa-regular fa-gem",
+        "unicode": "f3a5"
+    },
+    {
+        "class": "fa-solid fa-genderless",
+        "unicode": "f22d"
+    },
+    {
+        "class": "fa-brands fa-get-pocket",
+        "unicode": "f265"
+    },
+    {
+        "class": "fa-brands fa-gg",
+        "unicode": "f260"
+    },
+    {
+        "class": "fa-brands fa-gg-circle",
+        "unicode": "f261"
+    },
+    {
+        "class": "fa-solid fa-ghost",
+        "unicode": "f6e2"
+    },
+    {
+        "class": "fa-solid fa-gift",
+        "unicode": "f06b"
+    },
+    {
+        "class": "fa-solid fa-gifts",
+        "unicode": "f79c"
+    },
+    {
+        "class": "fa-brands fa-git",
+        "unicode": "f1d3"
+    },
+    {
+        "class": "fa-brands fa-git-alt",
+        "unicode": "f841"
+    },
+    {
+        "class": "fa-brands fa-github",
+        "unicode": "f09b"
+    },
+    {
+        "class": "fa-brands fa-github-alt",
+        "unicode": "f113"
+    },
+    {
+        "class": "fa-brands fa-gitkraken",
+        "unicode": "f3a6"
+    },
+    {
+        "class": "fa-brands fa-gitlab",
+        "unicode": "f296"
+    },
+    {
+        "class": "fa-brands fa-gitter",
+        "unicode": "f426"
+    },
+    {
+        "class": "fa-solid fa-glass-water",
+        "unicode": "e4f4"
+    },
+    {
+        "class": "fa-solid fa-glass-water-droplet",
+        "unicode": "e4f5"
+    },
+    {
+        "class": "fa-solid fa-glasses",
+        "unicode": "f530"
+    },
+    {
+        "class": "fa-brands fa-glide",
+        "unicode": "f2a5"
+    },
+    {
+        "class": "fa-brands fa-glide-g",
+        "unicode": "f2a6"
+    },
+    {
+        "class": "fa-solid fa-globe",
+        "unicode": "f0ac"
+    },
+    {
+        "class": "fa-brands fa-gofore",
+        "unicode": "f3a7"
+    },
+    {
+        "class": "fa-brands fa-golang",
+        "unicode": "e40f"
+    },
+    {
+        "class": "fa-solid fa-golf-ball-tee",
+        "unicode": "f450"
+    },
+    {
+        "class": "fa-brands fa-goodreads",
+        "unicode": "f3a8"
+    },
+    {
+        "class": "fa-brands fa-goodreads-g",
+        "unicode": "f3a9"
+    },
+    {
+        "class": "fa-brands fa-google",
+        "unicode": "f1a0"
+    },
+    {
+        "class": "fa-brands fa-google-drive",
+        "unicode": "f3aa"
+    },
+    {
+        "class": "fa-brands fa-google-pay",
+        "unicode": "e079"
+    },
+    {
+        "class": "fa-brands fa-google-play",
+        "unicode": "f3ab"
+    },
+    {
+        "class": "fa-brands fa-google-plus",
+        "unicode": "f2b3"
+    },
+    {
+        "class": "fa-brands fa-google-plus-g",
+        "unicode": "f0d5"
+    },
+    {
+        "class": "fa-brands fa-google-scholar",
+        "unicode": "e63b"
+    },
+    {
+        "class": "fa-brands fa-google-wallet",
+        "unicode": "f1ee"
+    },
+    {
+        "class": "fa-solid fa-gopuram",
+        "unicode": "f664"
+    },
+    {
+        "class": "fa-solid fa-graduation-cap",
+        "unicode": "f19d"
+    },
+    {
+        "class": "fa-brands fa-gratipay",
+        "unicode": "f184"
+    },
+    {
+        "class": "fa-brands fa-grav",
+        "unicode": "f2d6"
+    },
+    {
+        "class": "fa-solid fa-greater-than",
+        "unicode": "3e"
+    },
+    {
+        "class": "fa-solid fa-greater-than-equal",
+        "unicode": "f532"
+    },
+    {
+        "class": "fa-solid fa-grip",
+        "unicode": "f58d"
+    },
+    {
+        "class": "fa-solid fa-grip-lines",
+        "unicode": "f7a4"
+    },
+    {
+        "class": "fa-solid fa-grip-lines-vertical",
+        "unicode": "f7a5"
+    },
+    {
+        "class": "fa-solid fa-grip-vertical",
+        "unicode": "f58e"
+    },
+    {
+        "class": "fa-brands fa-gripfire",
+        "unicode": "f3ac"
+    },
+    {
+        "class": "fa-solid fa-group-arrows-rotate",
+        "unicode": "e4f6"
+    },
+    {
+        "class": "fa-brands fa-grunt",
+        "unicode": "f3ad"
+    },
+    {
+        "class": "fa-solid fa-guarani-sign",
+        "unicode": "e19a"
+    },
+    {
+        "class": "fa-brands fa-guilded",
+        "unicode": "e07e"
+    },
+    {
+        "class": "fa-solid fa-guitar",
+        "unicode": "f7a6"
+    },
+    {
+        "class": "fa-brands fa-gulp",
+        "unicode": "f3ae"
+    },
+    {
+        "class": "fa-solid fa-gun",
+        "unicode": "e19b"
+    },
+    {
+        "class": "fa-solid fa-h",
+        "unicode": "48"
+    },
+    {
+        "class": "fa-brands fa-hacker-news",
+        "unicode": "f1d4"
+    },
+    {
+        "class": "fa-brands fa-hackerrank",
+        "unicode": "f5f7"
+    },
+    {
+        "class": "fa-solid fa-hammer",
+        "unicode": "f6e3"
+    },
+    {
+        "class": "fa-solid fa-hamsa",
+        "unicode": "f665"
+    },
+    {
+        "class": "fa-solid fa-hand",
+        "unicode": "f256"
+    },
+    {
+        "class": "fa-regular fa-hand",
+        "unicode": "f256"
+    },
+    {
+        "class": "fa-solid fa-hand-back-fist",
+        "unicode": "f255"
+    },
+    {
+        "class": "fa-regular fa-hand-back-fist",
+        "unicode": "f255"
+    },
+    {
+        "class": "fa-solid fa-hand-dots",
+        "unicode": "f461"
+    },
+    {
+        "class": "fa-solid fa-hand-fist",
+        "unicode": "f6de"
+    },
+    {
+        "class": "fa-solid fa-hand-holding",
+        "unicode": "f4bd"
+    },
+    {
+        "class": "fa-solid fa-hand-holding-dollar",
+        "unicode": "f4c0"
+    },
+    {
+        "class": "fa-solid fa-hand-holding-droplet",
+        "unicode": "f4c1"
+    },
+    {
+        "class": "fa-solid fa-hand-holding-hand",
+        "unicode": "e4f7"
+    },
+    {
+        "class": "fa-solid fa-hand-holding-heart",
+        "unicode": "f4be"
+    },
+    {
+        "class": "fa-solid fa-hand-holding-medical",
+        "unicode": "e05c"
+    },
+    {
+        "class": "fa-solid fa-hand-lizard",
+        "unicode": "f258"
+    },
+    {
+        "class": "fa-regular fa-hand-lizard",
+        "unicode": "f258"
+    },
+    {
+        "class": "fa-solid fa-hand-middle-finger",
+        "unicode": "f806"
+    },
+    {
+        "class": "fa-solid fa-hand-peace",
+        "unicode": "f25b"
+    },
+    {
+        "class": "fa-regular fa-hand-peace",
+        "unicode": "f25b"
+    },
+    {
+        "class": "fa-solid fa-hand-point-down",
+        "unicode": "f0a7"
+    },
+    {
+        "class": "fa-regular fa-hand-point-down",
+        "unicode": "f0a7"
+    },
+    {
+        "class": "fa-solid fa-hand-point-left",
+        "unicode": "f0a5"
+    },
+    {
+        "class": "fa-regular fa-hand-point-left",
+        "unicode": "f0a5"
+    },
+    {
+        "class": "fa-solid fa-hand-point-right",
+        "unicode": "f0a4"
+    },
+    {
+        "class": "fa-regular fa-hand-point-right",
+        "unicode": "f0a4"
+    },
+    {
+        "class": "fa-solid fa-hand-point-up",
+        "unicode": "f0a6"
+    },
+    {
+        "class": "fa-regular fa-hand-point-up",
+        "unicode": "f0a6"
+    },
+    {
+        "class": "fa-solid fa-hand-pointer",
+        "unicode": "f25a"
+    },
+    {
+        "class": "fa-regular fa-hand-pointer",
+        "unicode": "f25a"
+    },
+    {
+        "class": "fa-solid fa-hand-scissors",
+        "unicode": "f257"
+    },
+    {
+        "class": "fa-regular fa-hand-scissors",
+        "unicode": "f257"
+    },
+    {
+        "class": "fa-solid fa-hand-sparkles",
+        "unicode": "e05d"
+    },
+    {
+        "class": "fa-solid fa-hand-spock",
+        "unicode": "f259"
+    },
+    {
+        "class": "fa-regular fa-hand-spock",
+        "unicode": "f259"
+    },
+    {
+        "class": "fa-solid fa-handcuffs",
+        "unicode": "e4f8"
+    },
+    {
+        "class": "fa-solid fa-hands",
+        "unicode": "f2a7"
+    },
+    {
+        "class": "fa-solid fa-hands-asl-interpreting",
+        "unicode": "f2a3"
+    },
+    {
+        "class": "fa-solid fa-hands-bound",
+        "unicode": "e4f9"
+    },
+    {
+        "class": "fa-solid fa-hands-bubbles",
+        "unicode": "e05e"
+    },
+    {
+        "class": "fa-solid fa-hands-clapping",
+        "unicode": "e1a8"
+    },
+    {
+        "class": "fa-solid fa-hands-holding",
+        "unicode": "f4c2"
+    },
+    {
+        "class": "fa-solid fa-hands-holding-child",
+        "unicode": "e4fa"
+    },
+    {
+        "class": "fa-solid fa-hands-holding-circle",
+        "unicode": "e4fb"
+    },
+    {
+        "class": "fa-solid fa-hands-praying",
+        "unicode": "f684"
+    },
+    {
+        "class": "fa-solid fa-handshake",
+        "unicode": "f2b5"
+    },
+    {
+        "class": "fa-regular fa-handshake",
+        "unicode": "f2b5"
+    },
+    {
+        "class": "fa-solid fa-handshake-angle",
+        "unicode": "f4c4"
+    },
+    {
+        "class": "fa-solid fa-handshake-simple",
+        "unicode": "f4c6"
+    },
+    {
+        "class": "fa-solid fa-handshake-simple-slash",
+        "unicode": "e05f"
+    },
+    {
+        "class": "fa-solid fa-handshake-slash",
+        "unicode": "e060"
+    },
+    {
+        "class": "fa-solid fa-hanukiah",
+        "unicode": "f6e6"
+    },
+    {
+        "class": "fa-solid fa-hard-drive",
+        "unicode": "f0a0"
+    },
+    {
+        "class": "fa-regular fa-hard-drive",
+        "unicode": "f0a0"
+    },
+    {
+        "class": "fa-brands fa-hashnode",
+        "unicode": "e499"
+    },
+    {
+        "class": "fa-solid fa-hashtag",
+        "unicode": "23"
+    },
+    {
+        "class": "fa-solid fa-hat-cowboy",
+        "unicode": "f8c0"
+    },
+    {
+        "class": "fa-solid fa-hat-cowboy-side",
+        "unicode": "f8c1"
+    },
+    {
+        "class": "fa-solid fa-hat-wizard",
+        "unicode": "f6e8"
+    },
+    {
+        "class": "fa-solid fa-head-side-cough",
+        "unicode": "e061"
+    },
+    {
+        "class": "fa-solid fa-head-side-cough-slash",
+        "unicode": "e062"
+    },
+    {
+        "class": "fa-solid fa-head-side-mask",
+        "unicode": "e063"
+    },
+    {
+        "class": "fa-solid fa-head-side-virus",
+        "unicode": "e064"
+    },
+    {
+        "class": "fa-solid fa-heading",
+        "unicode": "f1dc"
+    },
+    {
+        "class": "fa-solid fa-headphones",
+        "unicode": "f025"
+    },
+    {
+        "class": "fa-solid fa-headphones-simple",
+        "unicode": "f58f"
+    },
+    {
+        "class": "fa-solid fa-headset",
+        "unicode": "f590"
+    },
+    {
+        "class": "fa-solid fa-heart",
+        "unicode": "f004"
+    },
+    {
+        "class": "fa-regular fa-heart",
+        "unicode": "f004"
+    },
+    {
+        "class": "fa-solid fa-heart-circle-bolt",
+        "unicode": "e4fc"
+    },
+    {
+        "class": "fa-solid fa-heart-circle-check",
+        "unicode": "e4fd"
+    },
+    {
+        "class": "fa-solid fa-heart-circle-exclamation",
+        "unicode": "e4fe"
+    },
+    {
+        "class": "fa-solid fa-heart-circle-minus",
+        "unicode": "e4ff"
+    },
+    {
+        "class": "fa-solid fa-heart-circle-plus",
+        "unicode": "e500"
+    },
+    {
+        "class": "fa-solid fa-heart-circle-xmark",
+        "unicode": "e501"
+    },
+    {
+        "class": "fa-solid fa-heart-crack",
+        "unicode": "f7a9"
+    },
+    {
+        "class": "fa-solid fa-heart-pulse",
+        "unicode": "f21e"
+    },
+    {
+        "class": "fa-solid fa-helicopter",
+        "unicode": "f533"
+    },
+    {
+        "class": "fa-solid fa-helicopter-symbol",
+        "unicode": "e502"
+    },
+    {
+        "class": "fa-solid fa-helmet-safety",
+        "unicode": "f807"
+    },
+    {
+        "class": "fa-solid fa-helmet-un",
+        "unicode": "e503"
+    },
+    {
+        "class": "fa-solid fa-hexagon-nodes",
+        "unicode": "e699"
+    },
+    {
+        "class": "fa-solid fa-hexagon-nodes-bolt",
+        "unicode": "e69a"
+    },
+    {
+        "class": "fa-solid fa-highlighter",
+        "unicode": "f591"
+    },
+    {
+        "class": "fa-solid fa-hill-avalanche",
+        "unicode": "e507"
+    },
+    {
+        "class": "fa-solid fa-hill-rockslide",
+        "unicode": "e508"
+    },
+    {
+        "class": "fa-solid fa-hippo",
+        "unicode": "f6ed"
+    },
+    {
+        "class": "fa-brands fa-hips",
+        "unicode": "f452"
+    },
+    {
+        "class": "fa-brands fa-hire-a-helper",
+        "unicode": "f3b0"
+    },
+    {
+        "class": "fa-brands fa-hive",
+        "unicode": "e07f"
+    },
+    {
+        "class": "fa-solid fa-hockey-puck",
+        "unicode": "f453"
+    },
+    {
+        "class": "fa-solid fa-holly-berry",
+        "unicode": "f7aa"
+    },
+    {
+        "class": "fa-brands fa-hooli",
+        "unicode": "f427"
+    },
+    {
+        "class": "fa-brands fa-hornbill",
+        "unicode": "f592"
+    },
+    {
+        "class": "fa-solid fa-horse",
+        "unicode": "f6f0"
+    },
+    {
+        "class": "fa-solid fa-horse-head",
+        "unicode": "f7ab"
+    },
+    {
+        "class": "fa-solid fa-hospital",
+        "unicode": "f0f8"
+    },
+    {
+        "class": "fa-regular fa-hospital",
+        "unicode": "f0f8"
+    },
+    {
+        "class": "fa-solid fa-hospital-user",
+        "unicode": "f80d"
+    },
+    {
+        "class": "fa-solid fa-hot-tub-person",
+        "unicode": "f593"
+    },
+    {
+        "class": "fa-solid fa-hotdog",
+        "unicode": "f80f"
+    },
+    {
+        "class": "fa-solid fa-hotel",
+        "unicode": "f594"
+    },
+    {
+        "class": "fa-brands fa-hotjar",
+        "unicode": "f3b1"
+    },
+    {
+        "class": "fa-solid fa-hourglass",
+        "unicode": "f254"
+    },
+    {
+        "class": "fa-regular fa-hourglass",
+        "unicode": "f254"
+    },
+    {
+        "class": "fa-solid fa-hourglass-end",
+        "unicode": "f253"
+    },
+    {
+        "class": "fa-solid fa-hourglass-half",
+        "unicode": "f252"
+    },
+    {
+        "class": "fa-regular fa-hourglass-half",
+        "unicode": "f252"
+    },
+    {
+        "class": "fa-solid fa-hourglass-start",
+        "unicode": "f251"
+    },
+    {
+        "class": "fa-solid fa-house",
+        "unicode": "f015"
+    },
+    {
+        "class": "fa-solid fa-house-chimney",
+        "unicode": "e3af"
+    },
+    {
+        "class": "fa-solid fa-house-chimney-crack",
+        "unicode": "f6f1"
+    },
+    {
+        "class": "fa-solid fa-house-chimney-medical",
+        "unicode": "f7f2"
+    },
+    {
+        "class": "fa-solid fa-house-chimney-user",
+        "unicode": "e065"
+    },
+    {
+        "class": "fa-solid fa-house-chimney-window",
+        "unicode": "e00d"
+    },
+    {
+        "class": "fa-solid fa-house-circle-check",
+        "unicode": "e509"
+    },
+    {
+        "class": "fa-solid fa-house-circle-exclamation",
+        "unicode": "e50a"
+    },
+    {
+        "class": "fa-solid fa-house-circle-xmark",
+        "unicode": "e50b"
+    },
+    {
+        "class": "fa-solid fa-house-crack",
+        "unicode": "e3b1"
+    },
+    {
+        "class": "fa-solid fa-house-fire",
+        "unicode": "e50c"
+    },
+    {
+        "class": "fa-solid fa-house-flag",
+        "unicode": "e50d"
+    },
+    {
+        "class": "fa-solid fa-house-flood-water",
+        "unicode": "e50e"
+    },
+    {
+        "class": "fa-solid fa-house-flood-water-circle-arrow-right",
+        "unicode": "e50f"
+    },
+    {
+        "class": "fa-solid fa-house-laptop",
+        "unicode": "e066"
+    },
+    {
+        "class": "fa-solid fa-house-lock",
+        "unicode": "e510"
+    },
+    {
+        "class": "fa-solid fa-house-medical",
+        "unicode": "e3b2"
+    },
+    {
+        "class": "fa-solid fa-house-medical-circle-check",
+        "unicode": "e511"
+    },
+    {
+        "class": "fa-solid fa-house-medical-circle-exclamation",
+        "unicode": "e512"
+    },
+    {
+        "class": "fa-solid fa-house-medical-circle-xmark",
+        "unicode": "e513"
+    },
+    {
+        "class": "fa-solid fa-house-medical-flag",
+        "unicode": "e514"
+    },
+    {
+        "class": "fa-solid fa-house-signal",
+        "unicode": "e012"
+    },
+    {
+        "class": "fa-solid fa-house-tsunami",
+        "unicode": "e515"
+    },
+    {
+        "class": "fa-solid fa-house-user",
+        "unicode": "e1b0"
+    },
+    {
+        "class": "fa-brands fa-houzz",
+        "unicode": "f27c"
+    },
+    {
+        "class": "fa-solid fa-hryvnia-sign",
+        "unicode": "f6f2"
+    },
+    {
+        "class": "fa-brands fa-html5",
+        "unicode": "f13b"
+    },
+    {
+        "class": "fa-brands fa-hubspot",
+        "unicode": "f3b2"
+    },
+    {
+        "class": "fa-solid fa-hurricane",
+        "unicode": "f751"
+    },
+    {
+        "class": "fa-solid fa-i",
+        "unicode": "49"
+    },
+    {
+        "class": "fa-solid fa-i-cursor",
+        "unicode": "f246"
+    },
+    {
+        "class": "fa-solid fa-ice-cream",
+        "unicode": "f810"
+    },
+    {
+        "class": "fa-solid fa-icicles",
+        "unicode": "f7ad"
+    },
+    {
+        "class": "fa-solid fa-icons",
+        "unicode": "f86d"
+    },
+    {
+        "class": "fa-solid fa-id-badge",
+        "unicode": "f2c1"
+    },
+    {
+        "class": "fa-regular fa-id-badge",
+        "unicode": "f2c1"
+    },
+    {
+        "class": "fa-solid fa-id-card",
+        "unicode": "f2c2"
+    },
+    {
+        "class": "fa-regular fa-id-card",
+        "unicode": "f2c2"
+    },
+    {
+        "class": "fa-solid fa-id-card-clip",
+        "unicode": "f47f"
+    },
+    {
+        "class": "fa-brands fa-ideal",
+        "unicode": "e013"
+    },
+    {
+        "class": "fa-solid fa-igloo",
+        "unicode": "f7ae"
+    },
+    {
+        "class": "fa-solid fa-image",
+        "unicode": "f03e"
+    },
+    {
+        "class": "fa-regular fa-image",
+        "unicode": "f03e"
+    },
+    {
+        "class": "fa-solid fa-image-portrait",
+        "unicode": "f3e0"
+    },
+    {
+        "class": "fa-solid fa-images",
+        "unicode": "f302"
+    },
+    {
+        "class": "fa-regular fa-images",
+        "unicode": "f302"
+    },
+    {
+        "class": "fa-brands fa-imdb",
+        "unicode": "f2d8"
+    },
+    {
+        "class": "fa-solid fa-inbox",
+        "unicode": "f01c"
+    },
+    {
+        "class": "fa-solid fa-indent",
+        "unicode": "f03c"
+    },
+    {
+        "class": "fa-solid fa-indian-rupee-sign",
+        "unicode": "e1bc"
+    },
+    {
+        "class": "fa-solid fa-industry",
+        "unicode": "f275"
+    },
+    {
+        "class": "fa-solid fa-infinity",
+        "unicode": "f534"
+    },
+    {
+        "class": "fa-solid fa-info",
+        "unicode": "f129"
+    },
+    {
+        "class": "fa-brands fa-instagram",
+        "unicode": "f16d"
+    },
+    {
+        "class": "fa-brands fa-instalod",
+        "unicode": "e081"
+    },
+    {
+        "class": "fa-brands fa-intercom",
+        "unicode": "f7af"
+    },
+    {
+        "class": "fa-brands fa-internet-explorer",
+        "unicode": "f26b"
+    },
+    {
+        "class": "fa-brands fa-invision",
+        "unicode": "f7b0"
+    },
+    {
+        "class": "fa-brands fa-ioxhost",
+        "unicode": "f208"
+    },
+    {
+        "class": "fa-solid fa-italic",
+        "unicode": "f033"
+    },
+    {
+        "class": "fa-brands fa-itch-io",
+        "unicode": "f83a"
+    },
+    {
+        "class": "fa-brands fa-itunes",
+        "unicode": "f3b4"
+    },
+    {
+        "class": "fa-brands fa-itunes-note",
+        "unicode": "f3b5"
+    },
+    {
+        "class": "fa-solid fa-j",
+        "unicode": "4a"
+    },
+    {
+        "class": "fa-solid fa-jar",
+        "unicode": "e516"
+    },
+    {
+        "class": "fa-solid fa-jar-wheat",
+        "unicode": "e517"
+    },
+    {
+        "class": "fa-brands fa-java",
+        "unicode": "f4e4"
+    },
+    {
+        "class": "fa-solid fa-jedi",
+        "unicode": "f669"
+    },
+    {
+        "class": "fa-brands fa-jedi-order",
+        "unicode": "f50e"
+    },
+    {
+        "class": "fa-brands fa-jenkins",
+        "unicode": "f3b6"
+    },
+    {
+        "class": "fa-solid fa-jet-fighter",
+        "unicode": "f0fb"
+    },
+    {
+        "class": "fa-solid fa-jet-fighter-up",
+        "unicode": "e518"
+    },
+    {
+        "class": "fa-brands fa-jira",
+        "unicode": "f7b1"
+    },
+    {
+        "class": "fa-brands fa-joget",
+        "unicode": "f3b7"
+    },
+    {
+        "class": "fa-solid fa-joint",
+        "unicode": "f595"
+    },
+    {
+        "class": "fa-brands fa-joomla",
+        "unicode": "f1aa"
+    },
+    {
+        "class": "fa-brands fa-js",
+        "unicode": "f3b8"
+    },
+    {
+        "class": "fa-brands fa-jsfiddle",
+        "unicode": "f1cc"
+    },
+    {
+        "class": "fa-solid fa-jug-detergent",
+        "unicode": "e519"
+    },
+    {
+        "class": "fa-brands fa-jxl",
+        "unicode": "e67b"
+    },
+    {
+        "class": "fa-solid fa-k",
+        "unicode": "4b"
+    },
+    {
+        "class": "fa-solid fa-kaaba",
+        "unicode": "f66b"
+    },
+    {
+        "class": "fa-brands fa-kaggle",
+        "unicode": "f5fa"
+    },
+    {
+        "class": "fa-solid fa-key",
+        "unicode": "f084"
+    },
+    {
+        "class": "fa-brands fa-keybase",
+        "unicode": "f4f5"
+    },
+    {
+        "class": "fa-solid fa-keyboard",
+        "unicode": "f11c"
+    },
+    {
+        "class": "fa-regular fa-keyboard",
+        "unicode": "f11c"
+    },
+    {
+        "class": "fa-brands fa-keycdn",
+        "unicode": "f3ba"
+    },
+    {
+        "class": "fa-solid fa-khanda",
+        "unicode": "f66d"
+    },
+    {
+        "class": "fa-brands fa-kickstarter",
+        "unicode": "f3bb"
+    },
+    {
+        "class": "fa-brands fa-kickstarter-k",
+        "unicode": "f3bc"
+    },
+    {
+        "class": "fa-solid fa-kip-sign",
+        "unicode": "e1c4"
+    },
+    {
+        "class": "fa-solid fa-kit-medical",
+        "unicode": "f479"
+    },
+    {
+        "class": "fa-solid fa-kitchen-set",
+        "unicode": "e51a"
+    },
+    {
+        "class": "fa-solid fa-kiwi-bird",
+        "unicode": "f535"
+    },
+    {
+        "class": "fa-brands fa-korvue",
+        "unicode": "f42f"
+    },
+    {
+        "class": "fa-solid fa-l",
+        "unicode": "4c"
+    },
+    {
+        "class": "fa-solid fa-land-mine-on",
+        "unicode": "e51b"
+    },
+    {
+        "class": "fa-solid fa-landmark",
+        "unicode": "f66f"
+    },
+    {
+        "class": "fa-solid fa-landmark-dome",
+        "unicode": "f752"
+    },
+    {
+        "class": "fa-solid fa-landmark-flag",
+        "unicode": "e51c"
+    },
+    {
+        "class": "fa-solid fa-language",
+        "unicode": "f1ab"
+    },
+    {
+        "class": "fa-solid fa-laptop",
+        "unicode": "f109"
+    },
+    {
+        "class": "fa-solid fa-laptop-code",
+        "unicode": "f5fc"
+    },
+    {
+        "class": "fa-solid fa-laptop-file",
+        "unicode": "e51d"
+    },
+    {
+        "class": "fa-solid fa-laptop-medical",
+        "unicode": "f812"
+    },
+    {
+        "class": "fa-brands fa-laravel",
+        "unicode": "f3bd"
+    },
+    {
+        "class": "fa-solid fa-lari-sign",
+        "unicode": "e1c8"
+    },
+    {
+        "class": "fa-brands fa-lastfm",
+        "unicode": "f202"
+    },
+    {
+        "class": "fa-solid fa-layer-group",
+        "unicode": "f5fd"
+    },
+    {
+        "class": "fa-solid fa-leaf",
+        "unicode": "f06c"
+    },
+    {
+        "class": "fa-brands fa-leanpub",
+        "unicode": "f212"
+    },
+    {
+        "class": "fa-solid fa-left-long",
+        "unicode": "f30a"
+    },
+    {
+        "class": "fa-solid fa-left-right",
+        "unicode": "f337"
+    },
+    {
+        "class": "fa-solid fa-lemon",
+        "unicode": "f094"
+    },
+    {
+        "class": "fa-regular fa-lemon",
+        "unicode": "f094"
+    },
+    {
+        "class": "fa-brands fa-less",
+        "unicode": "f41d"
+    },
+    {
+        "class": "fa-solid fa-less-than",
+        "unicode": "3c"
+    },
+    {
+        "class": "fa-solid fa-less-than-equal",
+        "unicode": "f537"
+    },
+    {
+        "class": "fa-brands fa-letterboxd",
+        "unicode": "e62d"
+    },
+    {
+        "class": "fa-solid fa-life-ring",
+        "unicode": "f1cd"
+    },
+    {
+        "class": "fa-regular fa-life-ring",
+        "unicode": "f1cd"
+    },
+    {
+        "class": "fa-solid fa-lightbulb",
+        "unicode": "f0eb"
+    },
+    {
+        "class": "fa-regular fa-lightbulb",
+        "unicode": "f0eb"
+    },
+    {
+        "class": "fa-brands fa-line",
+        "unicode": "f3c0"
+    },
+    {
+        "class": "fa-solid fa-lines-leaning",
+        "unicode": "e51e"
+    },
+    {
+        "class": "fa-solid fa-link",
+        "unicode": "f0c1"
+    },
+    {
+        "class": "fa-solid fa-link-slash",
+        "unicode": "f127"
+    },
+    {
+        "class": "fa-brands fa-linkedin",
+        "unicode": "f08c"
+    },
+    {
+        "class": "fa-brands fa-linkedin-in",
+        "unicode": "f0e1"
+    },
+    {
+        "class": "fa-brands fa-linode",
+        "unicode": "f2b8"
+    },
+    {
+        "class": "fa-brands fa-linux",
+        "unicode": "f17c"
+    },
+    {
+        "class": "fa-solid fa-lira-sign",
+        "unicode": "f195"
+    },
+    {
+        "class": "fa-solid fa-list",
+        "unicode": "f03a"
+    },
+    {
+        "class": "fa-solid fa-list-check",
+        "unicode": "f0ae"
+    },
+    {
+        "class": "fa-solid fa-list-ol",
+        "unicode": "f0cb"
+    },
+    {
+        "class": "fa-solid fa-list-ul",
+        "unicode": "f0ca"
+    },
+    {
+        "class": "fa-solid fa-litecoin-sign",
+        "unicode": "e1d3"
+    },
+    {
+        "class": "fa-solid fa-location-arrow",
+        "unicode": "f124"
+    },
+    {
+        "class": "fa-solid fa-location-crosshairs",
+        "unicode": "f601"
+    },
+    {
+        "class": "fa-solid fa-location-dot",
+        "unicode": "f3c5"
+    },
+    {
+        "class": "fa-solid fa-location-pin",
+        "unicode": "f041"
+    },
+    {
+        "class": "fa-solid fa-location-pin-lock",
+        "unicode": "e51f"
+    },
+    {
+        "class": "fa-solid fa-lock",
+        "unicode": "f023"
+    },
+    {
+        "class": "fa-solid fa-lock-open",
+        "unicode": "f3c1"
+    },
+    {
+        "class": "fa-solid fa-locust",
+        "unicode": "e520"
+    },
+    {
+        "class": "fa-solid fa-lungs",
+        "unicode": "f604"
+    },
+    {
+        "class": "fa-solid fa-lungs-virus",
+        "unicode": "e067"
+    },
+    {
+        "class": "fa-brands fa-lyft",
+        "unicode": "f3c3"
+    },
+    {
+        "class": "fa-solid fa-m",
+        "unicode": "4d"
+    },
+    {
+        "class": "fa-brands fa-magento",
+        "unicode": "f3c4"
+    },
+    {
+        "class": "fa-solid fa-magnet",
+        "unicode": "f076"
+    },
+    {
+        "class": "fa-solid fa-magnifying-glass",
+        "unicode": "f002"
+    },
+    {
+        "class": "fa-solid fa-magnifying-glass-arrow-right",
+        "unicode": "e521"
+    },
+    {
+        "class": "fa-solid fa-magnifying-glass-chart",
+        "unicode": "e522"
+    },
+    {
+        "class": "fa-solid fa-magnifying-glass-dollar",
+        "unicode": "f688"
+    },
+    {
+        "class": "fa-solid fa-magnifying-glass-location",
+        "unicode": "f689"
+    },
+    {
+        "class": "fa-solid fa-magnifying-glass-minus",
+        "unicode": "f010"
+    },
+    {
+        "class": "fa-solid fa-magnifying-glass-plus",
+        "unicode": "f00e"
+    },
+    {
+        "class": "fa-brands fa-mailchimp",
+        "unicode": "f59e"
+    },
+    {
+        "class": "fa-solid fa-manat-sign",
+        "unicode": "e1d5"
+    },
+    {
+        "class": "fa-brands fa-mandalorian",
+        "unicode": "f50f"
+    },
+    {
+        "class": "fa-solid fa-map",
+        "unicode": "f279"
+    },
+    {
+        "class": "fa-regular fa-map",
+        "unicode": "f279"
+    },
+    {
+        "class": "fa-solid fa-map-location",
+        "unicode": "f59f"
+    },
+    {
+        "class": "fa-solid fa-map-location-dot",
+        "unicode": "f5a0"
+    },
+    {
+        "class": "fa-solid fa-map-pin",
+        "unicode": "f276"
+    },
+    {
+        "class": "fa-brands fa-markdown",
+        "unicode": "f60f"
+    },
+    {
+        "class": "fa-solid fa-marker",
+        "unicode": "f5a1"
+    },
+    {
+        "class": "fa-solid fa-mars",
+        "unicode": "f222"
+    },
+    {
+        "class": "fa-solid fa-mars-and-venus",
+        "unicode": "f224"
+    },
+    {
+        "class": "fa-solid fa-mars-and-venus-burst",
+        "unicode": "e523"
+    },
+    {
+        "class": "fa-solid fa-mars-double",
+        "unicode": "f227"
+    },
+    {
+        "class": "fa-solid fa-mars-stroke",
+        "unicode": "f229"
+    },
+    {
+        "class": "fa-solid fa-mars-stroke-right",
+        "unicode": "f22b"
+    },
+    {
+        "class": "fa-solid fa-mars-stroke-up",
+        "unicode": "f22a"
+    },
+    {
+        "class": "fa-solid fa-martini-glass",
+        "unicode": "f57b"
+    },
+    {
+        "class": "fa-solid fa-martini-glass-citrus",
+        "unicode": "f561"
+    },
+    {
+        "class": "fa-solid fa-martini-glass-empty",
+        "unicode": "f000"
+    },
+    {
+        "class": "fa-solid fa-mask",
+        "unicode": "f6fa"
+    },
+    {
+        "class": "fa-solid fa-mask-face",
+        "unicode": "e1d7"
+    },
+    {
+        "class": "fa-solid fa-mask-ventilator",
+        "unicode": "e524"
+    },
+    {
+        "class": "fa-solid fa-masks-theater",
+        "unicode": "f630"
+    },
+    {
+        "class": "fa-brands fa-mastodon",
+        "unicode": "f4f6"
+    },
+    {
+        "class": "fa-solid fa-mattress-pillow",
+        "unicode": "e525"
+    },
+    {
+        "class": "fa-brands fa-maxcdn",
+        "unicode": "f136"
+    },
+    {
+        "class": "fa-solid fa-maximize",
+        "unicode": "f31e"
+    },
+    {
+        "class": "fa-brands fa-mdb",
+        "unicode": "f8ca"
+    },
+    {
+        "class": "fa-solid fa-medal",
+        "unicode": "f5a2"
+    },
+    {
+        "class": "fa-brands fa-medapps",
+        "unicode": "f3c6"
+    },
+    {
+        "class": "fa-brands fa-medium",
+        "unicode": "f23a"
+    },
+    {
+        "class": "fa-brands fa-medrt",
+        "unicode": "f3c8"
+    },
+    {
+        "class": "fa-brands fa-meetup",
+        "unicode": "f2e0"
+    },
+    {
+        "class": "fa-brands fa-megaport",
+        "unicode": "f5a3"
+    },
+    {
+        "class": "fa-solid fa-memory",
+        "unicode": "f538"
+    },
+    {
+        "class": "fa-brands fa-mendeley",
+        "unicode": "f7b3"
+    },
+    {
+        "class": "fa-solid fa-menorah",
+        "unicode": "f676"
+    },
+    {
+        "class": "fa-solid fa-mercury",
+        "unicode": "f223"
+    },
+    {
+        "class": "fa-solid fa-message",
+        "unicode": "f27a"
+    },
+    {
+        "class": "fa-regular fa-message",
+        "unicode": "f27a"
+    },
+    {
+        "class": "fa-brands fa-meta",
+        "unicode": "e49b"
+    },
+    {
+        "class": "fa-solid fa-meteor",
+        "unicode": "f753"
+    },
+    {
+        "class": "fa-brands fa-microblog",
+        "unicode": "e01a"
+    },
+    {
+        "class": "fa-solid fa-microchip",
+        "unicode": "f2db"
+    },
+    {
+        "class": "fa-solid fa-microphone",
+        "unicode": "f130"
+    },
+    {
+        "class": "fa-solid fa-microphone-lines",
+        "unicode": "f3c9"
+    },
+    {
+        "class": "fa-solid fa-microphone-lines-slash",
+        "unicode": "f539"
+    },
+    {
+        "class": "fa-solid fa-microphone-slash",
+        "unicode": "f131"
+    },
+    {
+        "class": "fa-solid fa-microscope",
+        "unicode": "f610"
+    },
+    {
+        "class": "fa-brands fa-microsoft",
+        "unicode": "f3ca"
+    },
+    {
+        "class": "fa-solid fa-mill-sign",
+        "unicode": "e1ed"
+    },
+    {
+        "class": "fa-solid fa-minimize",
+        "unicode": "f78c"
+    },
+    {
+        "class": "fa-brands fa-mintbit",
+        "unicode": "e62f"
+    },
+    {
+        "class": "fa-solid fa-minus",
+        "unicode": "f068"
+    },
+    {
+        "class": "fa-solid fa-mitten",
+        "unicode": "f7b5"
+    },
+    {
+        "class": "fa-brands fa-mix",
+        "unicode": "f3cb"
+    },
+    {
+        "class": "fa-brands fa-mixcloud",
+        "unicode": "f289"
+    },
+    {
+        "class": "fa-brands fa-mixer",
+        "unicode": "e056"
+    },
+    {
+        "class": "fa-brands fa-mizuni",
+        "unicode": "f3cc"
+    },
+    {
+        "class": "fa-solid fa-mobile",
+        "unicode": "f3ce"
+    },
+    {
+        "class": "fa-solid fa-mobile-button",
+        "unicode": "f10b"
+    },
+    {
+        "class": "fa-solid fa-mobile-retro",
+        "unicode": "e527"
+    },
+    {
+        "class": "fa-solid fa-mobile-screen",
+        "unicode": "f3cf"
+    },
+    {
+        "class": "fa-solid fa-mobile-screen-button",
+        "unicode": "f3cd"
+    },
+    {
+        "class": "fa-brands fa-modx",
+        "unicode": "f285"
+    },
+    {
+        "class": "fa-brands fa-monero",
+        "unicode": "f3d0"
+    },
+    {
+        "class": "fa-solid fa-money-bill",
+        "unicode": "f0d6"
+    },
+    {
+        "class": "fa-solid fa-money-bill-1",
+        "unicode": "f3d1"
+    },
+    {
+        "class": "fa-regular fa-money-bill-1",
+        "unicode": "f3d1"
+    },
+    {
+        "class": "fa-solid fa-money-bill-1-wave",
+        "unicode": "f53b"
+    },
+    {
+        "class": "fa-solid fa-money-bill-transfer",
+        "unicode": "e528"
+    },
+    {
+        "class": "fa-solid fa-money-bill-trend-up",
+        "unicode": "e529"
+    },
+    {
+        "class": "fa-solid fa-money-bill-wave",
+        "unicode": "f53a"
+    },
+    {
+        "class": "fa-solid fa-money-bill-wheat",
+        "unicode": "e52a"
+    },
+    {
+        "class": "fa-solid fa-money-bills",
+        "unicode": "e1f3"
+    },
+    {
+        "class": "fa-solid fa-money-check",
+        "unicode": "f53c"
+    },
+    {
+        "class": "fa-solid fa-money-check-dollar",
+        "unicode": "f53d"
+    },
+    {
+        "class": "fa-solid fa-monument",
+        "unicode": "f5a6"
+    },
+    {
+        "class": "fa-solid fa-moon",
+        "unicode": "f186"
+    },
+    {
+        "class": "fa-regular fa-moon",
+        "unicode": "f186"
+    },
+    {
+        "class": "fa-solid fa-mortar-pestle",
+        "unicode": "f5a7"
+    },
+    {
+        "class": "fa-solid fa-mosque",
+        "unicode": "f678"
+    },
+    {
+        "class": "fa-solid fa-mosquito",
+        "unicode": "e52b"
+    },
+    {
+        "class": "fa-solid fa-mosquito-net",
+        "unicode": "e52c"
+    },
+    {
+        "class": "fa-solid fa-motorcycle",
+        "unicode": "f21c"
+    },
+    {
+        "class": "fa-solid fa-mound",
+        "unicode": "e52d"
+    },
+    {
+        "class": "fa-solid fa-mountain",
+        "unicode": "f6fc"
+    },
+    {
+        "class": "fa-solid fa-mountain-city",
+        "unicode": "e52e"
+    },
+    {
+        "class": "fa-solid fa-mountain-sun",
+        "unicode": "e52f"
+    },
+    {
+        "class": "fa-solid fa-mug-hot",
+        "unicode": "f7b6"
+    },
+    {
+        "class": "fa-solid fa-mug-saucer",
+        "unicode": "f0f4"
+    },
+    {
+        "class": "fa-solid fa-music",
+        "unicode": "f001"
+    },
+    {
+        "class": "fa-solid fa-n",
+        "unicode": "4e"
+    },
+    {
+        "class": "fa-solid fa-naira-sign",
+        "unicode": "e1f6"
+    },
+    {
+        "class": "fa-brands fa-napster",
+        "unicode": "f3d2"
+    },
+    {
+        "class": "fa-brands fa-neos",
+        "unicode": "f612"
+    },
+    {
+        "class": "fa-solid fa-network-wired",
+        "unicode": "f6ff"
+    },
+    {
+        "class": "fa-solid fa-neuter",
+        "unicode": "f22c"
+    },
+    {
+        "class": "fa-solid fa-newspaper",
+        "unicode": "f1ea"
+    },
+    {
+        "class": "fa-regular fa-newspaper",
+        "unicode": "f1ea"
+    },
+    {
+        "class": "fa-brands fa-nfc-directional",
+        "unicode": "e530"
+    },
+    {
+        "class": "fa-brands fa-nfc-symbol",
+        "unicode": "e531"
+    },
+    {
+        "class": "fa-brands fa-nimblr",
+        "unicode": "f5a8"
+    },
+    {
+        "class": "fa-brands fa-node",
+        "unicode": "f419"
+    },
+    {
+        "class": "fa-brands fa-node-js",
+        "unicode": "f3d3"
+    },
+    {
+        "class": "fa-solid fa-not-equal",
+        "unicode": "f53e"
+    },
+    {
+        "class": "fa-solid fa-notdef",
+        "unicode": "e1fe"
+    },
+    {
+        "class": "fa-solid fa-note-sticky",
+        "unicode": "f249"
+    },
+    {
+        "class": "fa-regular fa-note-sticky",
+        "unicode": "f249"
+    },
+    {
+        "class": "fa-solid fa-notes-medical",
+        "unicode": "f481"
+    },
+    {
+        "class": "fa-brands fa-npm",
+        "unicode": "f3d4"
+    },
+    {
+        "class": "fa-brands fa-ns8",
+        "unicode": "f3d5"
+    },
+    {
+        "class": "fa-brands fa-nutritionix",
+        "unicode": "f3d6"
+    },
+    {
+        "class": "fa-solid fa-o",
+        "unicode": "4f"
+    },
+    {
+        "class": "fa-solid fa-object-group",
+        "unicode": "f247"
+    },
+    {
+        "class": "fa-regular fa-object-group",
+        "unicode": "f247"
+    },
+    {
+        "class": "fa-solid fa-object-ungroup",
+        "unicode": "f248"
+    },
+    {
+        "class": "fa-regular fa-object-ungroup",
+        "unicode": "f248"
+    },
+    {
+        "class": "fa-brands fa-octopus-deploy",
+        "unicode": "e082"
+    },
+    {
+        "class": "fa-brands fa-odnoklassniki",
+        "unicode": "f263"
+    },
+    {
+        "class": "fa-brands fa-odysee",
+        "unicode": "e5c6"
+    },
+    {
+        "class": "fa-solid fa-oil-can",
+        "unicode": "f613"
+    },
+    {
+        "class": "fa-solid fa-oil-well",
+        "unicode": "e532"
+    },
+    {
+        "class": "fa-brands fa-old-republic",
+        "unicode": "f510"
+    },
+    {
+        "class": "fa-solid fa-om",
+        "unicode": "f679"
+    },
+    {
+        "class": "fa-brands fa-opencart",
+        "unicode": "f23d"
+    },
+    {
+        "class": "fa-brands fa-openid",
+        "unicode": "f19b"
+    },
+    {
+        "class": "fa-brands fa-opensuse",
+        "unicode": "e62b"
+    },
+    {
+        "class": "fa-brands fa-opera",
+        "unicode": "f26a"
+    },
+    {
+        "class": "fa-brands fa-optin-monster",
+        "unicode": "f23c"
+    },
+    {
+        "class": "fa-brands fa-orcid",
+        "unicode": "f8d2"
+    },
+    {
+        "class": "fa-brands fa-osi",
+        "unicode": "f41a"
+    },
+    {
+        "class": "fa-solid fa-otter",
+        "unicode": "f700"
+    },
+    {
+        "class": "fa-solid fa-outdent",
+        "unicode": "f03b"
+    },
+    {
+        "class": "fa-solid fa-p",
+        "unicode": "50"
+    },
+    {
+        "class": "fa-brands fa-padlet",
+        "unicode": "e4a0"
+    },
+    {
+        "class": "fa-brands fa-page4",
+        "unicode": "f3d7"
+    },
+    {
+        "class": "fa-brands fa-pagelines",
+        "unicode": "f18c"
+    },
+    {
+        "class": "fa-solid fa-pager",
+        "unicode": "f815"
+    },
+    {
+        "class": "fa-solid fa-paint-roller",
+        "unicode": "f5aa"
+    },
+    {
+        "class": "fa-solid fa-paintbrush",
+        "unicode": "f1fc"
+    },
+    {
+        "class": "fa-solid fa-palette",
+        "unicode": "f53f"
+    },
+    {
+        "class": "fa-brands fa-palfed",
+        "unicode": "f3d8"
+    },
+    {
+        "class": "fa-solid fa-pallet",
+        "unicode": "f482"
+    },
+    {
+        "class": "fa-solid fa-panorama",
+        "unicode": "e209"
+    },
+    {
+        "class": "fa-solid fa-paper-plane",
+        "unicode": "f1d8"
+    },
+    {
+        "class": "fa-regular fa-paper-plane",
+        "unicode": "f1d8"
+    },
+    {
+        "class": "fa-solid fa-paperclip",
+        "unicode": "f0c6"
+    },
+    {
+        "class": "fa-solid fa-parachute-box",
+        "unicode": "f4cd"
+    },
+    {
+        "class": "fa-solid fa-paragraph",
+        "unicode": "f1dd"
+    },
+    {
+        "class": "fa-solid fa-passport",
+        "unicode": "f5ab"
+    },
+    {
+        "class": "fa-solid fa-paste",
+        "unicode": "f0ea"
+    },
+    {
+        "class": "fa-regular fa-paste",
+        "unicode": "f0ea"
+    },
+    {
+        "class": "fa-brands fa-patreon",
+        "unicode": "f3d9"
+    },
+    {
+        "class": "fa-solid fa-pause",
+        "unicode": "f04c"
+    },
+    {
+        "class": "fa-solid fa-paw",
+        "unicode": "f1b0"
+    },
+    {
+        "class": "fa-brands fa-paypal",
+        "unicode": "f1ed"
+    },
+    {
+        "class": "fa-solid fa-peace",
+        "unicode": "f67c"
+    },
+    {
+        "class": "fa-solid fa-pen",
+        "unicode": "f304"
+    },
+    {
+        "class": "fa-solid fa-pen-clip",
+        "unicode": "f305"
+    },
+    {
+        "class": "fa-solid fa-pen-fancy",
+        "unicode": "f5ac"
+    },
+    {
+        "class": "fa-solid fa-pen-nib",
+        "unicode": "f5ad"
+    },
+    {
+        "class": "fa-solid fa-pen-ruler",
+        "unicode": "f5ae"
+    },
+    {
+        "class": "fa-solid fa-pen-to-square",
+        "unicode": "f044"
+    },
+    {
+        "class": "fa-regular fa-pen-to-square",
+        "unicode": "f044"
+    },
+    {
+        "class": "fa-solid fa-pencil",
+        "unicode": "f303"
+    },
+    {
+        "class": "fa-solid fa-people-arrows",
+        "unicode": "e068"
+    },
+    {
+        "class": "fa-solid fa-people-carry-box",
+        "unicode": "f4ce"
+    },
+    {
+        "class": "fa-solid fa-people-group",
+        "unicode": "e533"
+    },
+    {
+        "class": "fa-solid fa-people-line",
+        "unicode": "e534"
+    },
+    {
+        "class": "fa-solid fa-people-pulling",
+        "unicode": "e535"
+    },
+    {
+        "class": "fa-solid fa-people-robbery",
+        "unicode": "e536"
+    },
+    {
+        "class": "fa-solid fa-people-roof",
+        "unicode": "e537"
+    },
+    {
+        "class": "fa-solid fa-pepper-hot",
+        "unicode": "f816"
+    },
+    {
+        "class": "fa-brands fa-perbyte",
+        "unicode": "e083"
+    },
+    {
+        "class": "fa-solid fa-percent",
+        "unicode": "25"
+    },
+    {
+        "class": "fa-brands fa-periscope",
+        "unicode": "f3da"
+    },
+    {
+        "class": "fa-solid fa-person",
+        "unicode": "f183"
+    },
+    {
+        "class": "fa-solid fa-person-arrow-down-to-line",
+        "unicode": "e538"
+    },
+    {
+        "class": "fa-solid fa-person-arrow-up-from-line",
+        "unicode": "e539"
+    },
+    {
+        "class": "fa-solid fa-person-biking",
+        "unicode": "f84a"
+    },
+    {
+        "class": "fa-solid fa-person-booth",
+        "unicode": "f756"
+    },
+    {
+        "class": "fa-solid fa-person-breastfeeding",
+        "unicode": "e53a"
+    },
+    {
+        "class": "fa-solid fa-person-burst",
+        "unicode": "e53b"
+    },
+    {
+        "class": "fa-solid fa-person-cane",
+        "unicode": "e53c"
+    },
+    {
+        "class": "fa-solid fa-person-chalkboard",
+        "unicode": "e53d"
+    },
+    {
+        "class": "fa-solid fa-person-circle-check",
+        "unicode": "e53e"
+    },
+    {
+        "class": "fa-solid fa-person-circle-exclamation",
+        "unicode": "e53f"
+    },
+    {
+        "class": "fa-solid fa-person-circle-minus",
+        "unicode": "e540"
+    },
+    {
+        "class": "fa-solid fa-person-circle-plus",
+        "unicode": "e541"
+    },
+    {
+        "class": "fa-solid fa-person-circle-question",
+        "unicode": "e542"
+    },
+    {
+        "class": "fa-solid fa-person-circle-xmark",
+        "unicode": "e543"
+    },
+    {
+        "class": "fa-solid fa-person-digging",
+        "unicode": "f85e"
+    },
+    {
+        "class": "fa-solid fa-person-dots-from-line",
+        "unicode": "f470"
+    },
+    {
+        "class": "fa-solid fa-person-dress",
+        "unicode": "f182"
+    },
+    {
+        "class": "fa-solid fa-person-dress-burst",
+        "unicode": "e544"
+    },
+    {
+        "class": "fa-solid fa-person-drowning",
+        "unicode": "e545"
+    },
+    {
+        "class": "fa-solid fa-person-falling",
+        "unicode": "e546"
+    },
+    {
+        "class": "fa-solid fa-person-falling-burst",
+        "unicode": "e547"
+    },
+    {
+        "class": "fa-solid fa-person-half-dress",
+        "unicode": "e548"
+    },
+    {
+        "class": "fa-solid fa-person-harassing",
+        "unicode": "e549"
+    },
+    {
+        "class": "fa-solid fa-person-hiking",
+        "unicode": "f6ec"
+    },
+    {
+        "class": "fa-solid fa-person-military-pointing",
+        "unicode": "e54a"
+    },
+    {
+        "class": "fa-solid fa-person-military-rifle",
+        "unicode": "e54b"
+    },
+    {
+        "class": "fa-solid fa-person-military-to-person",
+        "unicode": "e54c"
+    },
+    {
+        "class": "fa-solid fa-person-praying",
+        "unicode": "f683"
+    },
+    {
+        "class": "fa-solid fa-person-pregnant",
+        "unicode": "e31e"
+    },
+    {
+        "class": "fa-solid fa-person-rays",
+        "unicode": "e54d"
+    },
+    {
+        "class": "fa-solid fa-person-rifle",
+        "unicode": "e54e"
+    },
+    {
+        "class": "fa-solid fa-person-running",
+        "unicode": "f70c"
+    },
+    {
+        "class": "fa-solid fa-person-shelter",
+        "unicode": "e54f"
+    },
+    {
+        "class": "fa-solid fa-person-skating",
+        "unicode": "f7c5"
+    },
+    {
+        "class": "fa-solid fa-person-skiing",
+        "unicode": "f7c9"
+    },
+    {
+        "class": "fa-solid fa-person-skiing-nordic",
+        "unicode": "f7ca"
+    },
+    {
+        "class": "fa-solid fa-person-snowboarding",
+        "unicode": "f7ce"
+    },
+    {
+        "class": "fa-solid fa-person-swimming",
+        "unicode": "f5c4"
+    },
+    {
+        "class": "fa-solid fa-person-through-window",
+        "unicode": "e5a9"
+    },
+    {
+        "class": "fa-solid fa-person-walking",
+        "unicode": "f554"
+    },
+    {
+        "class": "fa-solid fa-person-walking-arrow-loop-left",
+        "unicode": "e551"
+    },
+    {
+        "class": "fa-solid fa-person-walking-arrow-right",
+        "unicode": "e552"
+    },
+    {
+        "class": "fa-solid fa-person-walking-dashed-line-arrow-right",
+        "unicode": "e553"
+    },
+    {
+        "class": "fa-solid fa-person-walking-luggage",
+        "unicode": "e554"
+    },
+    {
+        "class": "fa-solid fa-person-walking-with-cane",
+        "unicode": "f29d"
+    },
+    {
+        "class": "fa-solid fa-peseta-sign",
+        "unicode": "e221"
+    },
+    {
+        "class": "fa-solid fa-peso-sign",
+        "unicode": "e222"
+    },
+    {
+        "class": "fa-brands fa-phabricator",
+        "unicode": "f3db"
+    },
+    {
+        "class": "fa-brands fa-phoenix-framework",
+        "unicode": "f3dc"
+    },
+    {
+        "class": "fa-brands fa-phoenix-squadron",
+        "unicode": "f511"
+    },
+    {
+        "class": "fa-solid fa-phone",
+        "unicode": "f095"
+    },
+    {
+        "class": "fa-solid fa-phone-flip",
+        "unicode": "f879"
+    },
+    {
+        "class": "fa-solid fa-phone-slash",
+        "unicode": "f3dd"
+    },
+    {
+        "class": "fa-solid fa-phone-volume",
+        "unicode": "f2a0"
+    },
+    {
+        "class": "fa-solid fa-photo-film",
+        "unicode": "f87c"
+    },
+    {
+        "class": "fa-brands fa-php",
+        "unicode": "f457"
+    },
+    {
+        "class": "fa-brands fa-pied-piper",
+        "unicode": "f2ae"
+    },
+    {
+        "class": "fa-brands fa-pied-piper-alt",
+        "unicode": "f1a8"
+    },
+    {
+        "class": "fa-brands fa-pied-piper-hat",
+        "unicode": "f4e5"
+    },
+    {
+        "class": "fa-brands fa-pied-piper-pp",
+        "unicode": "f1a7"
+    },
+    {
+        "class": "fa-solid fa-piggy-bank",
+        "unicode": "f4d3"
+    },
+    {
+        "class": "fa-solid fa-pills",
+        "unicode": "f484"
+    },
+    {
+        "class": "fa-brands fa-pinterest",
+        "unicode": "f0d2"
+    },
+    {
+        "class": "fa-brands fa-pinterest-p",
+        "unicode": "f231"
+    },
+    {
+        "class": "fa-brands fa-pix",
+        "unicode": "e43a"
+    },
+    {
+        "class": "fa-brands fa-pixiv",
+        "unicode": "e640"
+    },
+    {
+        "class": "fa-solid fa-pizza-slice",
+        "unicode": "f818"
+    },
+    {
+        "class": "fa-solid fa-place-of-worship",
+        "unicode": "f67f"
+    },
+    {
+        "class": "fa-solid fa-plane",
+        "unicode": "f072"
+    },
+    {
+        "class": "fa-solid fa-plane-arrival",
+        "unicode": "f5af"
+    },
+    {
+        "class": "fa-solid fa-plane-circle-check",
+        "unicode": "e555"
+    },
+    {
+        "class": "fa-solid fa-plane-circle-exclamation",
+        "unicode": "e556"
+    },
+    {
+        "class": "fa-solid fa-plane-circle-xmark",
+        "unicode": "e557"
+    },
+    {
+        "class": "fa-solid fa-plane-departure",
+        "unicode": "f5b0"
+    },
+    {
+        "class": "fa-solid fa-plane-lock",
+        "unicode": "e558"
+    },
+    {
+        "class": "fa-solid fa-plane-slash",
+        "unicode": "e069"
+    },
+    {
+        "class": "fa-solid fa-plane-up",
+        "unicode": "e22d"
+    },
+    {
+        "class": "fa-solid fa-plant-wilt",
+        "unicode": "e5aa"
+    },
+    {
+        "class": "fa-solid fa-plate-wheat",
+        "unicode": "e55a"
+    },
+    {
+        "class": "fa-solid fa-play",
+        "unicode": "f04b"
+    },
+    {
+        "class": "fa-brands fa-playstation",
+        "unicode": "f3df"
+    },
+    {
+        "class": "fa-solid fa-plug",
+        "unicode": "f1e6"
+    },
+    {
+        "class": "fa-solid fa-plug-circle-bolt",
+        "unicode": "e55b"
+    },
+    {
+        "class": "fa-solid fa-plug-circle-check",
+        "unicode": "e55c"
+    },
+    {
+        "class": "fa-solid fa-plug-circle-exclamation",
+        "unicode": "e55d"
+    },
+    {
+        "class": "fa-solid fa-plug-circle-minus",
+        "unicode": "e55e"
+    },
+    {
+        "class": "fa-solid fa-plug-circle-plus",
+        "unicode": "e55f"
+    },
+    {
+        "class": "fa-solid fa-plug-circle-xmark",
+        "unicode": "e560"
+    },
+    {
+        "class": "fa-solid fa-plus",
+        "unicode": "2b"
+    },
+    {
+        "class": "fa-solid fa-plus-minus",
+        "unicode": "e43c"
+    },
+    {
+        "class": "fa-solid fa-podcast",
+        "unicode": "f2ce"
+    },
+    {
+        "class": "fa-solid fa-poo",
+        "unicode": "f2fe"
+    },
+    {
+        "class": "fa-solid fa-poo-storm",
+        "unicode": "f75a"
+    },
+    {
+        "class": "fa-solid fa-poop",
+        "unicode": "f619"
+    },
+    {
+        "class": "fa-solid fa-power-off",
+        "unicode": "f011"
+    },
+    {
+        "class": "fa-solid fa-prescription",
+        "unicode": "f5b1"
+    },
+    {
+        "class": "fa-solid fa-prescription-bottle",
+        "unicode": "f485"
+    },
+    {
+        "class": "fa-solid fa-prescription-bottle-medical",
+        "unicode": "f486"
+    },
+    {
+        "class": "fa-solid fa-print",
+        "unicode": "f02f"
+    },
+    {
+        "class": "fa-brands fa-product-hunt",
+        "unicode": "f288"
+    },
+    {
+        "class": "fa-solid fa-pump-medical",
+        "unicode": "e06a"
+    },
+    {
+        "class": "fa-solid fa-pump-soap",
+        "unicode": "e06b"
+    },
+    {
+        "class": "fa-brands fa-pushed",
+        "unicode": "f3e1"
+    },
+    {
+        "class": "fa-solid fa-puzzle-piece",
+        "unicode": "f12e"
+    },
+    {
+        "class": "fa-brands fa-python",
+        "unicode": "f3e2"
+    },
+    {
+        "class": "fa-solid fa-q",
+        "unicode": "51"
+    },
+    {
+        "class": "fa-brands fa-qq",
+        "unicode": "f1d6"
+    },
+    {
+        "class": "fa-solid fa-qrcode",
+        "unicode": "f029"
+    },
+    {
+        "class": "fa-solid fa-question",
+        "unicode": "3f"
+    },
+    {
+        "class": "fa-brands fa-quinscape",
+        "unicode": "f459"
+    },
+    {
+        "class": "fa-brands fa-quora",
+        "unicode": "f2c4"
+    },
+    {
+        "class": "fa-solid fa-quote-left",
+        "unicode": "f10d"
+    },
+    {
+        "class": "fa-solid fa-quote-right",
+        "unicode": "f10e"
+    },
+    {
+        "class": "fa-solid fa-r",
+        "unicode": "52"
+    },
+    {
+        "class": "fa-brands fa-r-project",
+        "unicode": "f4f7"
+    },
+    {
+        "class": "fa-solid fa-radiation",
+        "unicode": "f7b9"
+    },
+    {
+        "class": "fa-solid fa-radio",
+        "unicode": "f8d7"
+    },
+    {
+        "class": "fa-solid fa-rainbow",
+        "unicode": "f75b"
+    },
+    {
+        "class": "fa-solid fa-ranking-star",
+        "unicode": "e561"
+    },
+    {
+        "class": "fa-brands fa-raspberry-pi",
+        "unicode": "f7bb"
+    },
+    {
+        "class": "fa-brands fa-ravelry",
+        "unicode": "f2d9"
+    },
+    {
+        "class": "fa-brands fa-react",
+        "unicode": "f41b"
+    },
+    {
+        "class": "fa-brands fa-reacteurope",
+        "unicode": "f75d"
+    },
+    {
+        "class": "fa-brands fa-readme",
+        "unicode": "f4d5"
+    },
+    {
+        "class": "fa-brands fa-rebel",
+        "unicode": "f1d0"
+    },
+    {
+        "class": "fa-solid fa-receipt",
+        "unicode": "f543"
+    },
+    {
+        "class": "fa-solid fa-record-vinyl",
+        "unicode": "f8d9"
+    },
+    {
+        "class": "fa-solid fa-rectangle-ad",
+        "unicode": "f641"
+    },
+    {
+        "class": "fa-solid fa-rectangle-list",
+        "unicode": "f022"
+    },
+    {
+        "class": "fa-regular fa-rectangle-list",
+        "unicode": "f022"
+    },
+    {
+        "class": "fa-solid fa-rectangle-xmark",
+        "unicode": "f410"
+    },
+    {
+        "class": "fa-regular fa-rectangle-xmark",
+        "unicode": "f410"
+    },
+    {
+        "class": "fa-solid fa-recycle",
+        "unicode": "f1b8"
+    },
+    {
+        "class": "fa-brands fa-red-river",
+        "unicode": "f3e3"
+    },
+    {
+        "class": "fa-brands fa-reddit",
+        "unicode": "f1a1"
+    },
+    {
+        "class": "fa-brands fa-reddit-alien",
+        "unicode": "f281"
+    },
+    {
+        "class": "fa-brands fa-redhat",
+        "unicode": "f7bc"
+    },
+    {
+        "class": "fa-solid fa-registered",
+        "unicode": "f25d"
+    },
+    {
+        "class": "fa-regular fa-registered",
+        "unicode": "f25d"
+    },
+    {
+        "class": "fa-brands fa-renren",
+        "unicode": "f18b"
+    },
+    {
+        "class": "fa-solid fa-repeat",
+        "unicode": "f363"
+    },
+    {
+        "class": "fa-solid fa-reply",
+        "unicode": "f3e5"
+    },
+    {
+        "class": "fa-solid fa-reply-all",
+        "unicode": "f122"
+    },
+    {
+        "class": "fa-brands fa-replyd",
+        "unicode": "f3e6"
+    },
+    {
+        "class": "fa-solid fa-republican",
+        "unicode": "f75e"
+    },
+    {
+        "class": "fa-brands fa-researchgate",
+        "unicode": "f4f8"
+    },
+    {
+        "class": "fa-brands fa-resolving",
+        "unicode": "f3e7"
+    },
+    {
+        "class": "fa-solid fa-restroom",
+        "unicode": "f7bd"
+    },
+    {
+        "class": "fa-solid fa-retweet",
+        "unicode": "f079"
+    },
+    {
+        "class": "fa-brands fa-rev",
+        "unicode": "f5b2"
+    },
+    {
+        "class": "fa-solid fa-ribbon",
+        "unicode": "f4d6"
+    },
+    {
+        "class": "fa-solid fa-right-from-bracket",
+        "unicode": "f2f5"
+    },
+    {
+        "class": "fa-solid fa-right-left",
+        "unicode": "f362"
+    },
+    {
+        "class": "fa-solid fa-right-long",
+        "unicode": "f30b"
+    },
+    {
+        "class": "fa-solid fa-right-to-bracket",
+        "unicode": "f2f6"
+    },
+    {
+        "class": "fa-solid fa-ring",
+        "unicode": "f70b"
+    },
+    {
+        "class": "fa-solid fa-road",
+        "unicode": "f018"
+    },
+    {
+        "class": "fa-solid fa-road-barrier",
+        "unicode": "e562"
+    },
+    {
+        "class": "fa-solid fa-road-bridge",
+        "unicode": "e563"
+    },
+    {
+        "class": "fa-solid fa-road-circle-check",
+        "unicode": "e564"
+    },
+    {
+        "class": "fa-solid fa-road-circle-exclamation",
+        "unicode": "e565"
+    },
+    {
+        "class": "fa-solid fa-road-circle-xmark",
+        "unicode": "e566"
+    },
+    {
+        "class": "fa-solid fa-road-lock",
+        "unicode": "e567"
+    },
+    {
+        "class": "fa-solid fa-road-spikes",
+        "unicode": "e568"
+    },
+    {
+        "class": "fa-solid fa-robot",
+        "unicode": "f544"
+    },
+    {
+        "class": "fa-solid fa-rocket",
+        "unicode": "f135"
+    },
+    {
+        "class": "fa-brands fa-rocketchat",
+        "unicode": "f3e8"
+    },
+    {
+        "class": "fa-brands fa-rockrms",
+        "unicode": "f3e9"
+    },
+    {
+        "class": "fa-solid fa-rotate",
+        "unicode": "f2f1"
+    },
+    {
+        "class": "fa-solid fa-rotate-left",
+        "unicode": "f2ea"
+    },
+    {
+        "class": "fa-solid fa-rotate-right",
+        "unicode": "f2f9"
+    },
+    {
+        "class": "fa-solid fa-route",
+        "unicode": "f4d7"
+    },
+    {
+        "class": "fa-solid fa-rss",
+        "unicode": "f09e"
+    },
+    {
+        "class": "fa-solid fa-ruble-sign",
+        "unicode": "f158"
+    },
+    {
+        "class": "fa-solid fa-rug",
+        "unicode": "e569"
+    },
+    {
+        "class": "fa-solid fa-ruler",
+        "unicode": "f545"
+    },
+    {
+        "class": "fa-solid fa-ruler-combined",
+        "unicode": "f546"
+    },
+    {
+        "class": "fa-solid fa-ruler-horizontal",
+        "unicode": "f547"
+    },
+    {
+        "class": "fa-solid fa-ruler-vertical",
+        "unicode": "f548"
+    },
+    {
+        "class": "fa-solid fa-rupee-sign",
+        "unicode": "f156"
+    },
+    {
+        "class": "fa-solid fa-rupiah-sign",
+        "unicode": "e23d"
+    },
+    {
+        "class": "fa-brands fa-rust",
+        "unicode": "e07a"
+    },
+    {
+        "class": "fa-solid fa-s",
+        "unicode": "53"
+    },
+    {
+        "class": "fa-solid fa-sack-dollar",
+        "unicode": "f81d"
+    },
+    {
+        "class": "fa-solid fa-sack-xmark",
+        "unicode": "e56a"
+    },
+    {
+        "class": "fa-brands fa-safari",
+        "unicode": "f267"
+    },
+    {
+        "class": "fa-solid fa-sailboat",
+        "unicode": "e445"
+    },
+    {
+        "class": "fa-brands fa-salesforce",
+        "unicode": "f83b"
+    },
+    {
+        "class": "fa-brands fa-sass",
+        "unicode": "f41e"
+    },
+    {
+        "class": "fa-solid fa-satellite",
+        "unicode": "f7bf"
+    },
+    {
+        "class": "fa-solid fa-satellite-dish",
+        "unicode": "f7c0"
+    },
+    {
+        "class": "fa-solid fa-scale-balanced",
+        "unicode": "f24e"
+    },
+    {
+        "class": "fa-solid fa-scale-unbalanced",
+        "unicode": "f515"
+    },
+    {
+        "class": "fa-solid fa-scale-unbalanced-flip",
+        "unicode": "f516"
+    },
+    {
+        "class": "fa-brands fa-schlix",
+        "unicode": "f3ea"
+    },
+    {
+        "class": "fa-solid fa-school",
+        "unicode": "f549"
+    },
+    {
+        "class": "fa-solid fa-school-circle-check",
+        "unicode": "e56b"
+    },
+    {
+        "class": "fa-solid fa-school-circle-exclamation",
+        "unicode": "e56c"
+    },
+    {
+        "class": "fa-solid fa-school-circle-xmark",
+        "unicode": "e56d"
+    },
+    {
+        "class": "fa-solid fa-school-flag",
+        "unicode": "e56e"
+    },
+    {
+        "class": "fa-solid fa-school-lock",
+        "unicode": "e56f"
+    },
+    {
+        "class": "fa-solid fa-scissors",
+        "unicode": "f0c4"
+    },
+    {
+        "class": "fa-brands fa-screenpal",
+        "unicode": "e570"
+    },
+    {
+        "class": "fa-solid fa-screwdriver",
+        "unicode": "f54a"
+    },
+    {
+        "class": "fa-solid fa-screwdriver-wrench",
+        "unicode": "f7d9"
+    },
+    {
+        "class": "fa-brands fa-scribd",
+        "unicode": "f28a"
+    },
+    {
+        "class": "fa-solid fa-scroll",
+        "unicode": "f70e"
+    },
+    {
+        "class": "fa-solid fa-scroll-torah",
+        "unicode": "f6a0"
+    },
+    {
+        "class": "fa-solid fa-sd-card",
+        "unicode": "f7c2"
+    },
+    {
+        "class": "fa-brands fa-searchengin",
+        "unicode": "f3eb"
+    },
+    {
+        "class": "fa-solid fa-section",
+        "unicode": "e447"
+    },
+    {
+        "class": "fa-solid fa-seedling",
+        "unicode": "f4d8"
+    },
+    {
+        "class": "fa-brands fa-sellcast",
+        "unicode": "f2da"
+    },
+    {
+        "class": "fa-brands fa-sellsy",
+        "unicode": "f213"
+    },
+    {
+        "class": "fa-solid fa-server",
+        "unicode": "f233"
+    },
+    {
+        "class": "fa-brands fa-servicestack",
+        "unicode": "f3ec"
+    },
+    {
+        "class": "fa-solid fa-shapes",
+        "unicode": "f61f"
+    },
+    {
+        "class": "fa-solid fa-share",
+        "unicode": "f064"
+    },
+    {
+        "class": "fa-solid fa-share-from-square",
+        "unicode": "f14d"
+    },
+    {
+        "class": "fa-regular fa-share-from-square",
+        "unicode": "f14d"
+    },
+    {
+        "class": "fa-solid fa-share-nodes",
+        "unicode": "f1e0"
+    },
+    {
+        "class": "fa-solid fa-sheet-plastic",
+        "unicode": "e571"
+    },
+    {
+        "class": "fa-solid fa-shekel-sign",
+        "unicode": "f20b"
+    },
+    {
+        "class": "fa-solid fa-shield",
+        "unicode": "f132"
+    },
+    {
+        "class": "fa-solid fa-shield-cat",
+        "unicode": "e572"
+    },
+    {
+        "class": "fa-solid fa-shield-dog",
+        "unicode": "e573"
+    },
+    {
+        "class": "fa-solid fa-shield-halved",
+        "unicode": "f3ed"
+    },
+    {
+        "class": "fa-solid fa-shield-heart",
+        "unicode": "e574"
+    },
+    {
+        "class": "fa-solid fa-shield-virus",
+        "unicode": "e06c"
+    },
+    {
+        "class": "fa-solid fa-ship",
+        "unicode": "f21a"
+    },
+    {
+        "class": "fa-solid fa-shirt",
+        "unicode": "f553"
+    },
+    {
+        "class": "fa-brands fa-shirtsinbulk",
+        "unicode": "f214"
+    },
+    {
+        "class": "fa-solid fa-shoe-prints",
+        "unicode": "f54b"
+    },
+    {
+        "class": "fa-brands fa-shoelace",
+        "unicode": "e60c"
+    },
+    {
+        "class": "fa-solid fa-shop",
+        "unicode": "f54f"
+    },
+    {
+        "class": "fa-solid fa-shop-lock",
+        "unicode": "e4a5"
+    },
+    {
+        "class": "fa-solid fa-shop-slash",
+        "unicode": "e070"
+    },
+    {
+        "class": "fa-brands fa-shopify",
+        "unicode": "e057"
+    },
+    {
+        "class": "fa-brands fa-shopware",
+        "unicode": "f5b5"
+    },
+    {
+        "class": "fa-solid fa-shower",
+        "unicode": "f2cc"
+    },
+    {
+        "class": "fa-solid fa-shrimp",
+        "unicode": "e448"
+    },
+    {
+        "class": "fa-solid fa-shuffle",
+        "unicode": "f074"
+    },
+    {
+        "class": "fa-solid fa-shuttle-space",
+        "unicode": "f197"
+    },
+    {
+        "class": "fa-solid fa-sign-hanging",
+        "unicode": "f4d9"
+    },
+    {
+        "class": "fa-solid fa-signal",
+        "unicode": "f012"
+    },
+    {
+        "class": "fa-brands fa-signal-messenger",
+        "unicode": "e663"
+    },
+    {
+        "class": "fa-solid fa-signature",
+        "unicode": "f5b7"
+    },
+    {
+        "class": "fa-solid fa-signs-post",
+        "unicode": "f277"
+    },
+    {
+        "class": "fa-solid fa-sim-card",
+        "unicode": "f7c4"
+    },
+    {
+        "class": "fa-brands fa-simplybuilt",
+        "unicode": "f215"
+    },
+    {
+        "class": "fa-solid fa-sink",
+        "unicode": "e06d"
+    },
+    {
+        "class": "fa-brands fa-sistrix",
+        "unicode": "f3ee"
+    },
+    {
+        "class": "fa-solid fa-sitemap",
+        "unicode": "f0e8"
+    },
+    {
+        "class": "fa-brands fa-sith",
+        "unicode": "f512"
+    },
+    {
+        "class": "fa-brands fa-sitrox",
+        "unicode": "e44a"
+    },
+    {
+        "class": "fa-brands fa-sketch",
+        "unicode": "f7c6"
+    },
+    {
+        "class": "fa-solid fa-skull",
+        "unicode": "f54c"
+    },
+    {
+        "class": "fa-solid fa-skull-crossbones",
+        "unicode": "f714"
+    },
+    {
+        "class": "fa-brands fa-skyatlas",
+        "unicode": "f216"
+    },
+    {
+        "class": "fa-brands fa-skype",
+        "unicode": "f17e"
+    },
+    {
+        "class": "fa-brands fa-slack",
+        "unicode": "f198"
+    },
+    {
+        "class": "fa-solid fa-slash",
+        "unicode": "f715"
+    },
+    {
+        "class": "fa-solid fa-sleigh",
+        "unicode": "f7cc"
+    },
+    {
+        "class": "fa-solid fa-sliders",
+        "unicode": "f1de"
+    },
+    {
+        "class": "fa-brands fa-slideshare",
+        "unicode": "f1e7"
+    },
+    {
+        "class": "fa-solid fa-smog",
+        "unicode": "f75f"
+    },
+    {
+        "class": "fa-solid fa-smoking",
+        "unicode": "f48d"
+    },
+    {
+        "class": "fa-brands fa-snapchat",
+        "unicode": "f2ab"
+    },
+    {
+        "class": "fa-solid fa-snowflake",
+        "unicode": "f2dc"
+    },
+    {
+        "class": "fa-regular fa-snowflake",
+        "unicode": "f2dc"
+    },
+    {
+        "class": "fa-solid fa-snowman",
+        "unicode": "f7d0"
+    },
+    {
+        "class": "fa-solid fa-snowplow",
+        "unicode": "f7d2"
+    },
+    {
+        "class": "fa-solid fa-soap",
+        "unicode": "e06e"
+    },
+    {
+        "class": "fa-solid fa-socks",
+        "unicode": "f696"
+    },
+    {
+        "class": "fa-solid fa-solar-panel",
+        "unicode": "f5ba"
+    },
+    {
+        "class": "fa-solid fa-sort",
+        "unicode": "f0dc"
+    },
+    {
+        "class": "fa-solid fa-sort-down",
+        "unicode": "f0dd"
+    },
+    {
+        "class": "fa-solid fa-sort-up",
+        "unicode": "f0de"
+    },
+    {
+        "class": "fa-brands fa-soundcloud",
+        "unicode": "f1be"
+    },
+    {
+        "class": "fa-brands fa-sourcetree",
+        "unicode": "f7d3"
+    },
+    {
+        "class": "fa-solid fa-spa",
+        "unicode": "f5bb"
+    },
+    {
+        "class": "fa-brands fa-space-awesome",
+        "unicode": "e5ac"
+    },
+    {
+        "class": "fa-solid fa-spaghetti-monster-flying",
+        "unicode": "f67b"
+    },
+    {
+        "class": "fa-brands fa-speakap",
+        "unicode": "f3f3"
+    },
+    {
+        "class": "fa-brands fa-speaker-deck",
+        "unicode": "f83c"
+    },
+    {
+        "class": "fa-solid fa-spell-check",
+        "unicode": "f891"
+    },
+    {
+        "class": "fa-solid fa-spider",
+        "unicode": "f717"
+    },
+    {
+        "class": "fa-solid fa-spinner",
+        "unicode": "f110"
+    },
+    {
+        "class": "fa-solid fa-splotch",
+        "unicode": "f5bc"
+    },
+    {
+        "class": "fa-solid fa-spoon",
+        "unicode": "f2e5"
+    },
+    {
+        "class": "fa-brands fa-spotify",
+        "unicode": "f1bc"
+    },
+    {
+        "class": "fa-solid fa-spray-can",
+        "unicode": "f5bd"
+    },
+    {
+        "class": "fa-solid fa-spray-can-sparkles",
+        "unicode": "f5d0"
+    },
+    {
+        "class": "fa-solid fa-square",
+        "unicode": "f0c8"
+    },
+    {
+        "class": "fa-regular fa-square",
+        "unicode": "f0c8"
+    },
+    {
+        "class": "fa-solid fa-square-arrow-up-right",
+        "unicode": "f14c"
+    },
+    {
+        "class": "fa-brands fa-square-behance",
+        "unicode": "f1b5"
+    },
+    {
+        "class": "fa-solid fa-square-binary",
+        "unicode": "e69b"
+    },
+    {
+        "class": "fa-brands fa-square-bluesky",
+        "unicode": "e6a3"
+    },
+    {
+        "class": "fa-solid fa-square-caret-down",
+        "unicode": "f150"
+    },
+    {
+        "class": "fa-regular fa-square-caret-down",
+        "unicode": "f150"
+    },
+    {
+        "class": "fa-solid fa-square-caret-left",
+        "unicode": "f191"
+    },
+    {
+        "class": "fa-regular fa-square-caret-left",
+        "unicode": "f191"
+    },
+    {
+        "class": "fa-solid fa-square-caret-right",
+        "unicode": "f152"
+    },
+    {
+        "class": "fa-regular fa-square-caret-right",
+        "unicode": "f152"
+    },
+    {
+        "class": "fa-solid fa-square-caret-up",
+        "unicode": "f151"
+    },
+    {
+        "class": "fa-regular fa-square-caret-up",
+        "unicode": "f151"
+    },
+    {
+        "class": "fa-solid fa-square-check",
+        "unicode": "f14a"
+    },
+    {
+        "class": "fa-regular fa-square-check",
+        "unicode": "f14a"
+    },
+    {
+        "class": "fa-brands fa-square-dribbble",
+        "unicode": "f397"
+    },
+    {
+        "class": "fa-solid fa-square-envelope",
+        "unicode": "f199"
+    },
+    {
+        "class": "fa-brands fa-square-facebook",
+        "unicode": "f082"
+    },
+    {
+        "class": "fa-brands fa-square-font-awesome",
+        "unicode": "e5ad"
+    },
+    {
+        "class": "fa-brands fa-square-font-awesome-stroke",
+        "unicode": "f35c"
+    },
+    {
+        "class": "fa-solid fa-square-full",
+        "unicode": "f45c"
+    },
+    {
+        "class": "fa-regular fa-square-full",
+        "unicode": "f45c"
+    },
+    {
+        "class": "fa-brands fa-square-git",
+        "unicode": "f1d2"
+    },
+    {
+        "class": "fa-brands fa-square-github",
+        "unicode": "f092"
+    },
+    {
+        "class": "fa-brands fa-square-gitlab",
+        "unicode": "e5ae"
+    },
+    {
+        "class": "fa-brands fa-square-google-plus",
+        "unicode": "f0d4"
+    },
+    {
+        "class": "fa-solid fa-square-h",
+        "unicode": "f0fd"
+    },
+    {
+        "class": "fa-brands fa-square-hacker-news",
+        "unicode": "f3af"
+    },
+    {
+        "class": "fa-brands fa-square-instagram",
+        "unicode": "e055"
+    },
+    {
+        "class": "fa-brands fa-square-js",
+        "unicode": "f3b9"
+    },
+    {
+        "class": "fa-brands fa-square-lastfm",
+        "unicode": "f203"
+    },
+    {
+        "class": "fa-brands fa-square-letterboxd",
+        "unicode": "e62e"
+    },
+    {
+        "class": "fa-solid fa-square-minus",
+        "unicode": "f146"
+    },
+    {
+        "class": "fa-regular fa-square-minus",
+        "unicode": "f146"
+    },
+    {
+        "class": "fa-solid fa-square-nfi",
+        "unicode": "e576"
+    },
+    {
+        "class": "fa-brands fa-square-odnoklassniki",
+        "unicode": "f264"
+    },
+    {
+        "class": "fa-solid fa-square-parking",
+        "unicode": "f540"
+    },
+    {
+        "class": "fa-solid fa-square-pen",
+        "unicode": "f14b"
+    },
+    {
+        "class": "fa-solid fa-square-person-confined",
+        "unicode": "e577"
+    },
+    {
+        "class": "fa-solid fa-square-phone",
+        "unicode": "f098"
+    },
+    {
+        "class": "fa-solid fa-square-phone-flip",
+        "unicode": "f87b"
+    },
+    {
+        "class": "fa-brands fa-square-pied-piper",
+        "unicode": "e01e"
+    },
+    {
+        "class": "fa-brands fa-square-pinterest",
+        "unicode": "f0d3"
+    },
+    {
+        "class": "fa-solid fa-square-plus",
+        "unicode": "f0fe"
+    },
+    {
+        "class": "fa-regular fa-square-plus",
+        "unicode": "f0fe"
+    },
+    {
+        "class": "fa-solid fa-square-poll-horizontal",
+        "unicode": "f682"
+    },
+    {
+        "class": "fa-solid fa-square-poll-vertical",
+        "unicode": "f681"
+    },
+    {
+        "class": "fa-brands fa-square-reddit",
+        "unicode": "f1a2"
+    },
+    {
+        "class": "fa-solid fa-square-root-variable",
+        "unicode": "f698"
+    },
+    {
+        "class": "fa-solid fa-square-rss",
+        "unicode": "f143"
+    },
+    {
+        "class": "fa-solid fa-square-share-nodes",
+        "unicode": "f1e1"
+    },
+    {
+        "class": "fa-brands fa-square-snapchat",
+        "unicode": "f2ad"
+    },
+    {
+        "class": "fa-brands fa-square-steam",
+        "unicode": "f1b7"
+    },
+    {
+        "class": "fa-brands fa-square-threads",
+        "unicode": "e619"
+    },
+    {
+        "class": "fa-brands fa-square-tumblr",
+        "unicode": "f174"
+    },
+    {
+        "class": "fa-brands fa-square-twitter",
+        "unicode": "f081"
+    },
+    {
+        "class": "fa-solid fa-square-up-right",
+        "unicode": "f360"
+    },
+    {
+        "class": "fa-brands fa-square-upwork",
+        "unicode": "e67c"
+    },
+    {
+        "class": "fa-brands fa-square-viadeo",
+        "unicode": "f2aa"
+    },
+    {
+        "class": "fa-brands fa-square-vimeo",
+        "unicode": "f194"
+    },
+    {
+        "class": "fa-solid fa-square-virus",
+        "unicode": "e578"
+    },
+    {
+        "class": "fa-brands fa-square-web-awesome",
+        "unicode": "e683"
+    },
+    {
+        "class": "fa-brands fa-square-web-awesome-stroke",
+        "unicode": "e684"
+    },
+    {
+        "class": "fa-brands fa-square-whatsapp",
+        "unicode": "f40c"
+    },
+    {
+        "class": "fa-brands fa-square-x-twitter",
+        "unicode": "e61a"
+    },
+    {
+        "class": "fa-brands fa-square-xing",
+        "unicode": "f169"
+    },
+    {
+        "class": "fa-solid fa-square-xmark",
+        "unicode": "f2d3"
+    },
+    {
+        "class": "fa-brands fa-square-youtube",
+        "unicode": "f431"
+    },
+    {
+        "class": "fa-brands fa-squarespace",
+        "unicode": "f5be"
+    },
+    {
+        "class": "fa-brands fa-stack-exchange",
+        "unicode": "f18d"
+    },
+    {
+        "class": "fa-brands fa-stack-overflow",
+        "unicode": "f16c"
+    },
+    {
+        "class": "fa-brands fa-stackpath",
+        "unicode": "f842"
+    },
+    {
+        "class": "fa-solid fa-staff-snake",
+        "unicode": "e579"
+    },
+    {
+        "class": "fa-solid fa-stairs",
+        "unicode": "e289"
+    },
+    {
+        "class": "fa-solid fa-stamp",
+        "unicode": "f5bf"
+    },
+    {
+        "class": "fa-solid fa-stapler",
+        "unicode": "e5af"
+    },
+    {
+        "class": "fa-solid fa-star",
+        "unicode": "f005"
+    },
+    {
+        "class": "fa-regular fa-star",
+        "unicode": "f005"
+    },
+    {
+        "class": "fa-solid fa-star-and-crescent",
+        "unicode": "f699"
+    },
+    {
+        "class": "fa-solid fa-star-half",
+        "unicode": "f089"
+    },
+    {
+        "class": "fa-regular fa-star-half",
+        "unicode": "f089"
+    },
+    {
+        "class": "fa-solid fa-star-half-stroke",
+        "unicode": "f5c0"
+    },
+    {
+        "class": "fa-regular fa-star-half-stroke",
+        "unicode": "f5c0"
+    },
+    {
+        "class": "fa-solid fa-star-of-david",
+        "unicode": "f69a"
+    },
+    {
+        "class": "fa-solid fa-star-of-life",
+        "unicode": "f621"
+    },
+    {
+        "class": "fa-brands fa-staylinked",
+        "unicode": "f3f5"
+    },
+    {
+        "class": "fa-brands fa-steam",
+        "unicode": "f1b6"
+    },
+    {
+        "class": "fa-brands fa-steam-symbol",
+        "unicode": "f3f6"
+    },
+    {
+        "class": "fa-solid fa-sterling-sign",
+        "unicode": "f154"
+    },
+    {
+        "class": "fa-solid fa-stethoscope",
+        "unicode": "f0f1"
+    },
+    {
+        "class": "fa-brands fa-sticker-mule",
+        "unicode": "f3f7"
+    },
+    {
+        "class": "fa-solid fa-stop",
+        "unicode": "f04d"
+    },
+    {
+        "class": "fa-solid fa-stopwatch",
+        "unicode": "f2f2"
+    },
+    {
+        "class": "fa-solid fa-stopwatch-20",
+        "unicode": "e06f"
+    },
+    {
+        "class": "fa-solid fa-store",
+        "unicode": "f54e"
+    },
+    {
+        "class": "fa-solid fa-store-slash",
+        "unicode": "e071"
+    },
+    {
+        "class": "fa-brands fa-strava",
+        "unicode": "f428"
+    },
+    {
+        "class": "fa-solid fa-street-view",
+        "unicode": "f21d"
+    },
+    {
+        "class": "fa-solid fa-strikethrough",
+        "unicode": "f0cc"
+    },
+    {
+        "class": "fa-brands fa-stripe",
+        "unicode": "f429"
+    },
+    {
+        "class": "fa-brands fa-stripe-s",
+        "unicode": "f42a"
+    },
+    {
+        "class": "fa-solid fa-stroopwafel",
+        "unicode": "f551"
+    },
+    {
+        "class": "fa-brands fa-stubber",
+        "unicode": "e5c7"
+    },
+    {
+        "class": "fa-brands fa-studiovinari",
+        "unicode": "f3f8"
+    },
+    {
+        "class": "fa-brands fa-stumbleupon",
+        "unicode": "f1a4"
+    },
+    {
+        "class": "fa-brands fa-stumbleupon-circle",
+        "unicode": "f1a3"
+    },
+    {
+        "class": "fa-solid fa-subscript",
+        "unicode": "f12c"
+    },
+    {
+        "class": "fa-solid fa-suitcase",
+        "unicode": "f0f2"
+    },
+    {
+        "class": "fa-solid fa-suitcase-medical",
+        "unicode": "f0fa"
+    },
+    {
+        "class": "fa-solid fa-suitcase-rolling",
+        "unicode": "f5c1"
+    },
+    {
+        "class": "fa-solid fa-sun",
+        "unicode": "f185"
+    },
+    {
+        "class": "fa-regular fa-sun",
+        "unicode": "f185"
+    },
+    {
+        "class": "fa-solid fa-sun-plant-wilt",
+        "unicode": "e57a"
+    },
+    {
+        "class": "fa-brands fa-superpowers",
+        "unicode": "f2dd"
+    },
+    {
+        "class": "fa-solid fa-superscript",
+        "unicode": "f12b"
+    },
+    {
+        "class": "fa-brands fa-supple",
+        "unicode": "f3f9"
+    },
+    {
+        "class": "fa-brands fa-suse",
+        "unicode": "f7d6"
+    },
+    {
+        "class": "fa-solid fa-swatchbook",
+        "unicode": "f5c3"
+    },
+    {
+        "class": "fa-brands fa-swift",
+        "unicode": "f8e1"
+    },
+    {
+        "class": "fa-brands fa-symfony",
+        "unicode": "f83d"
+    },
+    {
+        "class": "fa-solid fa-synagogue",
+        "unicode": "f69b"
+    },
+    {
+        "class": "fa-solid fa-syringe",
+        "unicode": "f48e"
+    },
+    {
+        "class": "fa-solid fa-t",
+        "unicode": "54"
+    },
+    {
+        "class": "fa-solid fa-table",
+        "unicode": "f0ce"
+    },
+    {
+        "class": "fa-solid fa-table-cells",
+        "unicode": "f00a"
+    },
+    {
+        "class": "fa-solid fa-table-cells-column-lock",
+        "unicode": "e678"
+    },
+    {
+        "class": "fa-solid fa-table-cells-large",
+        "unicode": "f009"
+    },
+    {
+        "class": "fa-solid fa-table-cells-row-lock",
+        "unicode": "e67a"
+    },
+    {
+        "class": "fa-solid fa-table-cells-row-unlock",
+        "unicode": "e691"
+    },
+    {
+        "class": "fa-solid fa-table-columns",
+        "unicode": "f0db"
+    },
+    {
+        "class": "fa-solid fa-table-list",
+        "unicode": "f00b"
+    },
+    {
+        "class": "fa-solid fa-table-tennis-paddle-ball",
+        "unicode": "f45d"
+    },
+    {
+        "class": "fa-solid fa-tablet",
+        "unicode": "f3fb"
+    },
+    {
+        "class": "fa-solid fa-tablet-button",
+        "unicode": "f10a"
+    },
+    {
+        "class": "fa-solid fa-tablet-screen-button",
+        "unicode": "f3fa"
+    },
+    {
+        "class": "fa-solid fa-tablets",
+        "unicode": "f490"
+    },
+    {
+        "class": "fa-solid fa-tachograph-digital",
+        "unicode": "f566"
+    },
+    {
+        "class": "fa-solid fa-tag",
+        "unicode": "f02b"
+    },
+    {
+        "class": "fa-solid fa-tags",
+        "unicode": "f02c"
+    },
+    {
+        "class": "fa-solid fa-tape",
+        "unicode": "f4db"
+    },
+    {
+        "class": "fa-solid fa-tarp",
+        "unicode": "e57b"
+    },
+    {
+        "class": "fa-solid fa-tarp-droplet",
+        "unicode": "e57c"
+    },
+    {
+        "class": "fa-solid fa-taxi",
+        "unicode": "f1ba"
+    },
+    {
+        "class": "fa-brands fa-teamspeak",
+        "unicode": "f4f9"
+    },
+    {
+        "class": "fa-solid fa-teeth",
+        "unicode": "f62e"
+    },
+    {
+        "class": "fa-solid fa-teeth-open",
+        "unicode": "f62f"
+    },
+    {
+        "class": "fa-brands fa-telegram",
+        "unicode": "f2c6"
+    },
+    {
+        "class": "fa-solid fa-temperature-arrow-down",
+        "unicode": "e03f"
+    },
+    {
+        "class": "fa-solid fa-temperature-arrow-up",
+        "unicode": "e040"
+    },
+    {
+        "class": "fa-solid fa-temperature-empty",
+        "unicode": "f2cb"
+    },
+    {
+        "class": "fa-solid fa-temperature-full",
+        "unicode": "f2c7"
+    },
+    {
+        "class": "fa-solid fa-temperature-half",
+        "unicode": "f2c9"
+    },
+    {
+        "class": "fa-solid fa-temperature-high",
+        "unicode": "f769"
+    },
+    {
+        "class": "fa-solid fa-temperature-low",
+        "unicode": "f76b"
+    },
+    {
+        "class": "fa-solid fa-temperature-quarter",
+        "unicode": "f2ca"
+    },
+    {
+        "class": "fa-solid fa-temperature-three-quarters",
+        "unicode": "f2c8"
+    },
+    {
+        "class": "fa-brands fa-tencent-weibo",
+        "unicode": "f1d5"
+    },
+    {
+        "class": "fa-solid fa-tenge-sign",
+        "unicode": "f7d7"
+    },
+    {
+        "class": "fa-solid fa-tent",
+        "unicode": "e57d"
+    },
+    {
+        "class": "fa-solid fa-tent-arrow-down-to-line",
+        "unicode": "e57e"
+    },
+    {
+        "class": "fa-solid fa-tent-arrow-left-right",
+        "unicode": "e57f"
+    },
+    {
+        "class": "fa-solid fa-tent-arrow-turn-left",
+        "unicode": "e580"
+    },
+    {
+        "class": "fa-solid fa-tent-arrows-down",
+        "unicode": "e581"
+    },
+    {
+        "class": "fa-solid fa-tents",
+        "unicode": "e582"
+    },
+    {
+        "class": "fa-solid fa-terminal",
+        "unicode": "f120"
+    },
+    {
+        "class": "fa-solid fa-text-height",
+        "unicode": "f034"
+    },
+    {
+        "class": "fa-solid fa-text-slash",
+        "unicode": "f87d"
+    },
+    {
+        "class": "fa-solid fa-text-width",
+        "unicode": "f035"
+    },
+    {
+        "class": "fa-brands fa-the-red-yeti",
+        "unicode": "f69d"
+    },
+    {
+        "class": "fa-brands fa-themeco",
+        "unicode": "f5c6"
+    },
+    {
+        "class": "fa-brands fa-themeisle",
+        "unicode": "f2b2"
+    },
+    {
+        "class": "fa-solid fa-thermometer",
+        "unicode": "f491"
+    },
+    {
+        "class": "fa-brands fa-think-peaks",
+        "unicode": "f731"
+    },
+    {
+        "class": "fa-brands fa-threads",
+        "unicode": "e618"
+    },
+    {
+        "class": "fa-solid fa-thumbs-down",
+        "unicode": "f165"
+    },
+    {
+        "class": "fa-regular fa-thumbs-down",
+        "unicode": "f165"
+    },
+    {
+        "class": "fa-solid fa-thumbs-up",
+        "unicode": "f164"
+    },
+    {
+        "class": "fa-regular fa-thumbs-up",
+        "unicode": "f164"
+    },
+    {
+        "class": "fa-solid fa-thumbtack",
+        "unicode": "f08d"
+    },
+    {
+        "class": "fa-solid fa-thumbtack-slash",
+        "unicode": "e68f"
+    },
+    {
+        "class": "fa-solid fa-ticket",
+        "unicode": "f145"
+    },
+    {
+        "class": "fa-solid fa-ticket-simple",
+        "unicode": "f3ff"
+    },
+    {
+        "class": "fa-brands fa-tiktok",
+        "unicode": "e07b"
+    },
+    {
+        "class": "fa-solid fa-timeline",
+        "unicode": "e29c"
+    },
+    {
+        "class": "fa-solid fa-toggle-off",
+        "unicode": "f204"
+    },
+    {
+        "class": "fa-solid fa-toggle-on",
+        "unicode": "f205"
+    },
+    {
+        "class": "fa-solid fa-toilet",
+        "unicode": "f7d8"
+    },
+    {
+        "class": "fa-solid fa-toilet-paper",
+        "unicode": "f71e"
+    },
+    {
+        "class": "fa-solid fa-toilet-paper-slash",
+        "unicode": "e072"
+    },
+    {
+        "class": "fa-solid fa-toilet-portable",
+        "unicode": "e583"
+    },
+    {
+        "class": "fa-solid fa-toilets-portable",
+        "unicode": "e584"
+    },
+    {
+        "class": "fa-solid fa-toolbox",
+        "unicode": "f552"
+    },
+    {
+        "class": "fa-solid fa-tooth",
+        "unicode": "f5c9"
+    },
+    {
+        "class": "fa-solid fa-torii-gate",
+        "unicode": "f6a1"
+    },
+    {
+        "class": "fa-solid fa-tornado",
+        "unicode": "f76f"
+    },
+    {
+        "class": "fa-solid fa-tower-broadcast",
+        "unicode": "f519"
+    },
+    {
+        "class": "fa-solid fa-tower-cell",
+        "unicode": "e585"
+    },
+    {
+        "class": "fa-solid fa-tower-observation",
+        "unicode": "e586"
+    },
+    {
+        "class": "fa-solid fa-tractor",
+        "unicode": "f722"
+    },
+    {
+        "class": "fa-brands fa-trade-federation",
+        "unicode": "f513"
+    },
+    {
+        "class": "fa-solid fa-trademark",
+        "unicode": "f25c"
+    },
+    {
+        "class": "fa-solid fa-traffic-light",
+        "unicode": "f637"
+    },
+    {
+        "class": "fa-solid fa-trailer",
+        "unicode": "e041"
+    },
+    {
+        "class": "fa-solid fa-train",
+        "unicode": "f238"
+    },
+    {
+        "class": "fa-solid fa-train-subway",
+        "unicode": "f239"
+    },
+    {
+        "class": "fa-solid fa-train-tram",
+        "unicode": "e5b4"
+    },
+    {
+        "class": "fa-solid fa-transgender",
+        "unicode": "f225"
+    },
+    {
+        "class": "fa-solid fa-trash",
+        "unicode": "f1f8"
+    },
+    {
+        "class": "fa-solid fa-trash-arrow-up",
+        "unicode": "f829"
+    },
+    {
+        "class": "fa-solid fa-trash-can",
+        "unicode": "f2ed"
+    },
+    {
+        "class": "fa-regular fa-trash-can",
+        "unicode": "f2ed"
+    },
+    {
+        "class": "fa-solid fa-trash-can-arrow-up",
+        "unicode": "f82a"
+    },
+    {
+        "class": "fa-solid fa-tree",
+        "unicode": "f1bb"
+    },
+    {
+        "class": "fa-solid fa-tree-city",
+        "unicode": "e587"
+    },
+    {
+        "class": "fa-brands fa-trello",
+        "unicode": "f181"
+    },
+    {
+        "class": "fa-solid fa-triangle-exclamation",
+        "unicode": "f071"
+    },
+    {
+        "class": "fa-solid fa-trophy",
+        "unicode": "f091"
+    },
+    {
+        "class": "fa-solid fa-trowel",
+        "unicode": "e589"
+    },
+    {
+        "class": "fa-solid fa-trowel-bricks",
+        "unicode": "e58a"
+    },
+    {
+        "class": "fa-solid fa-truck",
+        "unicode": "f0d1"
+    },
+    {
+        "class": "fa-solid fa-truck-arrow-right",
+        "unicode": "e58b"
+    },
+    {
+        "class": "fa-solid fa-truck-droplet",
+        "unicode": "e58c"
+    },
+    {
+        "class": "fa-solid fa-truck-fast",
+        "unicode": "f48b"
+    },
+    {
+        "class": "fa-solid fa-truck-field",
+        "unicode": "e58d"
+    },
+    {
+        "class": "fa-solid fa-truck-field-un",
+        "unicode": "e58e"
+    },
+    {
+        "class": "fa-solid fa-truck-front",
+        "unicode": "e2b7"
+    },
+    {
+        "class": "fa-solid fa-truck-medical",
+        "unicode": "f0f9"
+    },
+    {
+        "class": "fa-solid fa-truck-monster",
+        "unicode": "f63b"
+    },
+    {
+        "class": "fa-solid fa-truck-moving",
+        "unicode": "f4df"
+    },
+    {
+        "class": "fa-solid fa-truck-pickup",
+        "unicode": "f63c"
+    },
+    {
+        "class": "fa-solid fa-truck-plane",
+        "unicode": "e58f"
+    },
+    {
+        "class": "fa-solid fa-truck-ramp-box",
+        "unicode": "f4de"
+    },
+    {
+        "class": "fa-solid fa-tty",
+        "unicode": "f1e4"
+    },
+    {
+        "class": "fa-brands fa-tumblr",
+        "unicode": "f173"
+    },
+    {
+        "class": "fa-solid fa-turkish-lira-sign",
+        "unicode": "e2bb"
+    },
+    {
+        "class": "fa-solid fa-turn-down",
+        "unicode": "f3be"
+    },
+    {
+        "class": "fa-solid fa-turn-up",
+        "unicode": "f3bf"
+    },
+    {
+        "class": "fa-solid fa-tv",
+        "unicode": "f26c"
+    },
+    {
+        "class": "fa-brands fa-twitch",
+        "unicode": "f1e8"
+    },
+    {
+        "class": "fa-brands fa-twitter",
+        "unicode": "f099"
+    },
+    {
+        "class": "fa-brands fa-typo3",
+        "unicode": "f42b"
+    },
+    {
+        "class": "fa-solid fa-u",
+        "unicode": "55"
+    },
+    {
+        "class": "fa-brands fa-uber",
+        "unicode": "f402"
+    },
+    {
+        "class": "fa-brands fa-ubuntu",
+        "unicode": "f7df"
+    },
+    {
+        "class": "fa-brands fa-uikit",
+        "unicode": "f403"
+    },
+    {
+        "class": "fa-brands fa-umbraco",
+        "unicode": "f8e8"
+    },
+    {
+        "class": "fa-solid fa-umbrella",
+        "unicode": "f0e9"
+    },
+    {
+        "class": "fa-solid fa-umbrella-beach",
+        "unicode": "f5ca"
+    },
+    {
+        "class": "fa-brands fa-uncharted",
+        "unicode": "e084"
+    },
+    {
+        "class": "fa-solid fa-underline",
+        "unicode": "f0cd"
+    },
+    {
+        "class": "fa-brands fa-uniregistry",
+        "unicode": "f404"
+    },
+    {
+        "class": "fa-brands fa-unity",
+        "unicode": "e049"
+    },
+    {
+        "class": "fa-solid fa-universal-access",
+        "unicode": "f29a"
+    },
+    {
+        "class": "fa-solid fa-unlock",
+        "unicode": "f09c"
+    },
+    {
+        "class": "fa-solid fa-unlock-keyhole",
+        "unicode": "f13e"
+    },
+    {
+        "class": "fa-brands fa-unsplash",
+        "unicode": "e07c"
+    },
+    {
+        "class": "fa-brands fa-untappd",
+        "unicode": "f405"
+    },
+    {
+        "class": "fa-solid fa-up-down",
+        "unicode": "f338"
+    },
+    {
+        "class": "fa-solid fa-up-down-left-right",
+        "unicode": "f0b2"
+    },
+    {
+        "class": "fa-solid fa-up-long",
+        "unicode": "f30c"
+    },
+    {
+        "class": "fa-solid fa-up-right-and-down-left-from-center",
+        "unicode": "f424"
+    },
+    {
+        "class": "fa-solid fa-up-right-from-square",
+        "unicode": "f35d"
+    },
+    {
+        "class": "fa-solid fa-upload",
+        "unicode": "f093"
+    },
+    {
+        "class": "fa-brands fa-ups",
+        "unicode": "f7e0"
+    },
+    {
+        "class": "fa-brands fa-upwork",
+        "unicode": "e641"
+    },
+    {
+        "class": "fa-brands fa-usb",
+        "unicode": "f287"
+    },
+    {
+        "class": "fa-solid fa-user",
+        "unicode": "f007"
+    },
+    {
+        "class": "fa-regular fa-user",
+        "unicode": "f007"
+    },
+    {
+        "class": "fa-solid fa-user-astronaut",
+        "unicode": "f4fb"
+    },
+    {
+        "class": "fa-solid fa-user-check",
+        "unicode": "f4fc"
+    },
+    {
+        "class": "fa-solid fa-user-clock",
+        "unicode": "f4fd"
+    },
+    {
+        "class": "fa-solid fa-user-doctor",
+        "unicode": "f0f0"
+    },
+    {
+        "class": "fa-solid fa-user-gear",
+        "unicode": "f4fe"
+    },
+    {
+        "class": "fa-solid fa-user-graduate",
+        "unicode": "f501"
+    },
+    {
+        "class": "fa-solid fa-user-group",
+        "unicode": "f500"
+    },
+    {
+        "class": "fa-solid fa-user-injured",
+        "unicode": "f728"
+    },
+    {
+        "class": "fa-solid fa-user-large",
+        "unicode": "f406"
+    },
+    {
+        "class": "fa-solid fa-user-large-slash",
+        "unicode": "f4fa"
+    },
+    {
+        "class": "fa-solid fa-user-lock",
+        "unicode": "f502"
+    },
+    {
+        "class": "fa-solid fa-user-minus",
+        "unicode": "f503"
+    },
+    {
+        "class": "fa-solid fa-user-ninja",
+        "unicode": "f504"
+    },
+    {
+        "class": "fa-solid fa-user-nurse",
+        "unicode": "f82f"
+    },
+    {
+        "class": "fa-solid fa-user-pen",
+        "unicode": "f4ff"
+    },
+    {
+        "class": "fa-solid fa-user-plus",
+        "unicode": "f234"
+    },
+    {
+        "class": "fa-solid fa-user-secret",
+        "unicode": "f21b"
+    },
+    {
+        "class": "fa-solid fa-user-shield",
+        "unicode": "f505"
+    },
+    {
+        "class": "fa-solid fa-user-slash",
+        "unicode": "f506"
+    },
+    {
+        "class": "fa-solid fa-user-tag",
+        "unicode": "f507"
+    },
+    {
+        "class": "fa-solid fa-user-tie",
+        "unicode": "f508"
+    },
+    {
+        "class": "fa-solid fa-user-xmark",
+        "unicode": "f235"
+    },
+    {
+        "class": "fa-solid fa-users",
+        "unicode": "f0c0"
+    },
+    {
+        "class": "fa-solid fa-users-between-lines",
+        "unicode": "e591"
+    },
+    {
+        "class": "fa-solid fa-users-gear",
+        "unicode": "f509"
+    },
+    {
+        "class": "fa-solid fa-users-line",
+        "unicode": "e592"
+    },
+    {
+        "class": "fa-solid fa-users-rays",
+        "unicode": "e593"
+    },
+    {
+        "class": "fa-solid fa-users-rectangle",
+        "unicode": "e594"
+    },
+    {
+        "class": "fa-solid fa-users-slash",
+        "unicode": "e073"
+    },
+    {
+        "class": "fa-solid fa-users-viewfinder",
+        "unicode": "e595"
+    },
+    {
+        "class": "fa-brands fa-usps",
+        "unicode": "f7e1"
+    },
+    {
+        "class": "fa-brands fa-ussunnah",
+        "unicode": "f407"
+    },
+    {
+        "class": "fa-solid fa-utensils",
+        "unicode": "f2e7"
+    },
+    {
+        "class": "fa-solid fa-v",
+        "unicode": "56"
+    },
+    {
+        "class": "fa-brands fa-vaadin",
+        "unicode": "f408"
+    },
+    {
+        "class": "fa-solid fa-van-shuttle",
+        "unicode": "f5b6"
+    },
+    {
+        "class": "fa-solid fa-vault",
+        "unicode": "e2c5"
+    },
+    {
+        "class": "fa-solid fa-vector-square",
+        "unicode": "f5cb"
+    },
+    {
+        "class": "fa-solid fa-venus",
+        "unicode": "f221"
+    },
+    {
+        "class": "fa-solid fa-venus-double",
+        "unicode": "f226"
+    },
+    {
+        "class": "fa-solid fa-venus-mars",
+        "unicode": "f228"
+    },
+    {
+        "class": "fa-solid fa-vest",
+        "unicode": "e085"
+    },
+    {
+        "class": "fa-solid fa-vest-patches",
+        "unicode": "e086"
+    },
+    {
+        "class": "fa-brands fa-viacoin",
+        "unicode": "f237"
+    },
+    {
+        "class": "fa-brands fa-viadeo",
+        "unicode": "f2a9"
+    },
+    {
+        "class": "fa-solid fa-vial",
+        "unicode": "f492"
+    },
+    {
+        "class": "fa-solid fa-vial-circle-check",
+        "unicode": "e596"
+    },
+    {
+        "class": "fa-solid fa-vial-virus",
+        "unicode": "e597"
+    },
+    {
+        "class": "fa-solid fa-vials",
+        "unicode": "f493"
+    },
+    {
+        "class": "fa-brands fa-viber",
+        "unicode": "f409"
+    },
+    {
+        "class": "fa-solid fa-video",
+        "unicode": "f03d"
+    },
+    {
+        "class": "fa-solid fa-video-slash",
+        "unicode": "f4e2"
+    },
+    {
+        "class": "fa-solid fa-vihara",
+        "unicode": "f6a7"
+    },
+    {
+        "class": "fa-brands fa-vimeo",
+        "unicode": "f40a"
+    },
+    {
+        "class": "fa-brands fa-vimeo-v",
+        "unicode": "f27d"
+    },
+    {
+        "class": "fa-brands fa-vine",
+        "unicode": "f1ca"
+    },
+    {
+        "class": "fa-solid fa-virus",
+        "unicode": "e074"
+    },
+    {
+        "class": "fa-solid fa-virus-covid",
+        "unicode": "e4a8"
+    },
+    {
+        "class": "fa-solid fa-virus-covid-slash",
+        "unicode": "e4a9"
+    },
+    {
+        "class": "fa-solid fa-virus-slash",
+        "unicode": "e075"
+    },
+    {
+        "class": "fa-solid fa-viruses",
+        "unicode": "e076"
+    },
+    {
+        "class": "fa-brands fa-vk",
+        "unicode": "f189"
+    },
+    {
+        "class": "fa-brands fa-vnv",
+        "unicode": "f40b"
+    },
+    {
+        "class": "fa-solid fa-voicemail",
+        "unicode": "f897"
+    },
+    {
+        "class": "fa-solid fa-volcano",
+        "unicode": "f770"
+    },
+    {
+        "class": "fa-solid fa-volleyball",
+        "unicode": "f45f"
+    },
+    {
+        "class": "fa-solid fa-volume-high",
+        "unicode": "f028"
+    },
+    {
+        "class": "fa-solid fa-volume-low",
+        "unicode": "f027"
+    },
+    {
+        "class": "fa-solid fa-volume-off",
+        "unicode": "f026"
+    },
+    {
+        "class": "fa-solid fa-volume-xmark",
+        "unicode": "f6a9"
+    },
+    {
+        "class": "fa-solid fa-vr-cardboard",
+        "unicode": "f729"
+    },
+    {
+        "class": "fa-brands fa-vuejs",
+        "unicode": "f41f"
+    },
+    {
+        "class": "fa-solid fa-w",
+        "unicode": "57"
+    },
+    {
+        "class": "fa-solid fa-walkie-talkie",
+        "unicode": "f8ef"
+    },
+    {
+        "class": "fa-solid fa-wallet",
+        "unicode": "f555"
+    },
+    {
+        "class": "fa-solid fa-wand-magic",
+        "unicode": "f0d0"
+    },
+    {
+        "class": "fa-solid fa-wand-magic-sparkles",
+        "unicode": "e2ca"
+    },
+    {
+        "class": "fa-solid fa-wand-sparkles",
+        "unicode": "f72b"
+    },
+    {
+        "class": "fa-solid fa-warehouse",
+        "unicode": "f494"
+    },
+    {
+        "class": "fa-brands fa-watchman-monitoring",
+        "unicode": "e087"
+    },
+    {
+        "class": "fa-solid fa-water",
+        "unicode": "f773"
+    },
+    {
+        "class": "fa-solid fa-water-ladder",
+        "unicode": "f5c5"
+    },
+    {
+        "class": "fa-solid fa-wave-square",
+        "unicode": "f83e"
+    },
+    {
+        "class": "fa-brands fa-waze",
+        "unicode": "f83f"
+    },
+    {
+        "class": "fa-solid fa-web-awesome",
+        "unicode": "e682"
+    },
+    {
+        "class": "fa-brands fa-web-awesome",
+        "unicode": "e682"
+    },
+    {
+        "class": "fa-brands fa-webflow",
+        "unicode": "e65c"
+    },
+    {
+        "class": "fa-brands fa-weebly",
+        "unicode": "f5cc"
+    },
+    {
+        "class": "fa-brands fa-weibo",
+        "unicode": "f18a"
+    },
+    {
+        "class": "fa-solid fa-weight-hanging",
+        "unicode": "f5cd"
+    },
+    {
+        "class": "fa-solid fa-weight-scale",
+        "unicode": "f496"
+    },
+    {
+        "class": "fa-brands fa-weixin",
+        "unicode": "f1d7"
+    },
+    {
+        "class": "fa-brands fa-whatsapp",
+        "unicode": "f232"
+    },
+    {
+        "class": "fa-solid fa-wheat-awn",
+        "unicode": "e2cd"
+    },
+    {
+        "class": "fa-solid fa-wheat-awn-circle-exclamation",
+        "unicode": "e598"
+    },
+    {
+        "class": "fa-solid fa-wheelchair",
+        "unicode": "f193"
+    },
+    {
+        "class": "fa-solid fa-wheelchair-move",
+        "unicode": "e2ce"
+    },
+    {
+        "class": "fa-solid fa-whiskey-glass",
+        "unicode": "f7a0"
+    },
+    {
+        "class": "fa-brands fa-whmcs",
+        "unicode": "f40d"
+    },
+    {
+        "class": "fa-solid fa-wifi",
+        "unicode": "f1eb"
+    },
+    {
+        "class": "fa-brands fa-wikipedia-w",
+        "unicode": "f266"
+    },
+    {
+        "class": "fa-solid fa-wind",
+        "unicode": "f72e"
+    },
+    {
+        "class": "fa-solid fa-window-maximize",
+        "unicode": "f2d0"
+    },
+    {
+        "class": "fa-regular fa-window-maximize",
+        "unicode": "f2d0"
+    },
+    {
+        "class": "fa-solid fa-window-minimize",
+        "unicode": "f2d1"
+    },
+    {
+        "class": "fa-regular fa-window-minimize",
+        "unicode": "f2d1"
+    },
+    {
+        "class": "fa-solid fa-window-restore",
+        "unicode": "f2d2"
+    },
+    {
+        "class": "fa-regular fa-window-restore",
+        "unicode": "f2d2"
+    },
+    {
+        "class": "fa-brands fa-windows",
+        "unicode": "f17a"
+    },
+    {
+        "class": "fa-solid fa-wine-bottle",
+        "unicode": "f72f"
+    },
+    {
+        "class": "fa-solid fa-wine-glass",
+        "unicode": "f4e3"
+    },
+    {
+        "class": "fa-solid fa-wine-glass-empty",
+        "unicode": "f5ce"
+    },
+    {
+        "class": "fa-brands fa-wirsindhandwerk",
+        "unicode": "e2d0"
+    },
+    {
+        "class": "fa-brands fa-wix",
+        "unicode": "f5cf"
+    },
+    {
+        "class": "fa-brands fa-wizards-of-the-coast",
+        "unicode": "f730"
+    },
+    {
+        "class": "fa-brands fa-wodu",
+        "unicode": "e088"
+    },
+    {
+        "class": "fa-brands fa-wolf-pack-battalion",
+        "unicode": "f514"
+    },
+    {
+        "class": "fa-solid fa-won-sign",
+        "unicode": "f159"
+    },
+    {
+        "class": "fa-brands fa-wordpress",
+        "unicode": "f19a"
+    },
+    {
+        "class": "fa-brands fa-wordpress-simple",
+        "unicode": "f411"
+    },
+    {
+        "class": "fa-solid fa-worm",
+        "unicode": "e599"
+    },
+    {
+        "class": "fa-brands fa-wpbeginner",
+        "unicode": "f297"
+    },
+    {
+        "class": "fa-brands fa-wpexplorer",
+        "unicode": "f2de"
+    },
+    {
+        "class": "fa-brands fa-wpforms",
+        "unicode": "f298"
+    },
+    {
+        "class": "fa-brands fa-wpressr",
+        "unicode": "f3e4"
+    },
+    {
+        "class": "fa-solid fa-wrench",
+        "unicode": "f0ad"
+    },
+    {
+        "class": "fa-solid fa-x",
+        "unicode": "58"
+    },
+    {
+        "class": "fa-solid fa-x-ray",
+        "unicode": "f497"
+    },
+    {
+        "class": "fa-brands fa-x-twitter",
+        "unicode": "e61b"
+    },
+    {
+        "class": "fa-brands fa-xbox",
+        "unicode": "f412"
+    },
+    {
+        "class": "fa-brands fa-xing",
+        "unicode": "f168"
+    },
+    {
+        "class": "fa-solid fa-xmark",
+        "unicode": "f00d"
+    },
+    {
+        "class": "fa-solid fa-xmarks-lines",
+        "unicode": "e59a"
+    },
+    {
+        "class": "fa-solid fa-y",
+        "unicode": "59"
+    },
+    {
+        "class": "fa-brands fa-y-combinator",
+        "unicode": "f23b"
+    },
+    {
+        "class": "fa-brands fa-yahoo",
+        "unicode": "f19e"
+    },
+    {
+        "class": "fa-brands fa-yammer",
+        "unicode": "f840"
+    },
+    {
+        "class": "fa-brands fa-yandex",
+        "unicode": "f413"
+    },
+    {
+        "class": "fa-brands fa-yandex-international",
+        "unicode": "f414"
+    },
+    {
+        "class": "fa-brands fa-yarn",
+        "unicode": "f7e3"
+    },
+    {
+        "class": "fa-brands fa-yelp",
+        "unicode": "f1e9"
+    },
+    {
+        "class": "fa-solid fa-yen-sign",
+        "unicode": "f157"
+    },
+    {
+        "class": "fa-solid fa-yin-yang",
+        "unicode": "f6ad"
+    },
+    {
+        "class": "fa-brands fa-yoast",
+        "unicode": "f2b1"
+    },
+    {
+        "class": "fa-brands fa-youtube",
+        "unicode": "f167"
+    },
+    {
+        "class": "fa-solid fa-z",
+        "unicode": "5a"
+    },
+    {
+        "class": "fa-brands fa-zhihu",
+        "unicode": "f63f"
+    }
+]
